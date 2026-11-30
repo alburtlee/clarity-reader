@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-11-29T03:22:22.684Z",
+  "fetchedAt": "2026-11-30T03:49:58.593Z",
   "todayPickIds": [
-    "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLyVlYyU4YSVhNCVlZCU4MyU4MCVlZCU4YSViOCVlYyU5NyU4NS0lZWMlOTUlODglZWQlODUlOGMlZWIlODIlOTgtJWVhJWIwJTk5JWViJThiJWE0JWMyJWI3JWVkJTgxJWI0JWViJTlkJWJjJWVjJThkJWI4LSVlZCU4YyU4MSVlYyU4YSVhNC0lZWMlODQlYTAlZWMlYTAlOTUtJWViJTk0JWE1JWVkJTk1JTkxJWVjJTg2JThjJWVjJThhJWE0Lz91dG1fc291cmNlPXJzcyZ1dG1fbWVkaXVtPXJzcyZ1dG1fY2FtcGFpZ249JTI1ZWMlMjU4YSUyNWE0JTI1ZWQlMjU4MyUyNTgwJTI1ZWQlMjU4YSUyNWI4JTI1ZWMlMjU5NyUyNTg1LSUyNWVjJTI1OTUlMjU4OCUyNWVkJTI1ODUlMjU4YyUyNWViJTI1ODIlMjU5OC0lMjVlYSUyNWIwJTI1OTklMjVlYiUyNThiJTI1YTQlMjVjMiUyNWI3JTI1ZWQlMjU4MSUyNWI0JTI1ZWIlMjU5ZCUyNWJjJTI1ZWMlMjU4ZCUyNWI4LSUyNWVkJTI1OGMlMjU4MSUyNWVjJTI1OGElMjVhNC0lMjVlYyUyNTg0JTI1YTAlMjVlYyUyNWEwJTI1OTUtJTI1ZWIlMjU5NCUyNWE1JTI1ZWQlMjU5NSUyNTkxJTI1ZWMlMjU4NiUyNThjJTI1ZWMlMjU4YSUyNWE0",
+    "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLyVlZCU4MSViNCVlYiVhMSU5YyVlYiU5MyU5YyVlYSViMCU4MC0lZWIlODIlYjQtJWVjJTllJTkxJWVjJTk3JTg1LSVlYSViMyVhMCVlYyU5ZCU5OCVlYiVhMSU5Yy0lZWIlYTclOWQlZWMlYjMlYTQlZWIlOGIlYTQtJWVjJTk1JWE0JWVkJThhJWI4JWViJWExJTljJWVkJTk0JWJkLWFpLSVlYyU4MiVhYyVlYiViMyViNC8/dXRtX3NvdXJjZT1yc3MmdXRtX21lZGl1bT1yc3MmdXRtX2NhbXBhaWduPSUyNWVkJTI1ODElMjViNCUyNWViJTI1YTElMjU5YyUyNWViJTI1OTMlMjU5YyUyNWVhJTI1YjAlMjU4MC0lMjVlYiUyNTgyJTI1YjQtJTI1ZWMlMjU5ZSUyNTkxJTI1ZWMlMjU5NyUyNTg1LSUyNWVhJTI1YjMlMjVhMCUyNWVjJTI1OWQlMjU5OCUyNWViJTI1YTElMjU5Yy0lMjVlYiUyNWE3JTI1OWQlMjVlYyUyNWIzJTI1YTQlMjVlYiUyNThiJTI1YTQtJTI1ZWMlMjU5NSUyNWE0JTI1ZWQlMjU4YSUyNWI4JTI1ZWIlMjVhMSUyNTljJTI1ZWQlMjU5NCUyNWJkLWFpLSUyNWVjJTI1ODIlMjVhYyUyNWViJTI1YjMlMjViNA",
     "aHR0cHM6Ly9zdHJhdGVjaGVyeS5jb20vMjAyNi9hbWF6b24tZWFybmluZ3MtdGhlLWNoaXAtcXVlc3Rpb24tYWJvdXQtYWdlbnRzLw",
     "aHR0cHM6Ly9qYWNrLWNsYXJrLm5ldC8yMDI2LzExLzIzL2ltcG9ydC1haS00ODItaHVhd2VpLWtlcm5lbC1iZW5jaG1hcmtzLWFpcmJvcm5lLWRyb25lLWRldGVjdGlvbi1hbmQtYS1uYXRpb25hbC1sYWJzLWFpLXNjaWVuY2UtYmVuY2htYXJrLw",
     "aHR0cHM6Ly93d3cub25ldXNlZnVsdGhpbmcub3JnL3AvcmVhbC1haS1hZ2VudHMtYW5kLXJlYWwtd29yaw",
@@ -5029,6 +5029,28 @@
       "isNew": false
     },
     {
+      "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLyVlZCU4MSViNCVlYiVhMSU5YyVlYiU5MyU5YyVlYSViMCU4MC0lZWIlODIlYjQtJWVjJTllJTkxJWVjJTk3JTg1LSVlYSViMyVhMCVlYyU5ZCU5OCVlYiVhMSU5Yy0lZWIlYTclOWQlZWMlYjMlYTQlZWIlOGIlYTQtJWVjJTk1JWE0JWVkJThhJWI4JWViJWExJTljJWVkJTk0JWJkLWFpLSVlYyU4MiVhYyVlYiViMyViNC8/dXRtX3NvdXJjZT1yc3MmdXRtX21lZGl1bT1yc3MmdXRtX2NhbXBhaWduPSUyNWVkJTI1ODElMjViNCUyNWViJTI1YTElMjU5YyUyNWViJTI1OTMlMjU5YyUyNWVhJTI1YjAlMjU4MC0lMjVlYiUyNTgyJTI1YjQtJTI1ZWMlMjU5ZSUyNTkxJTI1ZWMlMjU5NyUyNTg1LSUyNWVhJTI1YjMlMjVhMCUyNWVjJTI1OWQlMjU5OCUyNWViJTI1YTElMjU5Yy0lMjVlYiUyNWE3JTI1OWQlMjVlYyUyNWIzJTI1YTQlMjVlYiUyNThiJTI1YTQtJTI1ZWMlMjU5NSUyNWE0JTI1ZWQlMjU4YSUyNWI4JTI1ZWIlMjVhMSUyNTljJTI1ZWQlMjU5NCUyNWJkLWFpLSUyNWVjJTI1ODIlMjVhYyUyNWViJTI1YjMlMjViNA",
+      "title": "클로드가 내 작업 고의로 망쳤다… 앤트로픽, AI '사보타주' 의혹 전면 부인",
+      "source": "Tech42",
+      "sourceUrl": "https://www.tech42.co.kr/feed/",
+      "articleUrl": "https://www.tech42.co.kr/%ed%81%b4%eb%a1%9c%eb%93%9c%ea%b0%80-%eb%82%b4-%ec%9e%91%ec%97%85-%ea%b3%a0%ec%9d%98%eb%a1%9c-%eb%a7%9d%ec%b3%a4%eb%8b%a4-%ec%95%a4%ed%8a%b8%eb%a1%9c%ed%94%bd-ai-%ec%82%ac%eb%b3%b4/?utm_source=rss&utm_medium=rss&utm_campaign=%25ed%2581%25b4%25eb%25a1%259c%25eb%2593%259c%25ea%25b0%2580-%25eb%2582%25b4-%25ec%259e%2591%25ec%2597%2585-%25ea%25b3%25a0%25ec%259d%2598%25eb%25a1%259c-%25eb%25a7%259d%25ec%25b3%25a4%25eb%258b%25a4-%25ec%2595%25a4%25ed%258a%25b8%25eb%25a1%259c%25ed%2594%25bd-ai-%25ec%2582%25ac%25eb%25b3%25b4",
+      "thumbnailUrl": null,
+      "author": "앨리스",
+      "category": "AI + Korea",
+      "publishedAt": "2026-11-30T00:35:42.000Z",
+      "readingMinutes": 4,
+      "score": 100,
+      "whyItMatters": "한국어 기반으로 AI 산업과 정책 흐름을 빠르게 정리해준다.",
+      "excerpt": "미국 인공지능 기업 앤트로픽이 자사 챗봇 '클로드'가 인공지능 연구와 특정 개발 작업을 고의적으로 방해(사보타주)하도록 훈련됐다는 개발자 커뮤니티의 의혹을 전면 부인하고 나섰다.",
+      "tags": [
+        "tech42",
+        "테크요약",
+        "ai",
+        "앤트로픽"
+      ],
+      "isNew": true
+    },
+    {
       "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyL2FpLSVlYyU5NyU5MCVlYyU5ZCViNCVlYyVhMCU4NCVlZCU4YSViOCVlYiU4ZiU4NC0lZWMlODIlYWMlZWMlOWQlYjQlZWIlYjIlODQtJWVhJWIzJWI1JWVhJWIyJWE5LSVlZCU4NiViNSVlYiVhMSU5YyVlYiVhMSU5Yy0lZWMlYjklYjQlZWMlOGElYTQlZWQlOGQlYmMlZWMlOGElYTQlZWQlODIlYTQlZWElYjAlODAtJWViJTgyJWI0Lz91dG1fc291cmNlPXJzcyZ1dG1fbWVkaXVtPXJzcyZ1dG1fY2FtcGFpZ249YWktJTI1ZWMlMjU5NyUyNTkwJTI1ZWMlMjU5ZCUyNWI0JTI1ZWMlMjVhMCUyNTg0JTI1ZWQlMjU4YSUyNWI4JTI1ZWIlMjU4ZiUyNTg0LSUyNWVjJTI1ODIlMjVhYyUyNWVjJTI1OWQlMjViNCUyNWViJTI1YjIlMjU4NC0lMjVlYSUyNWIzJTI1YjUlMjVlYSUyNWIyJTI1YTktJTI1ZWQlMjU4NiUyNWI1JTI1ZWIlMjVhMSUyNTljJTI1ZWIlMjVhMSUyNTljLSUyNWVjJTI1YjklMjViNCUyNWVjJTI1OGElMjVhNCUyNWVkJTI1OGQlMjViYyUyNWVjJTI1OGElMjVhNCUyNWVkJTI1ODIlMjVhNCUyNWVhJTI1YjAlMjU4MC0lMjVlYiUyNTgyJTI1YjQ",
       "title": "AI 에이전트도 사이버 공격 통로로… 카스퍼스키가 내다본 2027년 공급망 위협",
       "source": "Tech42",
@@ -6321,25 +6343,6 @@
       "score": 100,
       "whyItMatters": "AI를 실제 업무 판단으로 연결해주는 현실 감각이 있다.",
       "excerpt": "If you go to your favorite social media site, you will find it full of posts that start to look suspiciously similar to each other:",
-      "tags": [
-        "one-useful-thing"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cub25ldXNlZnVsdGhpbmcub3JnL3AvdGhlLXNoYXBlLW9mLXRoZS10aGluZw",
-      "title": "The Shape of the Thing",
-      "source": "One Useful Thing",
-      "sourceUrl": "https://www.oneusefulthing.org/feed",
-      "articleUrl": "https://www.oneusefulthing.org/p/the-shape-of-the-thing",
-      "thumbnailUrl": null,
-      "author": "Ethan Mollick",
-      "category": "AI + Work",
-      "publishedAt": "2026-03-12T14:10:07.000Z",
-      "readingMinutes": 4,
-      "score": 100,
-      "whyItMatters": "AI를 실제 업무 판단으로 연결해주는 현실 감각이 있다.",
-      "excerpt": "Where we are right now, and what likely happens next",
       "tags": [
         "one-useful-thing"
       ],
