@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-12-05T03:56:23.795Z",
+  "fetchedAt": "2026-12-06T03:35:37.733Z",
   "todayPickIds": [
     "aHR0cHM6Ly9zdHJhdGVjaGVyeS5jb20vMjAyNi9zaGFycC10ZWNoLW9uLXZpZGVvLXRoZS1mdXR1cmUtb2Ytc2hvcHBpbmctdGhlLWFtYXpvbi1vYnN0YWNsZS1jcnlwdG9ncmFwaHktY29uY2VybnMv",
     "aHR0cHM6Ly93d3cubm9lbWFtYWcuY29tL3RoZS0yMDI2LWJlcmdncnVlbi1waGlsb3NvcGh5LXByaXplLWdvZXMtdG8tdGhvbWFzLW5hZ2Vs",
-    "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMi8wNC8xMTUwODA3L2Fpci1icmVhdGhpbmctZWxlY3RyaWMtcHJvcHVsc2lvbi1yYWNlLWZvci12ZXJ5LWxvdy1lYXJ0aC1vcmJpdC8",
     "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLyVlYyU4YSVhNCVlZCU4MyU4MCVlZCU4YSViOCVlYyU5NyU4NS0lZWMlOTUlODglZWQlODUlOGMlZWIlODIlOTgtJWVjJWIxJTg0JWViJTg0JTkwJWVjJWJkJTk0JWVkJThkJWJjJWViJWEwJTg4JWVjJTlkJWI0JWVjJTg1JTk4LTMwMCVlYyU5NiViNSVlYyU5YiU5MC0lZWQlODglYWMlZWMlOWUlOTAtJWVjJTljJWEwJWVjJWI5JTk4JWMyJWI3Lz91dG1fc291cmNlPXJzcyZ1dG1fbWVkaXVtPXJzcyZ1dG1fY2FtcGFpZ249JTI1ZWMlMjU4YSUyNWE0JTI1ZWQlMjU4MyUyNTgwJTI1ZWQlMjU4YSUyNWI4JTI1ZWMlMjU5NyUyNTg1LSUyNWVjJTI1OTUlMjU4OCUyNWVkJTI1ODUlMjU4YyUyNWViJTI1ODIlMjU5OC0lMjVlYyUyNWIxJTI1ODQlMjVlYiUyNTg0JTI1OTAlMjVlYyUyNWJkJTI1OTQlMjVlZCUyNThkJTI1YmMlMjVlYiUyNWEwJTI1ODglMjVlYyUyNTlkJTI1YjQlMjVlYyUyNTg1JTI1OTgtMzAwJTI1ZWMlMjU5NiUyNWI1JTI1ZWMlMjU5YiUyNTkwLSUyNWVkJTI1ODglMjVhYyUyNWVjJTI1OWUlMjU5MC0lMjVlYyUyNTljJTI1YTAlMjVlYyUyNWI5JTI1OTglMjVjMiUyNWI3",
+    "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMi8wMy8xMTUwNjI5L3RoZS1kb3dubG9hZC13aW5kLXNvbGFyLXJlbmV3YWJsZXMtYWktZW5jcnlwdGlvbi1mZWFycy8",
     "aHR0cHM6Ly93d3cub25ldXNlZnVsdGhpbmcub3JnL3AvdGhlLW9yZ2FuaXphdGlvbmFsLWFpLWdhcA"
   ],
   "sourceCount": 9,
@@ -228,47 +228,6 @@
       "excerpt": "It's not just chatbots anymore",
       "tags": [
         "one-useful-thing"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "aHR0cHM6Ly9zdHJhdGVjaGVyeS5jb20vMjAyNi9zaGFycC10ZWNoLW9uLXZpZGVvLXRoZS1mdXR1cmUtb2Ytc2hvcHBpbmctdGhlLWFtYXpvbi1vYnN0YWNsZS1jcnlwdG9ncmFwaHktY29uY2VybnMv",
-      "title": "Sharp Tech on Video: The Future of Shopping, The Amazon Obstacle, Cryptography Concerns",
-      "source": "Stratechery",
-      "sourceUrl": "https://stratechery.com/feed/",
-      "articleUrl": "https://stratechery.com/2026/sharp-tech-on-video-the-future-of-shopping-the-amazon-obstacle-cryptography-concerns/",
-      "thumbnailUrl": null,
-      "author": "Ben Thompson",
-      "category": "Business Strategy",
-      "publishedAt": "2026-12-04T11:34:51.000Z",
-      "readingMinutes": 4,
-      "score": 110,
-      "whyItMatters": "정보보다 해석, 속보보다 관점을 남기는 글에 가깝다.",
-      "excerpt": "Sharp Tech is available on video. You have three ways to consume it: YouTube, Spotify, and here on Stratechery",
-      "tags": [
-        "stratechery",
-        "daily update",
-        "sharp tech video"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "aHR0cHM6Ly9zdHJhdGVjaGVyeS5jb20vMjAyNi9hd3MtcmVpbnZlbnQtc3RydWN0dXJhbC1zZWN1cml0eS1jb250YWluaW5nLWFnZW50cy8",
-      "title": "AWS re:Invent, Structural Security, Ergo",
-      "source": "Stratechery",
-      "sourceUrl": "https://stratechery.com/feed/",
-      "articleUrl": "https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/",
-      "thumbnailUrl": null,
-      "author": "Ben Thompson",
-      "category": "Business Strategy",
-      "publishedAt": "2026-12-02T11:00:00.000Z",
-      "readingMinutes": 4,
-      "score": 110,
-      "whyItMatters": "정보보다 해석, 속보보다 관점을 남기는 글에 가깝다.",
-      "excerpt": "AWS' big annual announcement was strikingly coherent about how to effectively deliver agentic computing; even better, it came with a new open weights model.",
-      "tags": [
-        "stratechery",
-        "daily update"
       ],
       "isNew": false
     },
@@ -886,6 +845,27 @@
       "isNew": false
     },
     {
+      "id": "aHR0cHM6Ly9zdHJhdGVjaGVyeS5jb20vMjAyNi9zaGFycC10ZWNoLW9uLXZpZGVvLXRoZS1mdXR1cmUtb2Ytc2hvcHBpbmctdGhlLWFtYXpvbi1vYnN0YWNsZS1jcnlwdG9ncmFwaHktY29uY2VybnMv",
+      "title": "Sharp Tech on Video: The Future of Shopping, The Amazon Obstacle, Cryptography Concerns",
+      "source": "Stratechery",
+      "sourceUrl": "https://stratechery.com/feed/",
+      "articleUrl": "https://stratechery.com/2026/sharp-tech-on-video-the-future-of-shopping-the-amazon-obstacle-cryptography-concerns/",
+      "thumbnailUrl": null,
+      "author": "Ben Thompson",
+      "category": "Business Strategy",
+      "publishedAt": "2026-12-04T11:34:51.000Z",
+      "readingMinutes": 4,
+      "score": 106,
+      "whyItMatters": "정보보다 해석, 속보보다 관점을 남기는 글에 가깝다.",
+      "excerpt": "Sharp Tech is available on video. You have three ways to consume it: YouTube, Spotify, and here on Stratechery",
+      "tags": [
+        "stratechery",
+        "daily update",
+        "sharp tech video"
+      ],
+      "isNew": true
+    },
+    {
       "id": "aHR0cHM6Ly9zdHJhdGVjaGVyeS5jb20vMjAyNi9hbi1pbnRlcnZpZXctd2l0aC1hd3MtY2VvLW1hdHQtZ2FybWFuLWFib3V0LWF3c3MtcGFzdC1hbmQtZnV0dXJlLw",
       "title": "An Interview With AWS CEO Matt Garman About AWS’s Past and Future",
       "source": "Stratechery",
@@ -904,7 +884,27 @@
         "daily update",
         "interviews"
       ],
-      "isNew": true
+      "isNew": false
+    },
+    {
+      "id": "aHR0cHM6Ly9zdHJhdGVjaGVyeS5jb20vMjAyNi9hd3MtcmVpbnZlbnQtc3RydWN0dXJhbC1zZWN1cml0eS1jb250YWluaW5nLWFnZW50cy8",
+      "title": "AWS re:Invent, Structural Security, Ergo",
+      "source": "Stratechery",
+      "sourceUrl": "https://stratechery.com/feed/",
+      "articleUrl": "https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/",
+      "thumbnailUrl": null,
+      "author": "Ben Thompson",
+      "category": "Business Strategy",
+      "publishedAt": "2026-12-02T11:00:00.000Z",
+      "readingMinutes": 4,
+      "score": 106,
+      "whyItMatters": "정보보다 해석, 속보보다 관점을 남기는 글에 가깝다.",
+      "excerpt": "AWS' big annual announcement was strikingly coherent about how to effectively deliver agentic computing; even better, it came with a new open weights model.",
+      "tags": [
+        "stratechery",
+        "daily update"
+      ],
+      "isNew": false
     },
     {
       "id": "aHR0cHM6Ly9qYWNrLWNsYXJrLm5ldC8yMDI2LzExLzA5L2ltcG9ydC1haS00ODAtc2VsZi1zdXN0YWluaW5nLXNwYWNlLWVjb25vbWllcy1haS1mb3Itc2NpZW5jZS1wcm9ncmVzcy1hbmQtbWV0YS1idWlsZHMtcGVyZmVjdC1oYW5kcy1mb3ItYS1zdXBlcmludGVsbGlnZW5jZS8",
@@ -1163,26 +1163,6 @@
         "one-useful-thing"
       ],
       "isNew": false
-    },
-    {
-      "id": "aHR0cHM6Ly9zdHJhdGVjaGVyeS5jb20vMjAyNi9hZ2VudC1xdWVzdGlvbnMv",
-      "title": "2026.49: Agent Questions",
-      "source": "Stratechery",
-      "sourceUrl": "https://stratechery.com/feed/",
-      "articleUrl": "https://stratechery.com/2026/agent-questions/",
-      "thumbnailUrl": null,
-      "author": "Ben Thompson",
-      "category": "Business Strategy",
-      "publishedAt": "2026-12-04T18:00:00.000Z",
-      "readingMinutes": 4,
-      "score": 105,
-      "whyItMatters": "정보보다 해석, 속보보다 관점을 남기는 글에 가깝다.",
-      "excerpt": "The best Stratechery content from the week of November 30, 2026, including commerce and definitions, Amazon's full stack approach, and purges and politics.",
-      "tags": [
-        "stratechery",
-        "this week in stratechery"
-      ],
-      "isNew": true
     },
     {
       "id": "aHR0cHM6Ly9qYWNrLWNsYXJrLm5ldC8yMDI2LzExLzMwL2ltcG9ydC1haS00ODMtZ29vZ2xlcy1zZWxmLWhlYWxpbmctZGF0YWNlbnRlci1hdXRvbm9tb3VzLWVsZWN0cmljYWwtZW5naW5lZXJpbmctYWktYW5kLXRoZS1zY2llbnRpZmljLW1ldGhvZC8",
@@ -1793,25 +1773,6 @@
         "one-useful-thing"
       ],
       "isNew": false
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cubm9lbWFtYWcuY29tL3RoZS0yMDI2LWJlcmdncnVlbi1waGlsb3NvcGh5LXByaXplLWdvZXMtdG8tdGhvbWFzLW5hZ2Vs",
-      "title": "The 2026 Berggruen Philosophy Prize Goes To Thomas Nagel",
-      "source": "Noema",
-      "sourceUrl": "https://www.noemamag.com/feed/",
-      "articleUrl": "https://www.noemamag.com/the-2026-berggruen-philosophy-prize-goes-to-thomas-nagel",
-      "thumbnailUrl": null,
-      "author": "Nathan Gardels",
-      "category": "Philosophy",
-      "publishedAt": "2026-12-04T16:50:41.000Z",
-      "readingMinutes": 4,
-      "score": 104,
-      "whyItMatters": "기술 변화의 의미를 문명·인간 관점에서 깊게 해석한다.",
-      "excerpt": "The post The 2026 Berggruen Philosophy Prize Goes To Thomas Nagel appeared first on NOEMA.",
-      "tags": [
-        "noema"
-      ],
-      "isNew": true
     },
     {
       "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLyVlYiVhMSU5YyVlYSViNyViOCVlYyU5ZCViOCVlYiViNiU4MCVlZCU4NCViMC0lZWElYjIlYjAlZWMlYTAlOWMlYzIlYjclZWQlOWElOGMlZWMlOWQlOTgtJWVjJWIwJWI4JWVjJTg0JTlkJWVhJWI5JThjJWVjJWE3JTgwLWFpJWVhJWIwJTgwLSVlYiU4YyU4MCVlYyU4YiVhMCVlZCU5NSU5YyVlYiU4YiVhNC0lZWMlOTglYTQvP3V0bV9zb3VyY2U9cnNzJnV0bV9tZWRpdW09cnNzJnV0bV9jYW1wYWlnbj0lMjVlYiUyNWExJTI1OWMlMjVlYSUyNWI3JTI1YjglMjVlYyUyNTlkJTI1YjglMjVlYiUyNWI2JTI1ODAlMjVlZCUyNTg0JTI1YjAtJTI1ZWElMjViMiUyNWIwJTI1ZWMlMjVhMCUyNTljJTI1YzIlMjViNyUyNWVkJTI1OWElMjU4YyUyNWVjJTI1OWQlMjU5OC0lMjVlYyUyNWIwJTI1YjglMjVlYyUyNTg0JTI1OWQlMjVlYSUyNWI5JTI1OGMlMjVlYyUyNWE3JTI1ODAtYWklMjVlYSUyNWIwJTI1ODAtJTI1ZWIlMjU4YyUyNTgwJTI1ZWMlMjU4YiUyNWEwJTI1ZWQlMjU5NSUyNTljJTI1ZWIlMjU4YiUyNWE0LSUyNWVjJTI1OTglMjVhNA",
@@ -3979,27 +3940,6 @@
       "isNew": false
     },
     {
-      "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMi8wNC8xMTUwODA3L2Fpci1icmVhdGhpbmctZWxlY3RyaWMtcHJvcHVsc2lvbi1yYWNlLWZvci12ZXJ5LWxvdy1lYXJ0aC1vcmJpdC8",
-      "title": "Air-breathing engines are in a race for the lowest Earth orbits",
-      "source": "MIT Technology Review",
-      "sourceUrl": "https://www.technologyreview.com/feed/",
-      "articleUrl": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
-      "thumbnailUrl": null,
-      "author": "David Hambling",
-      "category": "AI + Society",
-      "publishedAt": "2026-12-04T10:00:00.000Z",
-      "readingMinutes": 4,
-      "score": 102,
-      "whyItMatters": "시의성과 사회적 함의를 함께 읽게 해주는 좋은 균형점이다.",
-      "excerpt": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for an extended period, ",
-      "tags": [
-        "mit-technology-review",
-        "space",
-        "app"
-      ],
-      "isNew": true
-    },
-    {
       "id": "aHR0cHM6Ly93d3cubm9lbWFtYWcuY29tL2ludGVsbGVjdHVhbC1kZWJ0LWFmdGVyLWdlbmVyYXRpdmUtYWk",
       "title": "Intellectual Debt After Generative AI",
       "source": "Noema",
@@ -4016,7 +3956,7 @@
       "tags": [
         "noema"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMi8wMy8xMTUwNjI5L3RoZS1kb3dubG9hZC13aW5kLXNvbGFyLXJlbmV3YWJsZXMtYWktZW5jcnlwdGlvbi1mZWFycy8",
@@ -4036,7 +3976,7 @@
         "mit-technology-review",
         "the download"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMC8yOS8xMTQ3ODI0L21vbml0b3ItYWktYWdlbnRzLWFjdGlvbnMtcmVhbC10aW1lLw",
@@ -4491,6 +4431,26 @@
         "space",
         "app",
         "mit technology review explains"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "aHR0cHM6Ly9zdHJhdGVjaGVyeS5jb20vMjAyNi9hZ2VudC1xdWVzdGlvbnMv",
+      "title": "2026.49: Agent Questions",
+      "source": "Stratechery",
+      "sourceUrl": "https://stratechery.com/feed/",
+      "articleUrl": "https://stratechery.com/2026/agent-questions/",
+      "thumbnailUrl": null,
+      "author": "Ben Thompson",
+      "category": "Business Strategy",
+      "publishedAt": "2026-12-04T18:00:00.000Z",
+      "readingMinutes": 4,
+      "score": 101,
+      "whyItMatters": "정보보다 해석, 속보보다 관점을 남기는 글에 가깝다.",
+      "excerpt": "The best Stratechery content from the week of November 30, 2026, including commerce and definitions, Amazon's full stack approach, and purges and politics.",
+      "tags": [
+        "stratechery",
+        "this week in stratechery"
       ],
       "isNew": true
     },
@@ -5317,6 +5277,25 @@
       "isNew": false
     },
     {
+      "id": "aHR0cHM6Ly93d3cubm9lbWFtYWcuY29tL3RoZS0yMDI2LWJlcmdncnVlbi1waGlsb3NvcGh5LXByaXplLWdvZXMtdG8tdGhvbWFzLW5hZ2Vs",
+      "title": "The 2026 Berggruen Philosophy Prize Goes To Thomas Nagel",
+      "source": "Noema",
+      "sourceUrl": "https://www.noemamag.com/feed/",
+      "articleUrl": "https://www.noemamag.com/the-2026-berggruen-philosophy-prize-goes-to-thomas-nagel",
+      "thumbnailUrl": null,
+      "author": "Nathan Gardels",
+      "category": "Philosophy",
+      "publishedAt": "2026-12-04T16:50:41.000Z",
+      "readingMinutes": 4,
+      "score": 100,
+      "whyItMatters": "기술 변화의 의미를 문명·인간 관점에서 깊게 해석한다.",
+      "excerpt": "The post The 2026 Berggruen Philosophy Prize Goes To Thomas Nagel appeared first on NOEMA.",
+      "tags": [
+        "noema"
+      ],
+      "isNew": true
+    },
+    {
       "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLyVlYyU4YSVhNCVlZCU4MyU4MCVlZCU4YSViOCVlYyU5NyU4NS0lZWMlOTUlODglZWQlODUlOGMlZWIlODIlOTgtJWVjJWIxJTg0JWViJTg0JTkwJWVjJWJkJTk0JWVkJThkJWJjJWViJWEwJTg4JWVjJTlkJWI0JWVjJTg1JTk4LTMwMCVlYyU5NiViNSVlYyU5YiU5MC0lZWQlODglYWMlZWMlOWUlOTAtJWVjJTljJWEwJWVjJWI5JTk4JWMyJWI3Lz91dG1fc291cmNlPXJzcyZ1dG1fbWVkaXVtPXJzcyZ1dG1fY2FtcGFpZ249JTI1ZWMlMjU4YSUyNWE0JTI1ZWQlMjU4MyUyNTgwJTI1ZWQlMjU4YSUyNWI4JTI1ZWMlMjU5NyUyNTg1LSUyNWVjJTI1OTUlMjU4OCUyNWVkJTI1ODUlMjU4YyUyNWViJTI1ODIlMjU5OC0lMjVlYyUyNWIxJTI1ODQlMjVlYiUyNTg0JTI1OTAlMjVlYyUyNWJkJTI1OTQlMjVlZCUyNThkJTI1YmMlMjVlYiUyNWEwJTI1ODglMjVlYyUyNTlkJTI1YjQlMjVlYyUyNTg1JTI1OTgtMzAwJTI1ZWMlMjU5NiUyNWI1JTI1ZWMlMjU5YiUyNTkwLSUyNWVkJTI1ODglMjVhYyUyNWVjJTI1OWUlMjU5MC0lMjVlYyUyNTljJTI1YTAlMjVlYyUyNWI5JTI1OTglMjVjMiUyNWI3",
       "title": "[스타트업 안테나] 채널코퍼레이션 300억원 투자 유치·마이리얼트립 크리에이트립 인수…라이드플럭스 국가 핵심과제 선정",
       "source": "Tech42",
@@ -5336,7 +5315,7 @@
         "ai스페라",
         "pfct"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLyVlYyU4YSVhNCVlYiVhNyU4OCVlZCU4YSViOCVlZCU4ZiViMCVlYSViOSU4YyVlYyVhNyU4MC0lZWIlODQlOTglZWIlYjMlYjglZWIlOGIlYTQtJWViJWE5JTk0JWVkJTgzJTgwLWFpLSVlYiVhZSVhNCVlYyVhNiU4OC0lZWMlYTQlOTElZWMlOGIlYWMtJWVjJWIwJWE4JWVjJTg0JWI4JWViJThjJTgwLSVlYSViOCViMC8/dXRtX3NvdXJjZT1yc3MmdXRtX21lZGl1bT1yc3MmdXRtX2NhbXBhaWduPSUyNWVjJTI1OGElMjVhNCUyNWViJTI1YTclMjU4OCUyNWVkJTI1OGElMjViOCUyNWVkJTI1OGYlMjViMCUyNWVhJTI1YjklMjU4YyUyNWVjJTI1YTclMjU4MC0lMjVlYiUyNTg0JTI1OTglMjVlYiUyNWIzJTI1YjglMjVlYiUyNThiJTI1YTQtJTI1ZWIlMjVhOSUyNTk0JTI1ZWQlMjU4MyUyNTgwLWFpLSUyNWViJTI1YWUlMjVhNCUyNWVjJTI1YTYlMjU4OC0lMjVlYyUyNWE0JTI1OTElMjVlYyUyNThiJTI1YWMtJTI1ZWMlMjViMCUyNWE4JTI1ZWMlMjU4NCUyNWI4JTI1ZWIlMjU4YyUyNTgwLSUyNWVhJTI1YjglMjViMA",
@@ -5358,7 +5337,7 @@
         "ai 뮤즈",
         "메타"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyL2FpJWVhJWIwJTgwLWFpJWViJWE1JWJjLSVlZCU4NCViOCVlYiVhMCVhNC0lZWQlOTYlODglZWIlOGIlYTQtJWVkJThkJWJjJWVkJTk0JThjJWViJWEwJTg5JWVjJThiJTljJWVkJThiJWIwLSVlZCU5NCU4NCVlYiVhMSVhMCVlZCU4YiViMCVlYyU5NiViNC0lZWIlYWElYTglZWIlOGQlYjgtJWViJTg1JWI4JWViJWE2JWIwLz91dG1fc291cmNlPXJzcyZ1dG1fbWVkaXVtPXJzcyZ1dG1fY2FtcGFpZ249YWklMjVlYSUyNWIwJTI1ODAtYWklMjVlYiUyNWE1JTI1YmMtJTI1ZWQlMjU4NCUyNWI4JTI1ZWIlMjVhMCUyNWE0LSUyNWVkJTI1OTYlMjU4OCUyNWViJTI1OGIlMjVhNC0lMjVlZCUyNThkJTI1YmMlMjVlZCUyNTk0JTI1OGMlMjVlYiUyNWEwJTI1ODklMjVlYyUyNThiJTI1OWMlMjVlZCUyNThiJTI1YjAtJTI1ZWQlMjU5NCUyNTg0JTI1ZWIlMjVhMSUyNWEwJTI1ZWQlMjU4YiUyNWIwJTI1ZWMlMjU5NiUyNWI0LSUyNWViJTI1YWElMjVhOCUyNWViJTI1OGQlMjViOC0lMjVlYiUyNTg1JTI1YjglMjVlYiUyNWE2JTI1YjA",
@@ -6346,6 +6325,25 @@
         "구글"
       ],
       "isNew": true
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cub25ldXNlZnVsdGhpbmcub3JnL3AvZmFibGUtNTItYW5kLWphZ2dlZC1hZ2k",
+      "title": "Fable 5.2 and Jagged AGI",
+      "source": "One Useful Thing",
+      "sourceUrl": "https://www.oneusefulthing.org/feed",
+      "articleUrl": "https://www.oneusefulthing.org/p/fable-52-and-jagged-agi",
+      "thumbnailUrl": null,
+      "author": "Ethan Mollick",
+      "category": "AI + Work",
+      "publishedAt": "2026-11-09T19:04:26.000Z",
+      "readingMinutes": 4,
+      "score": 100,
+      "whyItMatters": "AI를 실제 업무 판단으로 연결해주는 현실 감각이 있다.",
+      "excerpt": "General, often expert, and sometimes jagged",
+      "tags": [
+        "one-useful-thing"
+      ],
+      "isNew": false
     }
   ]
 }
