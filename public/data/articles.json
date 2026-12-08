@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-07T03:52:32.745Z",
+  "fetchedAt": "2026-12-08T07:56:31.573Z",
   "todayPickIds": [
-    "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLyVlYiVhZiViOC1uc2ElZWMlOWQlOTgtJWVjJTk2JTkxJWVjJTllJTkwJWViJTgyJWI0JWVjJTg0JWIxJWVjJTk1JTk0JWVkJTk4JWI4LSVlYyVhMCU4NCVlZCU5OSU5OC0lZWElYjIlYmQlZWElYjMlYTAlZWQlOGYlYWMlZWQlOGIlYjAlZWIlODQlYjclZWMlOWQlYjQtJWVjJWEwJTljJWVjJThiJTljJWVkJTk1JTljLSVlYSViOCViMC8/dXRtX3NvdXJjZT1yc3MmdXRtX21lZGl1bT1yc3MmdXRtX2NhbXBhaWduPSUyNWViJTI1YWYlMjViOC1uc2ElMjVlYyUyNTlkJTI1OTgtJTI1ZWMlMjU5NiUyNTkxJTI1ZWMlMjU5ZSUyNTkwJTI1ZWIlMjU4MiUyNWI0JTI1ZWMlMjU4NCUyNWIxJTI1ZWMlMjU5NSUyNTk0JTI1ZWQlMjU5OCUyNWI4LSUyNWVjJTI1YTAlMjU4NCUyNWVkJTI1OTklMjU5OC0lMjVlYSUyNWIyJTI1YmQlMjVlYSUyNWIzJTI1YTAlMjVlZCUyNThmJTI1YWMlMjVlZCUyNThiJTI1YjAlMjVlYiUyNTg0JTI1YjclMjVlYyUyNTlkJTI1YjQtJTI1ZWMlMjVhMCUyNTljJTI1ZWMlMjU4YiUyNTljJTI1ZWQlMjU5NSUyNTljLSUyNWVhJTI1YjglMjViMA",
-    "aHR0cHM6Ly9zdHJhdGVjaGVyeS5jb20vMjAyNi9zaGFycC10ZWNoLW9uLXZpZGVvLXRoZS1mdXR1cmUtb2Ytc2hvcHBpbmctdGhlLWFtYXpvbi1vYnN0YWNsZS1jcnlwdG9ncmFwaHktY29uY2VybnMv",
-    "aHR0cHM6Ly93d3cubm9lbWFtYWcuY29tL3RoZS0yMDI2LWJlcmdncnVlbi1waGlsb3NvcGh5LXByaXplLWdvZXMtdG8tdGhvbWFzLW5hZ2Vs",
-    "aHR0cHM6Ly93d3cub25ldXNlZnVsdGhpbmcub3JnL3AvdGhlLW9yZ2FuaXphdGlvbmFsLWFpLWdhcA",
-    "aHR0cHM6Ly9qYWNrLWNsYXJrLm5ldC8yMDI2LzExLzMwL2ltcG9ydC1haS00ODMtZ29vZ2xlcy1zZWxmLWhlYWxpbmctZGF0YWNlbnRlci1hdXRvbm9tb3VzLWVsZWN0cmljYWwtZW5naW5lZXJpbmctYWktYW5kLXRoZS1zY2llbnRpZmljLW1ldGhvZC8"
+    "aHR0cHM6Ly9qYWNrLWNsYXJrLm5ldC8yMDI2LzEyLzA3L2ltcG9ydC1haS00ODQtc2VtaS1hdXRvbm9tb3VzLWFpLXJlc2VhcmNoLWdvb2dsZXMtY2VsbC1sbG0tYW5kLWEtbG92ZS1sZXR0ZXItZm9yLWFuLWFpLw",
+    "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLyVlYyU4YSVhNCVlZCU4MyU4MCVlZCU4YSViOCVlYyU5NyU4NS0lZWMlOTUlODglZWQlODUlOGMlZWIlODIlOTgtJWVjJThiJTljJWViJWE2JWFjJWVjJWE2JTg4JWViJWIyJWE0JWVjJWIyJTk4JWVjJThhJWE0LWslZWIlYjclYjAlZWQlOGIlYjAtJWVjJThhJWE0JWVkJTgzJTgwJWVkJThhJWI4JWVjJTk3JTg1LSVlZCU4OCVhYyVlYyU5ZSU5MC8/dXRtX3NvdXJjZT1yc3MmdXRtX21lZGl1bT1yc3MmdXRtX2NhbXBhaWduPSUyNWVjJTI1OGElMjVhNCUyNWVkJTI1ODMlMjU4MCUyNWVkJTI1OGElMjViOCUyNWVjJTI1OTclMjU4NS0lMjVlYyUyNTk1JTI1ODglMjVlZCUyNTg1JTI1OGMlMjVlYiUyNTgyJTI1OTgtJTI1ZWMlMjU4YiUyNTljJTI1ZWIlMjVhNiUyNWFjJTI1ZWMlMjVhNiUyNTg4JTI1ZWIlMjViMiUyNWE0JTI1ZWMlMjViMiUyNTk4JTI1ZWMlMjU4YSUyNWE0LWslMjVlYiUyNWI3JTI1YjAlMjVlZCUyNThiJTI1YjAtJTI1ZWMlMjU4YSUyNWE0JTI1ZWQlMjU4MyUyNTgwJTI1ZWQlMjU4YSUyNWI4JTI1ZWMlMjU5NyUyNTg1LSUyNWVkJTI1ODglMjVhYyUyNWVjJTI1OWUlMjU5MA",
+    "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMi8wNy8xMTUxMjUzL29wZW5haXMtY2hpZWYtc2NpZW50aXN0LXdlLW11c3QtZXN0YWJsaXNoLWEtc3RvcHBpbmctcG9pbnQv",
+    "aHR0cHM6Ly9zdHJhdGVjaGVyeS5jb20vMjAyNi9lbmNyeXB0aW9uLWFuZC1haS1lbGxpcHRpYy1jdXJ2ZS1jcnlwdG9ncmFwaHktbnNhLW5hdGlvbmFsaXphdGlvbi8",
+    "aHR0cHM6Ly93d3cub25ldXNlZnVsdGhpbmcub3JnL3AvcmVhbC1haS1hZ2VudHMtYW5kLXJlYWwtd29yaw"
   ],
   "sourceCount": 9,
   "articleCount": 300,
@@ -66,6 +66,26 @@
         "one-useful-thing"
       ],
       "isNew": false
+    },
+    {
+      "id": "aHR0cHM6Ly9qYWNrLWNsYXJrLm5ldC8yMDI2LzEyLzA3L2ltcG9ydC1haS00ODQtc2VtaS1hdXRvbm9tb3VzLWFpLXJlc2VhcmNoLWdvb2dsZXMtY2VsbC1sbG0tYW5kLWEtbG92ZS1sZXR0ZXItZm9yLWFuLWFpLw",
+      "title": "Import AI 484: Semi-autonomous AI research; Google’s cell LLM; and a love letter for an AI",
+      "source": "Import AI",
+      "sourceUrl": "https://jack-clark.net/feed/",
+      "articleUrl": "https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/",
+      "thumbnailUrl": "https://i0.wp.com/jack-clark.net/wp-content/uploads/2026/12/https3A2F2Fsubstack-post-media.s3.amazonaws.com2Fpublic2Fimages2Fd6d17996-2bef-40a4-abe3-be72a0e8a227_258x258-DaW1uz.png?resize=150%2C150&amp;ssl=1",
+      "author": "Jack Clark",
+      "category": "Research",
+      "publishedAt": "2026-12-07T14:02:45.000Z",
+      "readingMinutes": 4,
+      "score": 114,
+      "whyItMatters": "AI 연구의 실전 감도와 산업 변화의 속도를 동시에 잡게 해준다.",
+      "excerpt": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. A shorter issue than usual this week because one of my kids has a fever so my weekend has been spent replenishing popsicl",
+      "tags": [
+        "import-ai",
+        "uncategorized"
+      ],
+      "isNew": true
     },
     {
       "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8wOC8xMC8xMTQxNTExL3RoZXNlLXN0YXJ0dXBzLWFyZS1jaGFzaW5nLXRoZS1uZXh0LWJpZy10aGluZy1pbi1sbG1zLw",
@@ -273,6 +293,28 @@
       "isNew": false
     },
     {
+      "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMi8wNy8xMTUxMjUzL29wZW5haXMtY2hpZWYtc2NpZW50aXN0LXdlLW11c3QtZXN0YWJsaXNoLWEtc3RvcHBpbmctcG9pbnQv",
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/feed/",
+      "articleUrl": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "thumbnailUrl": null,
+      "author": "Will Douglas Heaven",
+      "category": "AI + Society",
+      "publishedAt": "2026-12-07T11:21:08.000Z",
+      "readingMinutes": 4,
+      "score": 109,
+      "whyItMatters": "시의성과 사회적 함의를 함께 읽게 해주는 좋은 균형점이다.",
+      "excerpt": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. ",
+      "tags": [
+        "mit-technology-review",
+        "artificial intelligence",
+        "app",
+        "summary"
+      ],
+      "isNew": true
+    },
+    {
       "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMC8xOS8xMTQ3MTQ5L3dlLXdlcmUtbG9va2luZy1hdC1pdC13cm9uZy10aGUtZXhwbG9zaXZlLWNsYWltLXRoYXRzLXVwZW5kZWQtdGhlLWFpLXdvcmxkLw",
       "title": "“We were looking at it wrong”: The explosive claim that’s upended the AI world",
       "source": "MIT Technology Review",
@@ -420,25 +462,6 @@
         "ai 에이전트"
       ],
       "isNew": true
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cub25ldXNlZnVsdGhpbmcub3JnL3AvdGhlLW9yZ2FuaXphdGlvbmFsLWFpLWdhcA",
-      "title": "The Organizational AI Gap",
-      "source": "One Useful Thing",
-      "sourceUrl": "https://www.oneusefulthing.org/feed",
-      "articleUrl": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
-      "thumbnailUrl": null,
-      "author": "Ethan Mollick",
-      "category": "AI + Work",
-      "publishedAt": "2026-11-30T22:03:20.000Z",
-      "readingMinutes": 4,
-      "score": 108,
-      "whyItMatters": "AI를 실제 업무 판단으로 연결해주는 현실 감각이 있다.",
-      "excerpt": "Single-player AIs in a multiplayer world",
-      "tags": [
-        "one-useful-thing"
-      ],
-      "isNew": false
     },
     {
       "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLyVlZCU5NSU5YyVlYSViNSVhZC0lZWElYjglODglZWMlOWMlYjUlZWElYjYlOGMtJWVkJTlkJTk0JWViJTkzJWEwLWFpLSVlZCU5NSViNCVlZCU4MiViOS0lZWIlYjIlOTQlZWMlOWQlYjglZWMlOWQlODAtMjYlZWMlODQlYjgtJWVjJWE0JTkxJWVhJWI1JWFkJWVjJTlkJWI4LSVlYiU4YiViOSVlYyU4MiVhYyVlYyU5ZSU5MCVlYiU4YSU5NC8/dXRtX3NvdXJjZT1yc3MmdXRtX21lZGl1bT1yc3MmdXRtX2NhbXBhaWduPSUyNWVkJTI1OTUlMjU5YyUyNWVhJTI1YjUlMjVhZC0lMjVlYSUyNWI4JTI1ODglMjVlYyUyNTljJTI1YjUlMjVlYSUyNWI2JTI1OGMtJTI1ZWQlMjU5ZCUyNTk0JTI1ZWIlMjU5MyUyNWEwLWFpLSUyNWVkJTI1OTUlMjViNCUyNWVkJTI1ODIlMjViOS0lMjVlYiUyNWIyJTI1OTQlMjVlYyUyNTlkJTI1YjglMjVlYyUyNTlkJTI1ODAtMjYlMjVlYyUyNTg0JTI1YjgtJTI1ZWMlMjVhNCUyNTkxJTI1ZWElMjViNSUyNWFkJTI1ZWMlMjU5ZCUyNWI4LSUyNWViJTI1OGIlMjViOSUyNWVjJTI1ODIlMjVhYyUyNWVjJTI1OWUlMjU5MCUyNWViJTI1OGElMjU5NA",
@@ -845,25 +868,24 @@
       "isNew": false
     },
     {
-      "id": "aHR0cHM6Ly9zdHJhdGVjaGVyeS5jb20vMjAyNi9zaGFycC10ZWNoLW9uLXZpZGVvLXRoZS1mdXR1cmUtb2Ytc2hvcHBpbmctdGhlLWFtYXpvbi1vYnN0YWNsZS1jcnlwdG9ncmFwaHktY29uY2VybnMv",
-      "title": "Sharp Tech on Video: The Future of Shopping, The Amazon Obstacle, Cryptography Concerns",
+      "id": "aHR0cHM6Ly9zdHJhdGVjaGVyeS5jb20vMjAyNi9lbmNyeXB0aW9uLWFuZC1haS1lbGxpcHRpYy1jdXJ2ZS1jcnlwdG9ncmFwaHktbnNhLW5hdGlvbmFsaXphdGlvbi8",
+      "title": "Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization",
       "source": "Stratechery",
       "sourceUrl": "https://stratechery.com/feed/",
-      "articleUrl": "https://stratechery.com/2026/sharp-tech-on-video-the-future-of-shopping-the-amazon-obstacle-cryptography-concerns/",
+      "articleUrl": "https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization/",
       "thumbnailUrl": null,
       "author": "Ben Thompson",
       "category": "Business Strategy",
-      "publishedAt": "2026-12-04T11:34:51.000Z",
+      "publishedAt": "2026-12-07T11:00:00.000Z",
       "readingMinutes": 4,
       "score": 106,
-      "whyItMatters": "정보보다 해석, 속보보다 관점을 남기는 글에 가깝다.",
-      "excerpt": "Sharp Tech is available on video. You have three ways to consume it: YouTube, Spotify, and here on Stratechery",
+      "whyItMatters": "AI 변화가 사회와 일에 어떤 파장을 만드는지 읽게 해준다.",
+      "excerpt": "A cryptography primer, including what we do and do not know about recent breakthroughs, and how the NSA's privileged position is fundamentally changing.",
       "tags": [
         "stratechery",
-        "daily update",
-        "sharp tech video"
+        "daily update"
       ],
-      "isNew": false
+      "isNew": true
     },
     {
       "id": "aHR0cHM6Ly9zdHJhdGVjaGVyeS5jb20vMjAyNi9hd3MtcmVpbnZlbnQtc3RydWN0dXJhbC1zZWN1cml0eS1jb250YWluaW5nLWFnZW50cy8",
@@ -882,6 +904,25 @@
       "tags": [
         "stratechery",
         "daily update"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cub25ldXNlZnVsdGhpbmcub3JnL3AvdGhlLW9yZ2FuaXphdGlvbmFsLWFpLWdhcA",
+      "title": "The Organizational AI Gap",
+      "source": "One Useful Thing",
+      "sourceUrl": "https://www.oneusefulthing.org/feed",
+      "articleUrl": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+      "thumbnailUrl": null,
+      "author": "Ethan Mollick",
+      "category": "AI + Work",
+      "publishedAt": "2026-11-30T22:03:20.000Z",
+      "readingMinutes": 4,
+      "score": 106,
+      "whyItMatters": "AI를 실제 업무 판단으로 연결해주는 현실 감각이 있다.",
+      "excerpt": "Single-player AIs in a multiplayer world",
+      "tags": [
+        "one-useful-thing"
       ],
       "isNew": false
     },
@@ -1140,26 +1181,6 @@
       "excerpt": "Which AIs to use, and how to use them",
       "tags": [
         "one-useful-thing"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "aHR0cHM6Ly9qYWNrLWNsYXJrLm5ldC8yMDI2LzExLzMwL2ltcG9ydC1haS00ODMtZ29vZ2xlcy1zZWxmLWhlYWxpbmctZGF0YWNlbnRlci1hdXRvbm9tb3VzLWVsZWN0cmljYWwtZW5naW5lZXJpbmctYWktYW5kLXRoZS1zY2llbnRpZmljLW1ldGhvZC8",
-      "title": "Import AI 483: Google’s self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
-      "source": "Import AI",
-      "sourceUrl": "https://jack-clark.net/feed/",
-      "articleUrl": "https://jack-clark.net/2026/11/30/import-ai-483-googles-self-healing-datacenter-autonomous-electrical-engineering-ai-and-the-scientific-method/",
-      "thumbnailUrl": "https://i0.wp.com/jack-clark.net/wp-content/uploads/2026/11/https3A2F2Fsubstack-post-media.s3.amazonaws.com2Fpublic2Fimages2Fd6d17996-2bef-40a4-abe3-be72a0e8a227_258x258-4lVAqV.png?resize=150%2C150&amp;ssl=1",
-      "author": "Jack Clark",
-      "category": "Research",
-      "publishedAt": "2026-11-30T13:31:36.000Z",
-      "readingMinutes": 4,
-      "score": 105,
-      "whyItMatters": "AI 연구의 실전 감도와 산업 변화의 속도를 동시에 잡게 해준다.",
-      "excerpt": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. Subscribe now WorldLeague says powerful AI systems are beginning to get good at general-purpose robotics:…Once AI systems",
-      "tags": [
-        "import-ai",
-        "uncategorized"
       ],
       "isNew": false
     },
@@ -3081,6 +3102,48 @@
       "isNew": false
     },
     {
+      "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLyVlYyU4YSVhNCVlZCU4MyU4MCVlZCU4YSViOCVlYyU5NyU4NS0lZWMlOTUlODglZWQlODUlOGMlZWIlODIlOTgtJWVjJThiJTljJWViJWE2JWFjJWVjJWE2JTg4JWViJWIyJWE0JWVjJWIyJTk4JWVjJThhJWE0LWslZWIlYjclYjAlZWQlOGIlYjAtJWVjJThhJWE0JWVkJTgzJTgwJWVkJThhJWI4JWVjJTk3JTg1LSVlZCU4OCVhYyVlYyU5ZSU5MC8/dXRtX3NvdXJjZT1yc3MmdXRtX21lZGl1bT1yc3MmdXRtX2NhbXBhaWduPSUyNWVjJTI1OGElMjVhNCUyNWVkJTI1ODMlMjU4MCUyNWVkJTI1OGElMjViOCUyNWVjJTI1OTclMjU4NS0lMjVlYyUyNTk1JTI1ODglMjVlZCUyNTg1JTI1OGMlMjVlYiUyNTgyJTI1OTgtJTI1ZWMlMjU4YiUyNTljJTI1ZWIlMjVhNiUyNWFjJTI1ZWMlMjVhNiUyNTg4JTI1ZWIlMjViMiUyNWE0JTI1ZWMlMjViMiUyNTk4JTI1ZWMlMjU4YSUyNWE0LWslMjVlYiUyNWI3JTI1YjAlMjVlZCUyNThiJTI1YjAtJTI1ZWMlMjU4YSUyNWE0JTI1ZWQlMjU4MyUyNTgwJTI1ZWQlMjU4YSUyNWI4JTI1ZWMlMjU5NyUyNTg1LSUyNWVkJTI1ODglMjVhYyUyNWVjJTI1OWUlMjU5MA",
+      "title": "[스타트업 안테나] 시리즈벤처스 K뷰티 스타트업 투자·모빌테크 90억원 규모 국책과제 선정…유비파이 AI 자율비행 기술 공개",
+      "source": "Tech42",
+      "sourceUrl": "https://www.tech42.co.kr/feed/",
+      "articleUrl": "https://www.tech42.co.kr/%ec%8a%a4%ed%83%80%ed%8a%b8%ec%97%85-%ec%95%88%ed%85%8c%eb%82%98-%ec%8b%9c%eb%a6%ac%ec%a6%88%eb%b2%a4%ec%b2%98%ec%8a%a4-k%eb%b7%b0%ed%8b%b0-%ec%8a%a4%ed%83%80%ed%8a%b8%ec%97%85-%ed%88%ac%ec%9e%90/?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%258a%25a4%25ed%2583%2580%25ed%258a%25b8%25ec%2597%2585-%25ec%2595%2588%25ed%2585%258c%25eb%2582%2598-%25ec%258b%259c%25eb%25a6%25ac%25ec%25a6%2588%25eb%25b2%25a4%25ec%25b2%2598%25ec%258a%25a4-k%25eb%25b7%25b0%25ed%258b%25b0-%25ec%258a%25a4%25ed%2583%2580%25ed%258a%25b8%25ec%2597%2585-%25ed%2588%25ac%25ec%259e%2590",
+      "thumbnailUrl": null,
+      "author": "황정호 기자",
+      "category": "AI + Korea",
+      "publishedAt": "2026-12-08T01:42:58.000Z",
+      "readingMinutes": 4,
+      "score": 103,
+      "whyItMatters": "한국어 기반으로 AI 산업과 정책 흐름을 빠르게 정리해준다.",
+      "excerpt": "8일 국내 스타트업들이 연말을 맞아 인공지능(AI)을 기반으로 한 기술 고도화와 글로벌 시장 진출에 속도를 내고 있다. 시리즈벤처스는 K뷰티 브랜드의 북미 진출을 지원하는 스타트업에 초기 투자를 단행했으며, 모빌테크는 약 90억원 규모의 피지컬 AI 기술 개발 국책과제 주관기관으로 선정됐다. 유비파이는 독자 개발한 비전 AI 기반 자율비행 기술을 공개했다.",
+      "tags": [
+        "tech42",
+        "스타트업",
+        "구니스",
+        "그레이박스"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMi8wNy8xMTUxMjc1L3RoZS1kb3dubG9hZC1vcGVuYWktY2hpZWYtc2NpZW50aXN0LWFpLXNsb3dkb3duLw",
+      "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/feed/",
+      "articleUrl": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+      "thumbnailUrl": null,
+      "author": "Thomas Macaulay",
+      "category": "AI + Society",
+      "publishedAt": "2026-12-07T13:10:00.000Z",
+      "readingMinutes": 4,
+      "score": 103,
+      "whyItMatters": "시의성과 사회적 함의를 함께 읽게 해주는 좋은 균형점이다.",
+      "excerpt": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. OpenAI’s chief scientist: “We must establish a stopping point” —Will Douglas Heaven Each time I speak ",
+      "tags": [
+        "mit-technology-review",
+        "the download"
+      ],
+      "isNew": true
+    },
+    {
       "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLyVlYyU4YSVhNCVlZCU4MyU4MCVlZCU4YSViOCVlYyU5NyU4NS0lZWMlOTUlODglZWQlODUlOGMlZWIlODIlOTgtJWViJWE5JTk0JWViJTk0JTk0JWVkJThjJTk0LSVlYiViMyU5MSVlYyU5ZCU5OCVlYyU5YiU5MC0xMDAwJWVhJWIzJWIzLSVlYiU4ZiU4YyVlZCU4YyU4YyVjMiViNyVlYyU4MiVhYyVlYyU5ZCViNCVlYyU5OCVhNCVlYiU4YiU4OS8/dXRtX3NvdXJjZT1yc3MmdXRtX21lZGl1bT1yc3MmdXRtX2NhbXBhaWduPSUyNWVjJTI1OGElMjVhNCUyNWVkJTI1ODMlMjU4MCUyNWVkJTI1OGElMjViOCUyNWVjJTI1OTclMjU4NS0lMjVlYyUyNTk1JTI1ODglMjVlZCUyNTg1JTI1OGMlMjVlYiUyNTgyJTI1OTgtJTI1ZWIlMjVhOSUyNTk0JTI1ZWIlMjU5NCUyNTk0JTI1ZWQlMjU4YyUyNTk0LSUyNWViJTI1YjMlMjU5MSUyNWVjJTI1OWQlMjU5OCUyNWVjJTI1OWIlMjU5MC0xMDAwJTI1ZWElMjViMyUyNWIzLSUyNWViJTI1OGYlMjU4YyUyNWVkJTI1OGMlMjU4YyUyNWMyJTI1YjclMjVlYyUyNTgyJTI1YWMlMjVlYyUyNTlkJTI1YjQlMjVlYyUyNTk4JTI1YTQlMjVlYiUyNThiJTI1ODk",
       "title": "[스타트업 안테나] 메디팔 병의원 1000곳 돌파·사이오닉에이아이 문서 AI 세계 1위… 미트프로이데·인포시즈 팁스 선정",
       "source": "Tech42",
@@ -3123,6 +3186,26 @@
         "eu"
       ],
       "isNew": true
+    },
+    {
+      "id": "aHR0cHM6Ly9qYWNrLWNsYXJrLm5ldC8yMDI2LzExLzMwL2ltcG9ydC1haS00ODMtZ29vZ2xlcy1zZWxmLWhlYWxpbmctZGF0YWNlbnRlci1hdXRvbm9tb3VzLWVsZWN0cmljYWwtZW5naW5lZXJpbmctYWktYW5kLXRoZS1zY2llbnRpZmljLW1ldGhvZC8",
+      "title": "Import AI 483: Google’s self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+      "source": "Import AI",
+      "sourceUrl": "https://jack-clark.net/feed/",
+      "articleUrl": "https://jack-clark.net/2026/11/30/import-ai-483-googles-self-healing-datacenter-autonomous-electrical-engineering-ai-and-the-scientific-method/",
+      "thumbnailUrl": "https://i0.wp.com/jack-clark.net/wp-content/uploads/2026/11/https3A2F2Fsubstack-post-media.s3.amazonaws.com2Fpublic2Fimages2Fd6d17996-2bef-40a4-abe3-be72a0e8a227_258x258-4lVAqV.png?resize=150%2C150&amp;ssl=1",
+      "author": "Jack Clark",
+      "category": "Research",
+      "publishedAt": "2026-11-30T13:31:36.000Z",
+      "readingMinutes": 4,
+      "score": 103,
+      "whyItMatters": "AI 연구의 실전 감도와 산업 변화의 속도를 동시에 잡게 해준다.",
+      "excerpt": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. Subscribe now WorldLeague says powerful AI systems are beginning to get good at general-purpose robotics:…Once AI systems",
+      "tags": [
+        "import-ai",
+        "uncategorized"
+      ],
+      "isNew": false
     },
     {
       "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLyVlYyU4YSVhNCVlZCU4MyU4MCVlZCU4YSViOCVlYyU5NyU4NS0lZWMlOTUlODglZWQlODUlOGMlZWIlODIlOTgtJWVhJWIwJTk5JWViJThiJWE0JWMyJWI3JWVkJTgxJWI0JWViJTlkJWJjJWVjJThkJWI4LSVlZCU4YyU4MSVlYyU4YSVhNC0lZWMlODQlYTAlZWMlYTAlOTUtJWViJTk0JWE1JWVkJTk1JTkxJWVjJTg2JThjJWVjJThhJWE0Lz91dG1fc291cmNlPXJzcyZ1dG1fbWVkaXVtPXJzcyZ1dG1fY2FtcGFpZ249JTI1ZWMlMjU4YSUyNWE0JTI1ZWQlMjU4MyUyNTgwJTI1ZWQlMjU4YSUyNWI4JTI1ZWMlMjU5NyUyNTg1LSUyNWVjJTI1OTUlMjU4OCUyNWVkJTI1ODUlMjU4YyUyNWViJTI1ODIlMjU5OC0lMjVlYSUyNWIwJTI1OTklMjVlYiUyNThiJTI1YTQlMjVjMiUyNWI3JTI1ZWQlMjU4MSUyNWI0JTI1ZWIlMjU5ZCUyNWJjJTI1ZWMlMjU4ZCUyNWI4LSUyNWVkJTI1OGMlMjU4MSUyNWVjJTI1OGElMjVhNC0lMjVlYyUyNTg0JTI1YTAlMjVlYyUyNWEwJTI1OTUtJTI1ZWIlMjU5NCUyNWE1JTI1ZWQlMjU5NSUyNTkxJTI1ZWMlMjU4NiUyNThjJTI1ZWMlMjU4YSUyNWE0",
@@ -3919,6 +4002,27 @@
       "isNew": false
     },
     {
+      "id": "aHR0cHM6Ly9zdHJhdGVjaGVyeS5jb20vMjAyNi9zaGFycC10ZWNoLW9uLXZpZGVvLXRoZS1mdXR1cmUtb2Ytc2hvcHBpbmctdGhlLWFtYXpvbi1vYnN0YWNsZS1jcnlwdG9ncmFwaHktY29uY2VybnMv",
+      "title": "Sharp Tech on Video: The Future of Shopping, The Amazon Obstacle, Cryptography Concerns",
+      "source": "Stratechery",
+      "sourceUrl": "https://stratechery.com/feed/",
+      "articleUrl": "https://stratechery.com/2026/sharp-tech-on-video-the-future-of-shopping-the-amazon-obstacle-cryptography-concerns/",
+      "thumbnailUrl": null,
+      "author": "Ben Thompson",
+      "category": "Business Strategy",
+      "publishedAt": "2026-12-04T11:34:51.000Z",
+      "readingMinutes": 4,
+      "score": 102,
+      "whyItMatters": "정보보다 해석, 속보보다 관점을 남기는 글에 가깝다.",
+      "excerpt": "Sharp Tech is available on video. You have three ways to consume it: YouTube, Spotify, and here on Stratechery",
+      "tags": [
+        "stratechery",
+        "daily update",
+        "sharp tech video"
+      ],
+      "isNew": false
+    },
+    {
       "id": "aHR0cHM6Ly9zdHJhdGVjaGVyeS5jb20vMjAyNi9hbi1pbnRlcnZpZXctd2l0aC1hd3MtY2VvLW1hdHQtZ2FybWFuLWFib3V0LWF3c3MtcGFzdC1hbmQtZnV0dXJlLw",
       "title": "An Interview With AWS CEO Matt Garman About AWS’s Past and Future",
       "source": "Stratechery",
@@ -4396,44 +4500,26 @@
       "isNew": true
     },
     {
-      "id": "aHR0cHM6Ly9zdHJhdGVjaGVyeS5jb20vMjAyNi9hZ2VudC1xdWVzdGlvbnMv",
-      "title": "2026.49: Agent Questions",
-      "source": "Stratechery",
-      "sourceUrl": "https://stratechery.com/feed/",
-      "articleUrl": "https://stratechery.com/2026/agent-questions/",
+      "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMi8wNy8xMTUxNDMxL2Fpcy1jcnlwdG9ncmFwaHktc2NhcmUtZXhwb3NlZC1hLWNvbW11bmljYXRpb24tcHJvYmxlbS10aGF0LWlzbnQtZ29pbmctYXdheS8",
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/feed/",
+      "articleUrl": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
       "thumbnailUrl": null,
-      "author": "Ben Thompson",
-      "category": "Business Strategy",
-      "publishedAt": "2026-12-04T18:00:00.000Z",
+      "author": "James O'Donnell",
+      "category": "AI + Society",
+      "publishedAt": "2026-12-07T18:28:21.000Z",
       "readingMinutes": 4,
       "score": 101,
-      "whyItMatters": "정보보다 해석, 속보보다 관점을 남기는 글에 가깝다.",
-      "excerpt": "The best Stratechery content from the week of November 30, 2026, including commerce and definitions, Amazon's full stack approach, and purges and politics.",
+      "whyItMatters": "시의성과 사회적 함의를 함께 읽게 해주는 좋은 균형점이다.",
+      "excerpt": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly dif",
       "tags": [
-        "stratechery",
-        "this week in stratechery"
+        "mit-technology-review",
+        "artificial intelligence",
+        "app",
+        "artificial intelligence"
       ],
-      "isNew": false
-    },
-    {
-      "id": "aHR0cHM6Ly9zdHJhdGVjaGVyeS5jb20vMjAyNi9hZ2VudGljLWNvbW1lcmNlLWFuZC1jYXJ0LWNvbnN0cnVjdGlvbi8",
-      "title": "Agentic Commerce and Cart Construction",
-      "source": "Stratechery",
-      "sourceUrl": "https://stratechery.com/feed/",
-      "articleUrl": "https://stratechery.com/2026/agentic-commerce-and-cart-construction/",
-      "thumbnailUrl": null,
-      "author": "Ben Thompson",
-      "category": "Business Strategy",
-      "publishedAt": "2026-11-30T11:00:00.000Z",
-      "readingMinutes": 4,
-      "score": 101,
-      "whyItMatters": "정보보다 해석, 속보보다 관점을 남기는 글에 가깝다.",
-      "excerpt": "Agentic commerce is misunderstood: the purchase isn't the point; having a partner who solves problems — and constructs carts — is the future, and Meta's big opportunity.",
-      "tags": [
-        "stratechery",
-        "articles"
-      ],
-      "isNew": false
+      "isNew": true
     },
     {
       "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLyVlYyU4YSVhNCVlZCU4MyU4MCVlZCU4YSViOCVlYyU5NyU4NS0lZWMlOTUlODglZWQlODUlOGMlZWIlODIlOTgtJWVjJTlhJWIwJWViJTgyJTk4JWVjJThhJWE0JWVkJTg1JTk0JWViJTlkJWJjLTUwJWVjJTk2JWI1JWVjJTliJTkwLXJkLSVlYyVhNyU4MCVlYyU5YiU5MC0lZWQlOTklOTUlZWIlYjMlYjQtc2R0LSVlYyU5NiU5MS8/dXRtX3NvdXJjZT1yc3MmdXRtX21lZGl1bT1yc3MmdXRtX2NhbXBhaWduPSUyNWVjJTI1OGElMjVhNCUyNWVkJTI1ODMlMjU4MCUyNWVkJTI1OGElMjViOCUyNWVjJTI1OTclMjU4NS0lMjVlYyUyNTk1JTI1ODglMjVlZCUyNTg1JTI1OGMlMjVlYiUyNTgyJTI1OTgtJTI1ZWMlMjU5YSUyNWIwJTI1ZWIlMjU4MiUyNTk4JTI1ZWMlMjU4YSUyNWE0JTI1ZWQlMjU4NSUyNTk0JTI1ZWIlMjU5ZCUyNWJjLTUwJTI1ZWMlMjU5NiUyNWI1JTI1ZWMlMjU5YiUyNTkwLXJkLSUyNWVjJTI1YTclMjU4MCUyNWVjJTI1OWIlMjU5MC0lMjVlZCUyNTk5JTI1OTUlMjVlYiUyNWIzJTI1YjQtc2R0LSUyNWVjJTI1OTYlMjU5MQ",
@@ -5302,25 +5388,6 @@
         "애니싱"
       ],
       "isNew": true
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cubm9lbWFtYWcuY29tL3RoZS0yMDI2LWJlcmdncnVlbi1waGlsb3NvcGh5LXByaXplLWdvZXMtdG8tdGhvbWFzLW5hZ2Vs",
-      "title": "The 2026 Berggruen Philosophy Prize Goes To Thomas Nagel",
-      "source": "Noema",
-      "sourceUrl": "https://www.noemamag.com/feed/",
-      "articleUrl": "https://www.noemamag.com/the-2026-berggruen-philosophy-prize-goes-to-thomas-nagel",
-      "thumbnailUrl": null,
-      "author": "Nathan Gardels",
-      "category": "Philosophy",
-      "publishedAt": "2026-12-04T16:50:41.000Z",
-      "readingMinutes": 4,
-      "score": 100,
-      "whyItMatters": "기술 변화의 의미를 문명·인간 관점에서 깊게 해석한다.",
-      "excerpt": "The post The 2026 Berggruen Philosophy Prize Goes To Thomas Nagel appeared first on NOEMA.",
-      "tags": [
-        "noema"
-      ],
-      "isNew": false
     },
     {
       "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLyVlYyU4YSVhNCVlZCU4MyU4MCVlZCU4YSViOCVlYyU5NyU4NS0lZWMlOTUlODglZWQlODUlOGMlZWIlODIlOTgtJWVjJWIxJTg0JWViJTg0JTkwJWVjJWJkJTk0JWVkJThkJWJjJWViJWEwJTg4JWVjJTlkJWI0JWVjJTg1JTk4LTMwMCVlYyU5NiViNSVlYyU5YiU5MC0lZWQlODglYWMlZWMlOWUlOTAtJWVjJTljJWEwJWVjJWI5JTk4JWMyJWI3Lz91dG1fc291cmNlPXJzcyZ1dG1fbWVkaXVtPXJzcyZ1dG1fY2FtcGFpZ249JTI1ZWMlMjU4YSUyNWE0JTI1ZWQlMjU4MyUyNTgwJTI1ZWQlMjU4YSUyNWI4JTI1ZWMlMjU5NyUyNTg1LSUyNWVjJTI1OTUlMjU4OCUyNWVkJTI1ODUlMjU4YyUyNWViJTI1ODIlMjU5OC0lMjVlYyUyNWIxJTI1ODQlMjVlYiUyNTg0JTI1OTAlMjVlYyUyNWJkJTI1OTQlMjVlZCUyNThkJTI1YmMlMjVlYiUyNWEwJTI1ODglMjVlYyUyNTlkJTI1YjQlMjVlYyUyNTg1JTI1OTgtMzAwJTI1ZWMlMjU5NiUyNWI1JTI1ZWMlMjU5YiUyNTkwLSUyNWVkJTI1ODglMjVhYyUyNWVjJTI1OWUlMjU5MC0lMjVlYyUyNTljJTI1YTAlMjVlYyUyNWI5JTI1OTglMjVjMiUyNWI3",
@@ -6284,72 +6351,6 @@
         "스타트업",
         "78리서치랩",
         "네오사피엔스"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLyVlYyU5OCVhNCVlZCU5NCU4OGFpLSVlYiViNiU4NCVlYSViOCViMC0lZWIlYTclYTQlZWMlYjYlOWMtJWVjJTgyJWFjJWVjJTgzJTgxLSVlYyViMiVhYi0xMyVlYyVhMSViMC04JWVjJWIyJTljJWVjJTk2JWI1LSVlYiU4ZiU4YyVlZCU4YyU4Yy8/dXRtX3NvdXJjZT1yc3MmdXRtX21lZGl1bT1yc3MmdXRtX2NhbXBhaWduPSUyNWVjJTI1OTglMjVhNCUyNWVkJTI1OTQlMjU4OGFpLSUyNWViJTI1YjYlMjU4NCUyNWVhJTI1YjglMjViMC0lMjVlYiUyNWE3JTI1YTQlMjVlYyUyNWI2JTI1OWMtJTI1ZWMlMjU4MiUyNWFjJTI1ZWMlMjU4MyUyNTgxLSUyNWVjJTI1YjIlMjVhYi0xMyUyNWVjJTI1YTElMjViMC04JTI1ZWMlMjViMiUyNTljJTI1ZWMlMjU5NiUyNWI1LSUyNWViJTI1OGYlMjU4YyUyNWVkJTI1OGMlMjU4Yw",
-      "title": "오픈AI, 분기 매출 사상 첫 13조 8천억 돌파",
-      "source": "Tech42",
-      "sourceUrl": "https://www.tech42.co.kr/feed/",
-      "articleUrl": "https://www.tech42.co.kr/%ec%98%a4%ed%94%88ai-%eb%b6%84%ea%b8%b0-%eb%a7%a4%ec%b6%9c-%ec%82%ac%ec%83%81-%ec%b2%ab-13%ec%a1%b0-8%ec%b2%9c%ec%96%b5-%eb%8f%8c%ed%8c%8c/?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%2598%25a4%25ed%2594%2588ai-%25eb%25b6%2584%25ea%25b8%25b0-%25eb%25a7%25a4%25ec%25b6%259c-%25ec%2582%25ac%25ec%2583%2581-%25ec%25b2%25ab-13%25ec%25a1%25b0-8%25ec%25b2%259c%25ec%2596%25b5-%25eb%258f%258c%25ed%258c%258c",
-      "thumbnailUrl": null,
-      "author": "앨리스",
-      "category": "AI + Korea",
-      "publishedAt": "2026-11-12T01:33:38.000Z",
-      "readingMinutes": 4,
-      "score": 100,
-      "whyItMatters": "한국어 기반으로 AI 산업과 정책 흐름을 빠르게 정리해준다.",
-      "excerpt": "오픈AI가 최신 인공지능 모델에 대한 폭발적인 수요와 기업용 시장 공략 강화에 힘입어 사상 처음으로 분기 매출 100억 달러(약 13조 8,000억 원) 고지를 넘어섰다.",
-      "tags": [
-        "tech42",
-        "ai요약",
-        "앤트로픽",
-        "오픈ai"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLyVlYyU5YSViNCVlYyVhMCU4NCVlYiU4YyU4MC0lZWMlOWUlYTElZWMlOWMlYmMlZWIlYTklYjQtYWktJWViJWI5JTg0JWVjJTg0JTljJWVhJWIwJTgwLSVlYiViOCU4YyVlYiVhNiVhYyVlZCU5NSU5MS0lZWElYjUlYWMlZWElYjglODAtJWVjJTk1JWEwJWVkJTk0JThjLSVlYyViOSViNCVlZCU5NCU4YyVlYiVhMCU4OCVlYyU5ZCViNC8/dXRtX3NvdXJjZT1yc3MmdXRtX21lZGl1bT1yc3MmdXRtX2NhbXBhaWduPSUyNWVjJTI1OWElMjViNCUyNWVjJTI1YTAlMjU4NCUyNWViJTI1OGMlMjU4MC0lMjVlYyUyNTllJTI1YTElMjVlYyUyNTljJTI1YmMlMjVlYiUyNWE5JTI1YjQtYWktJTI1ZWIlMjViOSUyNTg0JTI1ZWMlMjU4NCUyNTljJTI1ZWElMjViMCUyNTgwLSUyNWViJTI1YjglMjU4YyUyNWViJTI1YTYlMjVhYyUyNWVkJTI1OTUlMjU5MS0lMjVlYSUyNWI1JTI1YWMlMjVlYSUyNWI4JTI1ODAtJTI1ZWMlMjU5NSUyNWEwJTI1ZWQlMjU5NCUyNThjLSUyNWVjJTI1YjklMjViNCUyNWVkJTI1OTQlMjU4YyUyNWViJTI1YTAlMjU4OCUyNWVjJTI1OWQlMjViNA",
-      "title": "\"운전대 잡으면 AI 비서가 브리핑\" 구글, 애플 카플레이용 제미나이 앱 전격 출시",
-      "source": "Tech42",
-      "sourceUrl": "https://www.tech42.co.kr/feed/",
-      "articleUrl": "https://www.tech42.co.kr/%ec%9a%b4%ec%a0%84%eb%8c%80-%ec%9e%a1%ec%9c%bc%eb%a9%b4-ai-%eb%b9%84%ec%84%9c%ea%b0%80-%eb%b8%8c%eb%a6%ac%ed%95%91-%ea%b5%ac%ea%b8%80-%ec%95%a0%ed%94%8c-%ec%b9%b4%ed%94%8c%eb%a0%88%ec%9d%b4/?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%259a%25b4%25ec%25a0%2584%25eb%258c%2580-%25ec%259e%25a1%25ec%259c%25bc%25eb%25a9%25b4-ai-%25eb%25b9%2584%25ec%2584%259c%25ea%25b0%2580-%25eb%25b8%258c%25eb%25a6%25ac%25ed%2595%2591-%25ea%25b5%25ac%25ea%25b8%2580-%25ec%2595%25a0%25ed%2594%258c-%25ec%25b9%25b4%25ed%2594%258c%25eb%25a0%2588%25ec%259d%25b4",
-      "thumbnailUrl": null,
-      "author": "버트",
-      "category": "AI + Korea",
-      "publishedAt": "2026-11-12T00:32:38.000Z",
-      "readingMinutes": 4,
-      "score": 100,
-      "whyItMatters": "한국어 기반으로 AI 산업과 정책 흐름을 빠르게 정리해준다.",
-      "excerpt": "구글이 차량용 인포테인먼트 시스템인 애플 카플레이 환경에서 독립적으로 구동되는 생성형 인공지능 '제미나이' 전용 애플리케이션을 공식 출시했다.",
-      "tags": [
-        "tech42",
-        "ai요약",
-        "ai 비서",
-        "구글"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLyVlYiVhOSU5NCVlYyU5ZCViYyVjMiViNyVlYiU5MyU5YyVlYiU5ZCViYyVlYyU5ZCViNCVlYiViOCU4YyVlYyU4NCU5Yy1wZGYtJWViJWIwJTk0JWViJWExJTljLSVlYSViMyVhMCVlYyViOSU5YyVlYiU4YiVhNC0lZWMlOTYlYjQlZWIlOGYlODQlZWIlYjklODQlYzIlYjclZWElYjUlYWMlZWElYjglODAtJWViJThmJTk5JWViJWE3JWI5Lz91dG1fc291cmNlPXJzcyZ1dG1fbWVkaXVtPXJzcyZ1dG1fY2FtcGFpZ249JTI1ZWIlMjVhOSUyNTk0JTI1ZWMlMjU5ZCUyNWJjJTI1YzIlMjViNyUyNWViJTI1OTMlMjU5YyUyNWViJTI1OWQlMjViYyUyNWVjJTI1OWQlMjViNCUyNWViJTI1YjglMjU4YyUyNWVjJTI1ODQlMjU5Yy1wZGYtJTI1ZWIlMjViMCUyNTk0JTI1ZWIlMjVhMSUyNTljLSUyNWVhJTI1YjMlMjVhMCUyNWVjJTI1YjklMjU5YyUyNWViJTI1OGIlMjVhNC0lMjVlYyUyNTk2JTI1YjQlMjVlYiUyNThmJTI1ODQlMjVlYiUyNWI5JTI1ODQlMjVjMiUyNWI3JTI1ZWElMjViNSUyNWFjJTI1ZWElMjViOCUyNTgwLSUyNWViJTI1OGYlMjU5OSUyNWViJTI1YTclMjViOQ",
-      "title": "\"메일·드라이브서 PDF 바로 고친다\" 어도비·구글 동맹 전격 결성",
-      "source": "Tech42",
-      "sourceUrl": "https://www.tech42.co.kr/feed/",
-      "articleUrl": "https://www.tech42.co.kr/%eb%a9%94%ec%9d%bc%c2%b7%eb%93%9c%eb%9d%bc%ec%9d%b4%eb%b8%8c%ec%84%9c-pdf-%eb%b0%94%eb%a1%9c-%ea%b3%a0%ec%b9%9c%eb%8b%a4-%ec%96%b4%eb%8f%84%eb%b9%84%c2%b7%ea%b5%ac%ea%b8%80-%eb%8f%99%eb%a7%b9/?utm_source=rss&utm_medium=rss&utm_campaign=%25eb%25a9%2594%25ec%259d%25bc%25c2%25b7%25eb%2593%259c%25eb%259d%25bc%25ec%259d%25b4%25eb%25b8%258c%25ec%2584%259c-pdf-%25eb%25b0%2594%25eb%25a1%259c-%25ea%25b3%25a0%25ec%25b9%259c%25eb%258b%25a4-%25ec%2596%25b4%25eb%258f%2584%25eb%25b9%2584%25c2%25b7%25ea%25b5%25ac%25ea%25b8%2580-%25eb%258f%2599%25eb%25a7%25b9",
-      "thumbnailUrl": null,
-      "author": "앨리스",
-      "category": "AI + Korea",
-      "publishedAt": "2026-11-11T00:25:41.000Z",
-      "readingMinutes": 4,
-      "score": 100,
-      "whyItMatters": "한국어 기반으로 AI 산업과 정책 흐름을 빠르게 정리해준다.",
-      "excerpt": "어도비가 연례 크리에이티브 컨퍼런스인 어도비 맥스에서 구글과의 생성형 인공지능 및 소프트웨어 생태계 전면 연동 파트너십을 전격 발표했다.",
-      "tags": [
-        "tech42",
-        "ai요약",
-        "pdf",
-        "구글"
       ],
       "isNew": true
     }
