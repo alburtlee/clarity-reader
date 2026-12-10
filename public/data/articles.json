@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-09T07:16:16.002Z",
+  "fetchedAt": "2026-12-10T10:55:10.812Z",
   "todayPickIds": [
-    "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLyVlYyU4YSVhNCVlZCU4MyU4MCVlZCU4YSViOCVlYyU5NyU4NS0lZWMlOTUlODglZWQlODUlOGMlZWIlODIlOTgtJWVjJTk4JWE0JWVkJTg2JWEwJWViJTg1JWI4JWViJWE4JWI4JWVjJThhJWE0JWVjJTk3JTkwJWVjJTlkJWI0JWVkJTg4JWFjJWVjJWE3JTgwLSVlNiU5NyVhNS0lZWMlYTAlODQlZWIlOWUlYjUlZWMlYTAlODEtJWVkJTg4JWFjLz91dG1fc291cmNlPXJzcyZ1dG1fbWVkaXVtPXJzcyZ1dG1fY2FtcGFpZ249JTI1ZWMlMjU4YSUyNWE0JTI1ZWQlMjU4MyUyNTgwJTI1ZWQlMjU4YSUyNWI4JTI1ZWMlMjU5NyUyNTg1LSUyNWVjJTI1OTUlMjU4OCUyNWVkJTI1ODUlMjU4YyUyNWViJTI1ODIlMjU5OC0lMjVlYyUyNTk4JTI1YTQlMjVlZCUyNTg2JTI1YTAlMjVlYiUyNTg1JTI1YjglMjVlYiUyNWE4JTI1YjglMjVlYyUyNThhJTI1YTQlMjVlYyUyNTk3JTI1OTAlMjVlYyUyNTlkJTI1YjQlMjVlZCUyNTg4JTI1YWMlMjVlYyUyNWE3JTI1ODAtJTI1ZTYlMjU5NyUyNWE1LSUyNWVjJTI1YTAlMjU4NCUyNWViJTI1OWUlMjViNSUyNWVjJTI1YTAlMjU4MS0lMjVlZCUyNTg4JTI1YWM",
-    "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMi8wOC8xMTUxNjE3L2NyZWF0b3ItcG9rZW1vbi1nby1haS1tb2RlbC1yZWFsLXdvcmxkLw",
-    "aHR0cHM6Ly9zdHJhdGVjaGVyeS5jb20vMjAyNi9udmlkaWEtYW5kLXRoZS1tZWxsYW5veC1zYWdhLXRoZS1yZWFsaXR5LW9mLXRyYWRlLW9mZnMtbmV3LXlvcmstdGltZXMtYWNxdWlyZXMtbGV0dGVyYm94ZC8",
-    "aHR0cHM6Ly93d3cubm9lbWFtYWcuY29tL25vZW1hcy10b3AtMTAtcmVhZHMtb2YtMjAyNg",
-    "aHR0cHM6Ly9qYWNrLWNsYXJrLm5ldC8yMDI2LzEyLzA3L2ltcG9ydC1haS00ODQtc2VtaS1hdXRvbm9tb3VzLWFpLXJlc2VhcmNoLWdvb2dsZXMtY2VsbC1sbG0tYW5kLWEtbG92ZS1sZXR0ZXItZm9yLWFuLWFpLw"
+    "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLyVlYSViMiViZCVlYyU5ZiU4MS1haS0lZWElYjglYjgtJWViJWE3JTg5JWVjJTk1JTk4JWViJTgyJTk4LSVlYiVhOSU5NCVlZCU4MyU4MC0lZWMlOTklOTMlZWMlYjglYTAlZWMlOTUlYjEtJWVjJWIwJWE4JWViJThiJWE4LSVlZCU5OCU5MCVlYyU5ZCU5OC0lZWMlOTglODElZWElYjUlYWQtJWViJWIwJTk4JWViJThmJTg1Lz91dG1fc291cmNlPXJzcyZ1dG1fbWVkaXVtPXJzcyZ1dG1fY2FtcGFpZ249JTI1ZWElMjViMiUyNWJkJTI1ZWMlMjU5ZiUyNTgxLWFpLSUyNWVhJTI1YjglMjViOC0lMjVlYiUyNWE3JTI1ODklMjVlYyUyNTk1JTI1OTglMjVlYiUyNTgyJTI1OTgtJTI1ZWIlMjVhOSUyNTk0JTI1ZWQlMjU4MyUyNTgwLSUyNWVjJTI1OTklMjU5MyUyNWVjJTI1YjglMjVhMCUyNWVjJTI1OTUlMjViMS0lMjVlYyUyNWIwJTI1YTglMjVlYiUyNThiJTI1YTgtJTI1ZWQlMjU5OCUyNTkwJTI1ZWMlMjU5ZCUyNTk4LSUyNWVjJTI1OTglMjU4MSUyNWVhJTI1YjUlMjVhZC0lMjVlYiUyNWIwJTI1OTglMjVlYiUyNThmJTI1ODU",
+    "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMi8wOS8xMTUxOTAxL2FpLTIwMjctcmVwb3J0LWNoZWNrZWQtaWYtb24tdHJhY2sv",
+    "aHR0cHM6Ly9zdHJhdGVjaGVyeS5jb20vMjAyNi9pb3MtYW5kLWFpLXRoZS1hcHAtaW52ZXJzaW9uLWFpLWFic3RyYWN0aW9uLw",
+    "aHR0cHM6Ly9qYWNrLWNsYXJrLm5ldC8yMDI2LzEyLzA3L2ltcG9ydC1haS00ODQtc2VtaS1hdXRvbm9tb3VzLWFpLXJlc2VhcmNoLWdvb2dsZXMtY2VsbC1sbG0tYW5kLWEtbG92ZS1sZXR0ZXItZm9yLWFuLWFpLw",
+    "aHR0cHM6Ly93d3cub25ldXNlZnVsdGhpbmcub3JnL3AvcmVhbC1haS1hZ2VudHMtYW5kLXJlYWwtd29yaw"
   ],
   "sourceCount": 9,
   "articleCount": 300,
@@ -249,7 +249,7 @@
         "import-ai",
         "uncategorized"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8wOS8wOC8xMTQzNzQ3L3doYXQtb3BlbmFpcy1sYXRlc3QtY29udHJvdmVyc3ktdGVsbHMtdXMtYWJvdXQtdGhlLWZ1dHVyZS1vZi1tYXRoLw",
@@ -418,6 +418,28 @@
         "uncategorized"
       ],
       "isNew": false
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMi8wOS8xMTUxOTAxL2FpLTIwMjctcmVwb3J0LWNoZWNrZWQtaWYtb24tdHJhY2sv",
+      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/feed/",
+      "articleUrl": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "thumbnailUrl": null,
+      "author": "Amit Katwala",
+      "category": "AI + Society",
+      "publishedAt": "2026-12-09T14:54:05.000Z",
+      "readingMinutes": 4,
+      "score": 108,
+      "whyItMatters": "시의성과 사회적 함의를 함께 읽게 해주는 좋은 균형점이다.",
+      "excerpt": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its le",
+      "tags": [
+        "mit-technology-review",
+        "artificial intelligence",
+        "app",
+        "artificial intelligence"
+      ],
+      "isNew": true
     },
     {
       "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyL2FpJWVhJWIwJTgwLSVlYyU5ZCViYyVlZCU5NSU5OCVlYSViMyVhMC0lZWMlODIlYWMlZWIlOWUlOGMlZWMlOWQlYjQtJWVhJWIyJWIwJWVjJWEwJTk1JWVkJTk1JTljJWViJThiJWE0JWVkJTk1JTljJWVhJWI1JWFkJWVjJTg4JWEwLSVlZCU5NCU4YyVlYiU5ZSVhYiVlZCU4ZiViYy0lZWQlOTUlOWMlZWMlODglYTAvP3V0bV9zb3VyY2U9cnNzJnV0bV9tZWRpdW09cnNzJnV0bV9jYW1wYWlnbj1haSUyNWVhJTI1YjAlMjU4MC0lMjVlYyUyNTlkJTI1YmMlMjVlZCUyNTk1JTI1OTglMjVlYSUyNWIzJTI1YTAtJTI1ZWMlMjU4MiUyNWFjJTI1ZWIlMjU5ZSUyNThjJTI1ZWMlMjU5ZCUyNWI0LSUyNWVhJTI1YjIlMjViMCUyNWVjJTI1YTAlMjU5NSUyNWVkJTI1OTUlMjU5YyUyNWViJTI1OGIlMjVhNCUyNWVkJTI1OTUlMjU5YyUyNWVhJTI1YjUlMjVhZCUyNWVjJTI1ODglMjVhMC0lMjVlZCUyNTk0JTI1OGMlMjVlYiUyNTllJTI1YWIlMjVlZCUyNThmJTI1YmMtJTI1ZWQlMjU5NSUyNTljJTI1ZWMlMjU4OCUyNWEw",
@@ -846,44 +868,24 @@
       "isNew": false
     },
     {
-      "id": "aHR0cHM6Ly9zdHJhdGVjaGVyeS5jb20vMjAyNi9udmlkaWEtYW5kLXRoZS1tZWxsYW5veC1zYWdhLXRoZS1yZWFsaXR5LW9mLXRyYWRlLW9mZnMtbmV3LXlvcmstdGltZXMtYWNxdWlyZXMtbGV0dGVyYm94ZC8",
-      "title": "Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd",
+      "id": "aHR0cHM6Ly9zdHJhdGVjaGVyeS5jb20vMjAyNi9pb3MtYW5kLWFpLXRoZS1hcHAtaW52ZXJzaW9uLWFpLWFic3RyYWN0aW9uLw",
+      "title": "iOS and AI, The App Inversion, AI Abstraction",
       "source": "Stratechery",
       "sourceUrl": "https://stratechery.com/feed/",
-      "articleUrl": "https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/",
+      "articleUrl": "https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction/",
       "thumbnailUrl": null,
       "author": "Ben Thompson",
       "category": "Business Strategy",
-      "publishedAt": "2026-12-08T11:00:00.000Z",
+      "publishedAt": "2026-12-09T11:00:00.000Z",
       "readingMinutes": 4,
       "score": 106,
-      "whyItMatters": "정보보다 해석, 속보보다 관점을 남기는 글에 가깝다.",
-      "excerpt": "The Nvidia-Mellanox story is about trade-offs, the reality of which Nvidia critics deny. Then, the New York Times makes a smart purchase.",
+      "whyItMatters": "AI 변화가 사회와 일에 어떤 파장을 만드는지 읽게 해준다.",
+      "excerpt": "Mark Gurman argues that iOS needs to be rethought for AI; I think he's right, and I think that Apple's software position is more dire than anyone — including Apple — understands.",
       "tags": [
         "stratechery",
         "daily update"
       ],
       "isNew": true
-    },
-    {
-      "id": "aHR0cHM6Ly9zdHJhdGVjaGVyeS5jb20vMjAyNi9hd3MtcmVpbnZlbnQtc3RydWN0dXJhbC1zZWN1cml0eS1jb250YWluaW5nLWFnZW50cy8",
-      "title": "AWS re:Invent, Structural Security, Ergo",
-      "source": "Stratechery",
-      "sourceUrl": "https://stratechery.com/feed/",
-      "articleUrl": "https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/",
-      "thumbnailUrl": null,
-      "author": "Ben Thompson",
-      "category": "Business Strategy",
-      "publishedAt": "2026-12-02T11:00:00.000Z",
-      "readingMinutes": 4,
-      "score": 106,
-      "whyItMatters": "정보보다 해석, 속보보다 관점을 남기는 글에 가깝다.",
-      "excerpt": "AWS' big annual announcement was strikingly coherent about how to effectively deliver agentic computing; even better, it came with a new open weights model.",
-      "tags": [
-        "stratechery",
-        "daily update"
-      ],
-      "isNew": false
     },
     {
       "id": "aHR0cHM6Ly93d3cub25ldXNlZnVsdGhpbmcub3JnL3AvdGhlLW9yZ2FuaXphdGlvbmFsLWFpLWdhcA",
@@ -1182,7 +1184,7 @@
         "app",
         "summary"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "aHR0cHM6Ly9zdHJhdGVjaGVyeS5jb20vMjAyNi9hLWNvbnZlcnNhdGlvbi13aXRoLWFyaS1lbWFudWVsLWFib3V0LWVudGVydGFpbm1lbnQtYW5kLWFpLw",
@@ -1775,24 +1777,24 @@
       "isNew": false
     },
     {
-      "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMi8wOC8xMTUxNjE3L2NyZWF0b3ItcG9rZW1vbi1nby1haS1tb2RlbC1yZWFsLXdvcmxkLw",
-      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-      "source": "MIT Technology Review",
-      "sourceUrl": "https://www.technologyreview.com/feed/",
-      "articleUrl": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLyVlYSViMiViZCVlYyU5ZiU4MS1haS0lZWElYjglYjgtJWViJWE3JTg5JWVjJTk1JTk4JWViJTgyJTk4LSVlYiVhOSU5NCVlZCU4MyU4MC0lZWMlOTklOTMlZWMlYjglYTAlZWMlOTUlYjEtJWVjJWIwJWE4JWViJThiJWE4LSVlZCU5OCU5MCVlYyU5ZCU5OC0lZWMlOTglODElZWElYjUlYWQtJWViJWIwJTk4JWViJThmJTg1Lz91dG1fc291cmNlPXJzcyZ1dG1fbWVkaXVtPXJzcyZ1dG1fY2FtcGFpZ249JTI1ZWElMjViMiUyNWJkJTI1ZWMlMjU5ZiUyNTgxLWFpLSUyNWVhJTI1YjglMjViOC0lMjVlYiUyNWE3JTI1ODklMjVlYyUyNTk1JTI1OTglMjVlYiUyNTgyJTI1OTgtJTI1ZWIlMjVhOSUyNTk0JTI1ZWQlMjU4MyUyNTgwLSUyNWVjJTI1OTklMjU5MyUyNWVjJTI1YjglMjVhMCUyNWVjJTI1OTUlMjViMS0lMjVlYyUyNWIwJTI1YTglMjVlYiUyNThiJTI1YTgtJTI1ZWQlMjU5OCUyNTkwJTI1ZWMlMjU5ZCUyNTk4LSUyNWVjJTI1OTglMjU4MSUyNWVhJTI1YjUlMjVhZC0lMjVlYiUyNWIwJTI1OTglMjVlYiUyNThmJTI1ODU",
+      "title": "\"경쟁 AI 길 막았나\"… 메타, 왓츠앱 차단 혐의 영국 반독점 조사 돌입",
+      "source": "Tech42",
+      "sourceUrl": "https://www.tech42.co.kr/feed/",
+      "articleUrl": "https://www.tech42.co.kr/%ea%b2%bd%ec%9f%81-ai-%ea%b8%b8-%eb%a7%89%ec%95%98%eb%82%98-%eb%a9%94%ed%83%80-%ec%99%93%ec%b8%a0%ec%95%b1-%ec%b0%a8%eb%8b%a8-%ed%98%90%ec%9d%98-%ec%98%81%ea%b5%ad-%eb%b0%98%eb%8f%85/?utm_source=rss&utm_medium=rss&utm_campaign=%25ea%25b2%25bd%25ec%259f%2581-ai-%25ea%25b8%25b8-%25eb%25a7%2589%25ec%2595%2598%25eb%2582%2598-%25eb%25a9%2594%25ed%2583%2580-%25ec%2599%2593%25ec%25b8%25a0%25ec%2595%25b1-%25ec%25b0%25a8%25eb%258b%25a8-%25ed%2598%2590%25ec%259d%2598-%25ec%2598%2581%25ea%25b5%25ad-%25eb%25b0%2598%25eb%258f%2585",
       "thumbnailUrl": null,
-      "author": "Amit Katwala",
-      "category": "AI + Society",
-      "publishedAt": "2026-12-08T17:00:00.000Z",
+      "author": "버트",
+      "category": "AI + Korea",
+      "publishedAt": "2026-12-10T00:20:38.000Z",
       "readingMinutes": 4,
       "score": 104,
-      "whyItMatters": "시의성과 사회적 함의를 함께 읽게 해주는 좋은 균형점이다.",
-      "excerpt": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile ",
+      "whyItMatters": "한국어 기반으로 AI 산업과 정책 흐름을 빠르게 정리해준다.",
+      "excerpt": "미국 빅테크 기업 메타가 메신저 서비스 왓츠앱에서 서드파티 인공지능 에이전트의 접근을 제한해 경쟁법을 위반했는지를 두고 영국 경쟁시장청(CMA)의 반독점 조사를 받게 됐다.",
       "tags": [
-        "mit-technology-review",
-        "artificial intelligence",
-        "app",
-        "artificial intelligence"
+        "tech42",
+        "테크요약",
+        "메타",
+        "왓츠앱"
       ],
       "isNew": true
     },
@@ -1817,6 +1819,26 @@
         "닷츠"
       ],
       "isNew": true
+    },
+    {
+      "id": "aHR0cHM6Ly9zdHJhdGVjaGVyeS5jb20vMjAyNi9hd3MtcmVpbnZlbnQtc3RydWN0dXJhbC1zZWN1cml0eS1jb250YWluaW5nLWFnZW50cy8",
+      "title": "AWS re:Invent, Structural Security, Ergo",
+      "source": "Stratechery",
+      "sourceUrl": "https://stratechery.com/feed/",
+      "articleUrl": "https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/",
+      "thumbnailUrl": null,
+      "author": "Ben Thompson",
+      "category": "Business Strategy",
+      "publishedAt": "2026-12-02T11:00:00.000Z",
+      "readingMinutes": 4,
+      "score": 104,
+      "whyItMatters": "정보보다 해석, 속보보다 관점을 남기는 글에 가깝다.",
+      "excerpt": "AWS' big annual announcement was strikingly coherent about how to effectively deliver agentic computing; even better, it came with a new open weights model.",
+      "tags": [
+        "stratechery",
+        "daily update"
+      ],
+      "isNew": false
     },
     {
       "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLyVlYyU5YiU5NCVlYiVhNyU4OCVlZCU4YSViOC0lZWIlYTklOTQlZWQlODMlODAtYWktJWViJWFlJWE0JWVjJWE2JTg4JWVjJTk5JTgwLSVlYiViOCU5NCVlYiU5ZSU5OSVlZCU5NCU4NCVlYiU5ZCViYyVlYyU5ZCViNCVlYiU4ZCViMCVlYyU5ZCViNC0lZWQlOGElYjklZWElYjAlODAtJWVjJTk3JWIwJWViJThmJTk5Lz91dG1fc291cmNlPXJzcyZ1dG1fbWVkaXVtPXJzcyZ1dG1fY2FtcGFpZ249JTI1ZWMlMjU5YiUyNTk0JTI1ZWIlMjVhNyUyNTg4JTI1ZWQlMjU4YSUyNWI4LSUyNWViJTI1YTklMjU5NCUyNWVkJTI1ODMlMjU4MC1haS0lMjVlYiUyNWFlJTI1YTQlMjVlYyUyNWE2JTI1ODglMjVlYyUyNTk5JTI1ODAtJTI1ZWIlMjViOCUyNTk0JTI1ZWIlMjU5ZSUyNTk5JTI1ZWQlMjU5NCUyNTg0JTI1ZWIlMjU5ZCUyNWJjJTI1ZWMlMjU5ZCUyNWI0JTI1ZWIlMjU4ZCUyNWIwJTI1ZWMlMjU5ZCUyNWI0LSUyNWVkJTI1OGElMjViOSUyNWVhJTI1YjAlMjU4MC0lMjVlYyUyNTk3JTI1YjAlMjVlYiUyNThmJTI1OTk",
@@ -4048,6 +4070,46 @@
       "isNew": false
     },
     {
+      "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMi8wOS8xMTUxOTMwL3RoZS1kb3dubG9hZC1wb2tlbW9uLWdvLWFpLW1hcC1yZXZlcnNlLWdhbWUtdGhlb3J5Lw",
+      "title": "The Download: AI maps the world, and reverse game theory",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/feed/",
+      "articleUrl": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
+      "thumbnailUrl": null,
+      "author": "Thomas Macaulay",
+      "category": "AI + Society",
+      "publishedAt": "2026-12-09T13:10:00.000Z",
+      "readingMinutes": 4,
+      "score": 102,
+      "whyItMatters": "시의성과 사회적 함의를 함께 읽게 해주는 좋은 균형점이다.",
+      "excerpt": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The creator of Pokémon Go has built an AI model that mirrors the real world Niantic Spatial has unveil",
+      "tags": [
+        "mit-technology-review",
+        "the download"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "aHR0cHM6Ly9zdHJhdGVjaGVyeS5jb20vMjAyNi9udmlkaWEtYW5kLXRoZS1tZWxsYW5veC1zYWdhLXRoZS1yZWFsaXR5LW9mLXRyYWRlLW9mZnMtbmV3LXlvcmstdGltZXMtYWNxdWlyZXMtbGV0dGVyYm94ZC8",
+      "title": "Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd",
+      "source": "Stratechery",
+      "sourceUrl": "https://stratechery.com/feed/",
+      "articleUrl": "https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/",
+      "thumbnailUrl": null,
+      "author": "Ben Thompson",
+      "category": "Business Strategy",
+      "publishedAt": "2026-12-08T11:00:00.000Z",
+      "readingMinutes": 4,
+      "score": 102,
+      "whyItMatters": "정보보다 해석, 속보보다 관점을 남기는 글에 가깝다.",
+      "excerpt": "The Nvidia-Mellanox story is about trade-offs, the reality of which Nvidia critics deny. Then, the New York Times makes a smart purchase.",
+      "tags": [
+        "stratechery",
+        "daily update"
+      ],
+      "isNew": true
+    },
+    {
       "id": "aHR0cHM6Ly9zdHJhdGVjaGVyeS5jb20vMjAyNi9lbmNyeXB0aW9uLWFuZC1haS1lbGxpcHRpYy1jdXJ2ZS1jcnlwdG9ncmFwaHktbnNhLW5hdGlvbmFsaXphdGlvbi8",
       "title": "Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization",
       "source": "Stratechery",
@@ -4065,7 +4127,7 @@
         "stratechery",
         "daily update"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "aHR0cHM6Ly9zdHJhdGVjaGVyeS5jb20vMjAyNi9zaGFycC10ZWNoLW9uLXZpZGVvLXRoZS1mdXR1cmUtb2Ytc2hvcHBpbmctdGhlLWFtYXpvbi1vYnN0YWNsZS1jcnlwdG9ncmFwaHktY29uY2VybnMv",
@@ -5368,6 +5430,72 @@
       "isNew": false
     },
     {
+      "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLzE0MDAlZWIlYTclOGMtJWViJWFhJTg1LSVlYSViMCU5YyVlYyU5ZCViOCVlYyVhMCU5NSVlYiViMyViNC0lZWIlOWElYWIlZWIlYTAlYjglZWIlOGIlYTQtJWVkJTk4JWI4JWVjJWEzJWJjLWFpLSVlYyU5NyViMCVlYyU4NyU4NC0lZWQlOTUlYjQlZWQlODIlYjklZWMlOTclOTAtJWVhJWI4JTgwJWViJWExJTljJWViJWIyJThjLz91dG1fc291cmNlPXJzcyZ1dG1fbWVkaXVtPXJzcyZ1dG1fY2FtcGFpZ249MTQwMCUyNWViJTI1YTclMjU4Yy0lMjVlYiUyNWFhJTI1ODUtJTI1ZWElMjViMCUyNTljJTI1ZWMlMjU5ZCUyNWI4JTI1ZWMlMjVhMCUyNTk1JTI1ZWIlMjViMyUyNWI0LSUyNWViJTI1OWElMjVhYiUyNWViJTI1YTAlMjViOCUyNWViJTI1OGIlMjVhNC0lMjVlZCUyNTk4JTI1YjglMjVlYyUyNWEzJTI1YmMtYWktJTI1ZWMlMjU5NyUyNWIwJTI1ZWMlMjU4NyUyNTg0LSUyNWVkJTI1OTUlMjViNCUyNWVkJTI1ODIlMjViOSUyNWVjJTI1OTclMjU5MC0lMjVlYSUyNWI4JTI1ODAlMjVlYiUyNWExJTI1OWMlMjVlYiUyNWIyJTI1OGM",
+      "title": "\"1,400만 명 개인정보 뚫렸다\"… 호주, AI 연쇄 해킹에 글로벌 공동 대응 촉구",
+      "source": "Tech42",
+      "sourceUrl": "https://www.tech42.co.kr/feed/",
+      "articleUrl": "https://www.tech42.co.kr/1400%eb%a7%8c-%eb%aa%85-%ea%b0%9c%ec%9d%b8%ec%a0%95%eb%b3%b4-%eb%9a%ab%eb%a0%b8%eb%8b%a4-%ed%98%b8%ec%a3%bc-ai-%ec%97%b0%ec%87%84-%ed%95%b4%ed%82%b9%ec%97%90-%ea%b8%80%eb%a1%9c%eb%b2%8c/?utm_source=rss&utm_medium=rss&utm_campaign=1400%25eb%25a7%258c-%25eb%25aa%2585-%25ea%25b0%259c%25ec%259d%25b8%25ec%25a0%2595%25eb%25b3%25b4-%25eb%259a%25ab%25eb%25a0%25b8%25eb%258b%25a4-%25ed%2598%25b8%25ec%25a3%25bc-ai-%25ec%2597%25b0%25ec%2587%2584-%25ed%2595%25b4%25ed%2582%25b9%25ec%2597%2590-%25ea%25b8%2580%25eb%25a1%259c%25eb%25b2%258c",
+      "thumbnailUrl": null,
+      "author": "앨리스",
+      "category": "AI + Korea",
+      "publishedAt": "2026-12-10T00:41:53.000Z",
+      "readingMinutes": 4,
+      "score": 100,
+      "whyItMatters": "한국어 기반으로 AI 산업과 정책 흐름을 빠르게 정리해준다.",
+      "excerpt": "호주 최대 식료품 유통업체 울워스(Woolworths)를 비롯해 현지 헬스케어 기업과 우정공사 등이 인공지능 기반 사이버 공격으로 추정되는 연쇄 해킹 피해를 입으면서 앤서니 앨버니지 호주 총리가 국제사회의 공동 대응을 촉구했다.",
+      "tags": [
+        "tech42",
+        "테크요약",
+        "ai 해킹",
+        "울워스"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLyVlYSViNSVhYyVlYSViOCU4MC0lZWElYjclODAlZWMlOTclYWMlZWMlOWElYjQtYWktJWViJWI5JTg0JWVjJTg0JTljLSVlYyVhMCU5YyVlYiVhZiViOCVlYiU4MiU5OCVlYyU5ZCViNC0lZWIlYWYlYjglZWIlOGIlODgtJWVjJWI2JTljJWVjJThiJTljLz91dG1fc291cmNlPXJzcyZ1dG1fbWVkaXVtPXJzcyZ1dG1fY2FtcGFpZ249JTI1ZWElMjViNSUyNWFjJTI1ZWElMjViOCUyNTgwLSUyNWVhJTI1YjclMjU4MCUyNWVjJTI1OTclMjVhYyUyNWVjJTI1OWElMjViNC1haS0lMjVlYiUyNWI5JTI1ODQlMjVlYyUyNTg0JTI1OWMtJTI1ZWMlMjVhMCUyNTljJTI1ZWIlMjVhZiUyNWI4JTI1ZWIlMjU4MiUyNTk4JTI1ZWMlMjU5ZCUyNWI0LSUyNWViJTI1YWYlMjViOCUyNWViJTI1OGIlMjU4OC0lMjVlYyUyNWI2JTI1OWMlMjVlYyUyNThiJTI1OWM",
+      "title": "구글, 귀여운 AI 비서 '제미나이 미니' 출시",
+      "source": "Tech42",
+      "sourceUrl": "https://www.tech42.co.kr/feed/",
+      "articleUrl": "https://www.tech42.co.kr/%ea%b5%ac%ea%b8%80-%ea%b7%80%ec%97%ac%ec%9a%b4-ai-%eb%b9%84%ec%84%9c-%ec%a0%9c%eb%af%b8%eb%82%98%ec%9d%b4-%eb%af%b8%eb%8b%88-%ec%b6%9c%ec%8b%9c/?utm_source=rss&utm_medium=rss&utm_campaign=%25ea%25b5%25ac%25ea%25b8%2580-%25ea%25b7%2580%25ec%2597%25ac%25ec%259a%25b4-ai-%25eb%25b9%2584%25ec%2584%259c-%25ec%25a0%259c%25eb%25af%25b8%25eb%2582%2598%25ec%259d%25b4-%25eb%25af%25b8%25eb%258b%2588-%25ec%25b6%259c%25ec%258b%259c",
+      "thumbnailUrl": null,
+      "author": "앨리스",
+      "category": "AI + Korea",
+      "publishedAt": "2026-12-10T00:36:53.000Z",
+      "readingMinutes": 4,
+      "score": 100,
+      "whyItMatters": "한국어 기반으로 AI 산업과 정책 흐름을 빠르게 정리해준다.",
+      "excerpt": "글로벌 빅테크 기업 구글이 기업용 제미나이 서비스를 대폭 개편하며 업무를 보조하는 다채로운 물방울 모양의 서브 에이전트 '제미나이 미니'를 출시했다.",
+      "tags": [
+        "tech42",
+        "테크요약",
+        "구글",
+        "제미나이 미니"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLyVlYyViMSU5N2dwdCVlYSViMCU4MC0lZWMlODglOTglZWIlOGElYTUlZWMlOWQlODQtMiVlYiViNiU4NDQ0JWVjJWI0JTg4JWVjJTk3JTkwLSVlZCU5MiU4MCVlYyU5NyU4OCVlYiU4YiVhNC0lZWIlYWMlYmMlZWMlOTclODglZWIlOGQlOTQlZWIlOGIlODgtJWVkJThmJWFkJWVkJTgzJTg0LSVlYyVhMCU5YyVlYyVhMSViMC8/dXRtX3NvdXJjZT1yc3MmdXRtX21lZGl1bT1yc3MmdXRtX2NhbXBhaWduPSUyNWVjJTI1YjElMjU5N2dwdCUyNWVhJTI1YjAlMjU4MC0lMjVlYyUyNTg4JTI1OTglMjVlYiUyNThhJTI1YTUlMjVlYyUyNTlkJTI1ODQtMiUyNWViJTI1YjYlMjU4NDQ0JTI1ZWMlMjViNCUyNTg4JTI1ZWMlMjU5NyUyNTkwLSUyNWVkJTI1OTIlMjU4MCUyNWVjJTI1OTclMjU4OCUyNWViJTI1OGIlMjVhNC0lMjVlYiUyNWFjJTI1YmMlMjVlYyUyNTk3JTI1ODglMjVlYiUyNThkJTI1OTQlMjVlYiUyNThiJTI1ODgtJTI1ZWQlMjU4ZiUyNWFkJTI1ZWQlMjU4MyUyNTg0LSUyNWVjJTI1YTAlMjU5YyUyNWVjJTI1YTElMjViMA",
+      "title": "챗GPT가 수능을 2분44초에 풀었다… 물었더니 폭탄 제조법도 알려줬다",
+      "source": "Tech42",
+      "sourceUrl": "https://www.tech42.co.kr/feed/",
+      "articleUrl": "https://www.tech42.co.kr/%ec%b1%97gpt%ea%b0%80-%ec%88%98%eb%8a%a5%ec%9d%84-2%eb%b6%8444%ec%b4%88%ec%97%90-%ed%92%80%ec%97%88%eb%8b%a4-%eb%ac%bc%ec%97%88%eb%8d%94%eb%8b%88-%ed%8f%ad%ed%83%84-%ec%a0%9c%ec%a1%b0/?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%25b1%2597gpt%25ea%25b0%2580-%25ec%2588%2598%25eb%258a%25a5%25ec%259d%2584-2%25eb%25b6%258444%25ec%25b4%2588%25ec%2597%2590-%25ed%2592%2580%25ec%2597%2588%25eb%258b%25a4-%25eb%25ac%25bc%25ec%2597%2588%25eb%258d%2594%25eb%258b%2588-%25ed%258f%25ad%25ed%2583%2584-%25ec%25a0%259c%25ec%25a1%25b0",
+      "thumbnailUrl": null,
+      "author": "김광우 기자",
+      "category": "AI + Korea",
+      "publishedAt": "2026-12-09T23:52:17.000Z",
+      "readingMinutes": 4,
+      "score": 100,
+      "whyItMatters": "한국어 기반으로 AI 산업과 정책 흐름을 빠르게 정리해준다.",
+      "excerpt": "지난달 15일 오전, 서울경찰청에 한 통의 자수서가 들어왔다. 자수자는 올해 제63회 세무사 시험에서 160문제 가운데 한 문제만 틀리고 수석에 오른 34세 합격자였다. 경찰에 털어놓은 수법은 단순했다.",
+      "tags": [
+        "tech42",
+        "인사이트42",
+        "ai 규제",
+        "ai 어시스턴트"
+      ],
+      "isNew": true
+    },
+    {
       "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLyVlYyViYSU5NCVlYiViMCU5NC0lZWElYjAlOTAlZWMlOWIlOTAlYzIlYjclZWMlODQlYjElZWMlOWUlYTUtJWViJTkxJTk0JWVkJTk5JTk0LSVlYiU5YSVhYiVlYSViMyVhMC0lZWMlODMlODgtYWktJWVjJWJkJTk0JWViJTlkJWJjLSVlYyViNiU5YyVlYyU4YiU5Yy8/dXRtX3NvdXJjZT1yc3MmdXRtX21lZGl1bT1yc3MmdXRtX2NhbXBhaWduPSUyNWVjJTI1YmElMjU5NCUyNWViJTI1YjAlMjU5NC0lMjVlYSUyNWIwJTI1OTAlMjVlYyUyNTliJTI1OTAlMjVjMiUyNWI3JTI1ZWMlMjU4NCUyNWIxJTI1ZWMlMjU5ZSUyNWE1LSUyNWViJTI1OTElMjU5NCUyNWVkJTI1OTklMjU5NC0lMjVlYiUyNTlhJTI1YWIlMjVlYSUyNWIzJTI1YTAtJTI1ZWMlMjU4MyUyNTg4LWFpLSUyNWVjJTI1YmQlMjU5NCUyNWViJTI1OWQlMjViYy0lMjVlYyUyNWI2JTI1OWMlMjVlYyUyNThiJTI1OWM",
       "title": "캔바, 감원·성장 둔화 뚫고 새 AI '코라' 출시",
       "source": "Tech42",
@@ -5434,21 +5562,24 @@
       "isNew": true
     },
     {
-      "id": "aHR0cHM6Ly93d3cubm9lbWFtYWcuY29tL25vZW1hcy10b3AtMTAtcmVhZHMtb2YtMjAyNg",
-      "title": "Noema’s Top 10 Reads Of 2026",
-      "source": "Noema",
-      "sourceUrl": "https://www.noemamag.com/feed/",
-      "articleUrl": "https://www.noemamag.com/noemas-top-10-reads-of-2026",
+      "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMi8wOC8xMTUxNjE3L2NyZWF0b3ItcG9rZW1vbi1nby1haS1tb2RlbC1yZWFsLXdvcmxkLw",
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/feed/",
+      "articleUrl": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
       "thumbnailUrl": null,
-      "author": "Noema editors",
-      "category": "Philosophy",
-      "publishedAt": "2026-12-08T17:31:17.000Z",
+      "author": "Amit Katwala",
+      "category": "AI + Society",
+      "publishedAt": "2026-12-08T17:00:00.000Z",
       "readingMinutes": 4,
       "score": 100,
-      "whyItMatters": "기술 변화의 의미를 문명·인간 관점에서 깊게 해석한다.",
-      "excerpt": "The post Noema’s Top 10 Reads Of 2026 appeared first on NOEMA.",
+      "whyItMatters": "시의성과 사회적 함의를 함께 읽게 해주는 좋은 균형점이다.",
+      "excerpt": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile ",
       "tags": [
-        "noema"
+        "mit-technology-review",
+        "artificial intelligence",
+        "app",
+        "artificial intelligence"
       ],
       "isNew": true
     },
@@ -6218,136 +6349,6 @@
         "인사이트42",
         "ai스페라",
         "kone"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLyVlYyU5NSVhNCVlZCU4YSViOCVlYiVhMSU5YyVlZCU5NCViZC0lZWElYjMlYjUlZWIlYWElYTglZWElYjAlODAtJWVkJTlkJWFjJWViJWE3JTlkLSVlYiViMCViNCVlYiU5MyU5Yy0lZWIlOWElYWIlZWElYjMlYTAtJWVjJWEzJWJjJWViJThiJWI5LTgzJWViJThiJWFjJWViJTlmJWFjLSVlZCU5OSU5NSVlYyVhMCU5NS8/dXRtX3NvdXJjZT1yc3MmdXRtX21lZGl1bT1yc3MmdXRtX2NhbXBhaWduPSUyNWVjJTI1OTUlMjVhNCUyNWVkJTI1OGElMjViOCUyNWViJTI1YTElMjU5YyUyNWVkJTI1OTQlMjViZC0lMjVlYSUyNWIzJTI1YjUlMjVlYiUyNWFhJTI1YTglMjVlYSUyNWIwJTI1ODAtJTI1ZWQlMjU5ZCUyNWFjJTI1ZWIlMjVhNyUyNTlkLSUyNWViJTI1YjAlMjViNCUyNWViJTI1OTMlMjU5Yy0lMjVlYiUyNTlhJTI1YWIlMjVlYSUyNWIzJTI1YTAtJTI1ZWMlMjVhMyUyNWJjJTI1ZWIlMjU4YiUyNWI5LTgzJTI1ZWIlMjU4YiUyNWFjJTI1ZWIlMjU5ZiUyNWFjLSUyNWVkJTI1OTklMjU5NSUyNWVjJTI1YTAlMjU5NQ",
-      "title": "\"앤트로픽, 공모가 희망 밴드 뚫고 주당 83달러 확정\"… 기업가치 2,100조 원 돌파",
-      "source": "Tech42",
-      "sourceUrl": "https://www.tech42.co.kr/feed/",
-      "articleUrl": "https://www.tech42.co.kr/%ec%95%a4%ed%8a%b8%eb%a1%9c%ed%94%bd-%ea%b3%b5%eb%aa%a8%ea%b0%80-%ed%9d%ac%eb%a7%9d-%eb%b0%b4%eb%93%9c-%eb%9a%ab%ea%b3%a0-%ec%a3%bc%eb%8b%b9-83%eb%8b%ac%eb%9f%ac-%ed%99%95%ec%a0%95/?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%2595%25a4%25ed%258a%25b8%25eb%25a1%259c%25ed%2594%25bd-%25ea%25b3%25b5%25eb%25aa%25a8%25ea%25b0%2580-%25ed%259d%25ac%25eb%25a7%259d-%25eb%25b0%25b4%25eb%2593%259c-%25eb%259a%25ab%25ea%25b3%25a0-%25ec%25a3%25bc%25eb%258b%25b9-83%25eb%258b%25ac%25eb%259f%25ac-%25ed%2599%2595%25ec%25a0%2595",
-      "thumbnailUrl": null,
-      "author": "버트",
-      "category": "AI + Korea",
-      "publishedAt": "2026-11-19T00:45:40.000Z",
-      "readingMinutes": 4,
-      "score": 100,
-      "whyItMatters": "한국어 기반으로 AI 산업과 정책 흐름을 빠르게 정리해준다.",
-      "excerpt": "미국 인공지능 스타트업 앤트로픽이 기업공개(IPO) 공모가를 당초 제시했던 희망 범위인 주당 70~78달러(약 9만 8,000~10만 9,200원)를 웃도는 83달러(약 11만 6,200원)로 최종 확정했다.",
-      "tags": [
-        "tech42",
-        "ai요약",
-        "ipo",
-        "앤트로픽"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMS8xOC8xMTQ4ODQ1L3RoZS1kb3dubG9hZC1haS1sZWFybnMtdG8tc21lbGwtaHlkcm9wb3dlci1zdHJ1Z2dsZXMv",
-      "title": "The Download: AI learns to smell and hydropower struggles",
-      "source": "MIT Technology Review",
-      "sourceUrl": "https://www.technologyreview.com/feed/",
-      "articleUrl": "https://www.technologyreview.com/2026/11/18/1148845/the-download-ai-learns-to-smell-hydropower-struggles/",
-      "thumbnailUrl": null,
-      "author": "Thomas Macaulay",
-      "category": "AI + Society",
-      "publishedAt": "2026-11-18T13:10:00.000Z",
-      "readingMinutes": 4,
-      "score": 100,
-      "whyItMatters": "시의성과 사회적 함의를 함께 읽게 해주는 좋은 균형점이다.",
-      "excerpt": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. This smell startup says its AI nose is as good as a human’s In a New Jersey lab, researchers are tryin",
-      "tags": [
-        "mit-technology-review",
-        "the download"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyL21zLSVlYyViNCU4OCVlYyVhMCU4MCVlYiViOSU4NCVlYyU5YSVhOS0lZWMlYmQlOTQlZWIlOTQlYTklYzIlYjclZWIlYjMlYjQlZWMlOTUlODgtYWktJWVjJWEwJTg0JWVhJWIyJWE5LSVlYSViMyViNSVlYSViMCU5Yy0lZWMlOTglYTQlZWQlOTQlODhhaSVjMiViNyVlYyU5NSVhNCVlZCU4YSViOCVlYiVhMSU5YyVlZCU5NCViZC8/dXRtX3NvdXJjZT1yc3MmdXRtX21lZGl1bT1yc3MmdXRtX2NhbXBhaWduPW1zLSUyNWVjJTI1YjQlMjU4OCUyNWVjJTI1YTAlMjU4MCUyNWViJTI1YjklMjU4NCUyNWVjJTI1OWElMjVhOS0lMjVlYyUyNWJkJTI1OTQlMjVlYiUyNTk0JTI1YTklMjVjMiUyNWI3JTI1ZWIlMjViMyUyNWI0JTI1ZWMlMjU5NSUyNTg4LWFpLSUyNWVjJTI1YTAlMjU4NCUyNWVhJTI1YjIlMjVhOS0lMjVlYSUyNWIzJTI1YjUlMjVlYSUyNWIwJTI1OWMtJTI1ZWMlMjU5OCUyNWE0JTI1ZWQlMjU5NCUyNTg4YWklMjVjMiUyNWI3JTI1ZWMlMjU5NSUyNWE0JTI1ZWQlMjU4YSUyNWI4JTI1ZWIlMjVhMSUyNTljJTI1ZWQlMjU5NCUyNWJk",
-      "title": "\"MS, 초저비용 코딩·보안 AI 전격 공개\"… 오픈AI·앤트로픽 정조준",
-      "source": "Tech42",
-      "sourceUrl": "https://www.tech42.co.kr/feed/",
-      "articleUrl": "https://www.tech42.co.kr/ms-%ec%b4%88%ec%a0%80%eb%b9%84%ec%9a%a9-%ec%bd%94%eb%94%a9%c2%b7%eb%b3%b4%ec%95%88-ai-%ec%a0%84%ea%b2%a9-%ea%b3%b5%ea%b0%9c-%ec%98%a4%ed%94%88ai%c2%b7%ec%95%a4%ed%8a%b8%eb%a1%9c%ed%94%bd/?utm_source=rss&utm_medium=rss&utm_campaign=ms-%25ec%25b4%2588%25ec%25a0%2580%25eb%25b9%2584%25ec%259a%25a9-%25ec%25bd%2594%25eb%2594%25a9%25c2%25b7%25eb%25b3%25b4%25ec%2595%2588-ai-%25ec%25a0%2584%25ea%25b2%25a9-%25ea%25b3%25b5%25ea%25b0%259c-%25ec%2598%25a4%25ed%2594%2588ai%25c2%25b7%25ec%2595%25a4%25ed%258a%25b8%25eb%25a1%259c%25ed%2594%25bd",
-      "thumbnailUrl": null,
-      "author": "버트",
-      "category": "AI + Korea",
-      "publishedAt": "2026-11-18T00:52:50.000Z",
-      "readingMinutes": 4,
-      "score": 100,
-      "whyItMatters": "한국어 기반으로 AI 산업과 정책 흐름을 빠르게 정리해준다.",
-      "excerpt": "미국 빅테크 기업 마이크로소프트가 경쟁사인 앤트로픽과 오픈AI에 맞서 강력한 코딩 및 사이버 보안 기능을 탑재한 신규 인공지능 모델군을 전격 공개했다.",
-      "tags": [
-        "tech42",
-        "ai요약",
-        "마이크로소프트",
-        "앤트로픽"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLyVlYiViMyViNCVlYyU5NSU4OC0lZWQlOGMlYTglZWMlYjklOTgtJWViJWI2JTg0JWVjJTg0JTlkJWViJWI2JTgwJWVkJTg0JWIwLSVlYSViMyViNSVlYSViMiVhOS0lZWMlYmQlOTQlZWIlOTMlOWMtJWVjJWEwJTljJWVjJTllJTkxJWVhJWI5JThjJWVjJWE3JTgwJWVhJWI1JWFjJWVhJWI4JTgwJWVjJTlkJWI0LSVlZCU4ZiVhYy8/dXRtX3NvdXJjZT1yc3MmdXRtX21lZGl1bT1yc3MmdXRtX2NhbXBhaWduPSUyNWViJTI1YjMlMjViNCUyNWVjJTI1OTUlMjU4OC0lMjVlZCUyNThjJTI1YTglMjVlYyUyNWI5JTI1OTgtJTI1ZWIlMjViNiUyNTg0JTI1ZWMlMjU4NCUyNTlkJTI1ZWIlMjViNiUyNTgwJTI1ZWQlMjU4NCUyNWIwLSUyNWVhJTI1YjMlMjViNSUyNWVhJTI1YjIlMjVhOS0lMjVlYyUyNWJkJTI1OTQlMjVlYiUyNTkzJTI1OWMtJTI1ZWMlMjVhMCUyNTljJTI1ZWMlMjU5ZSUyNTkxJTI1ZWElMjViOSUyNThjJTI1ZWMlMjVhNyUyNTgwJTI1ZWElMjViNSUyNWFjJTI1ZWElMjViOCUyNTgwJTI1ZWMlMjU5ZCUyNWI0LSUyNWVkJTI1OGYlMjVhYw",
-      "title": "보안 패치 분석부터 공격 코드 제작까지…구글이 포착한 '인간 없는 AI 해킹'",
-      "source": "Tech42",
-      "sourceUrl": "https://www.tech42.co.kr/feed/",
-      "articleUrl": "https://www.tech42.co.kr/%eb%b3%b4%ec%95%88-%ed%8c%a8%ec%b9%98-%eb%b6%84%ec%84%9d%eb%b6%80%ed%84%b0-%ea%b3%b5%ea%b2%a9-%ec%bd%94%eb%93%9c-%ec%a0%9c%ec%9e%91%ea%b9%8c%ec%a7%80%ea%b5%ac%ea%b8%80%ec%9d%b4-%ed%8f%ac/?utm_source=rss&utm_medium=rss&utm_campaign=%25eb%25b3%25b4%25ec%2595%2588-%25ed%258c%25a8%25ec%25b9%2598-%25eb%25b6%2584%25ec%2584%259d%25eb%25b6%2580%25ed%2584%25b0-%25ea%25b3%25b5%25ea%25b2%25a9-%25ec%25bd%2594%25eb%2593%259c-%25ec%25a0%259c%25ec%259e%2591%25ea%25b9%258c%25ec%25a7%2580%25ea%25b5%25ac%25ea%25b8%2580%25ec%259d%25b4-%25ed%258f%25ac",
-      "thumbnailUrl": null,
-      "author": "조상돈 기자",
-      "category": "AI + Korea",
-      "publishedAt": "2026-11-18T00:45:59.000Z",
-      "readingMinutes": 4,
-      "score": 100,
-      "whyItMatters": "한국어 기반으로 AI 산업과 정책 흐름을 빠르게 정리해준다.",
-      "excerpt": "AI 에이전트가 취약점 탐지·공격 코드 제작·실행까지 자동화한 사례 확인 다중 AI 에이전트 공격 확산…미국 항공우주 산업 등 실제 침투 활동에...",
-      "tags": [
-        "tech42",
-        "테크놀로지",
-        "ai 에이전트",
-        "구글 클라우드"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyL21zLWFpLSVlYyU5NyU5MCVlYyU5ZCViNCVlYyVhMCU4NCVlZCU4YSViOCVlYSViMCU4MC0lZWMlOWQlYmMlZWQlOTUlOTglZWIlOGElOTQtJWVjJTgzJTg4JWViJWExJTljJWVjJTlhJWI0LSVlYyViZCU5NCVlZCU4YyU4YyVlYyU5ZCViYyVlYiU5ZiViZi0lZWElYjMlYjUlZWElYjAlOWMlZWMlOWUlOTAlZWMlYjIlYjQtYWkvP3V0bV9zb3VyY2U9cnNzJnV0bV9tZWRpdW09cnNzJnV0bV9jYW1wYWlnbj1tcy1haS0lMjVlYyUyNTk3JTI1OTAlMjVlYyUyNTlkJTI1YjQlMjVlYyUyNWEwJTI1ODQlMjVlZCUyNThhJTI1YjglMjVlYSUyNWIwJTI1ODAtJTI1ZWMlMjU5ZCUyNWJjJTI1ZWQlMjU5NSUyNTk4JTI1ZWIlMjU4YSUyNTk0LSUyNWVjJTI1ODMlMjU4OCUyNWViJTI1YTElMjU5YyUyNWVjJTI1OWElMjViNC0lMjVlYyUyNWJkJTI1OTQlMjVlZCUyNThjJTI1OGMlMjVlYyUyNTlkJTI1YmMlMjVlYiUyNTlmJTI1YmYtJTI1ZWElMjViMyUyNWI1JTI1ZWElMjViMCUyNTljJTI1ZWMlMjU5ZSUyNTkwJTI1ZWMlMjViMiUyNWI0LWFp",
-      "title": "MS, AI 에이전트가 일하는 '새로운 코파일럿' 공개…자체 AI 모델·보안 기술도 확대",
-      "source": "Tech42",
-      "sourceUrl": "https://www.tech42.co.kr/feed/",
-      "articleUrl": "https://www.tech42.co.kr/ms-ai-%ec%97%90%ec%9d%b4%ec%a0%84%ed%8a%b8%ea%b0%80-%ec%9d%bc%ed%95%98%eb%8a%94-%ec%83%88%eb%a1%9c%ec%9a%b4-%ec%bd%94%ed%8c%8c%ec%9d%bc%eb%9f%bf-%ea%b3%b5%ea%b0%9c%ec%9e%90%ec%b2%b4-ai/?utm_source=rss&utm_medium=rss&utm_campaign=ms-ai-%25ec%2597%2590%25ec%259d%25b4%25ec%25a0%2584%25ed%258a%25b8%25ea%25b0%2580-%25ec%259d%25bc%25ed%2595%2598%25eb%258a%2594-%25ec%2583%2588%25eb%25a1%259c%25ec%259a%25b4-%25ec%25bd%2594%25ed%258c%258c%25ec%259d%25bc%25eb%259f%25bf-%25ea%25b3%25b5%25ea%25b0%259c%25ec%259e%2590%25ec%25b2%25b4-ai",
-      "thumbnailUrl": null,
-      "author": "김한수 기자",
-      "category": "AI + Korea",
-      "publishedAt": "2026-11-18T00:42:15.000Z",
-      "readingMinutes": 4,
-      "score": 100,
-      "whyItMatters": "한국어 기반으로 AI 산업과 정책 흐름을 빠르게 정리해준다.",
-      "excerpt": "Ignite 2026서 코파일럿 워크스페이스·오토파일럿 등 업무 자동화 기능 발표 코딩·보안 특화 AI 모델과 의사결정 모델로 기업용 AI 경쟁력 강화 AI...",
-      "tags": [
-        "tech42",
-        "비즈니스",
-        "테크놀로지",
-        "ai 에이전트"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLyVlYyU5NSU4NCVlYiVhNyU4OCVlYyVhMSViNCVjMiViNyVlYSViNSVhYyVlYSViOCU4MC0lZWMlOTUlYTQlZWQlOGElYjglZWIlYTElOWMlZWQlOTQlYmQtJWVjJWE3JTgwJWViJWI2JTg0LTMwLSVlYyU5YyVhMSVlYiViMCU5NS0lZWIlYjklODUlZWQlODUlOGMlZWQlODElYWMtMzYlZWMlYTElYjAtJWVjJTliJTkwLz91dG1fc291cmNlPXJzcyZ1dG1fbWVkaXVtPXJzcyZ1dG1fY2FtcGFpZ249JTI1ZWMlMjU5NSUyNTg0JTI1ZWIlMjVhNyUyNTg4JTI1ZWMlMjVhMSUyNWI0JTI1YzIlMjViNyUyNWVhJTI1YjUlMjVhYyUyNWVhJTI1YjglMjU4MC0lMjVlYyUyNTk1JTI1YTQlMjVlZCUyNThhJTI1YjglMjVlYiUyNWExJTI1OWMlMjVlZCUyNTk0JTI1YmQtJTI1ZWMlMjVhNyUyNTgwJTI1ZWIlMjViNiUyNTg0LTMwLSUyNWVjJTI1OWMlMjVhMSUyNWViJTI1YjAlMjU5NS0lMjVlYiUyNWI5JTI1ODUlMjVlZCUyNTg1JTI1OGMlMjVlZCUyNTgxJTI1YWMtMzYlMjVlYyUyNWExJTI1YjAtJTI1ZWMlMjU5YiUyNTkw",
-      "title": "\"아마존·구글, 앤트로픽 지분 30% 육박\"… 빅테크 36조 원대 IPO '빅딜' 윤곽",
-      "source": "Tech42",
-      "sourceUrl": "https://www.tech42.co.kr/feed/",
-      "articleUrl": "https://www.tech42.co.kr/%ec%95%84%eb%a7%88%ec%a1%b4%c2%b7%ea%b5%ac%ea%b8%80-%ec%95%a4%ed%8a%b8%eb%a1%9c%ed%94%bd-%ec%a7%80%eb%b6%84-30-%ec%9c%a1%eb%b0%95-%eb%b9%85%ed%85%8c%ed%81%ac-36%ec%a1%b0-%ec%9b%90/?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%2595%2584%25eb%25a7%2588%25ec%25a1%25b4%25c2%25b7%25ea%25b5%25ac%25ea%25b8%2580-%25ec%2595%25a4%25ed%258a%25b8%25eb%25a1%259c%25ed%2594%25bd-%25ec%25a7%2580%25eb%25b6%2584-30-%25ec%259c%25a1%25eb%25b0%2595-%25eb%25b9%2585%25ed%2585%258c%25ed%2581%25ac-36%25ec%25a1%25b0-%25ec%259b%2590",
-      "thumbnailUrl": null,
-      "author": "버트",
-      "category": "AI + Korea",
-      "publishedAt": "2026-11-18T00:28:56.000Z",
-      "readingMinutes": 4,
-      "score": 100,
-      "whyItMatters": "한국어 기반으로 AI 산업과 정책 흐름을 빠르게 정리해준다.",
-      "excerpt": "미국 인공지능 기업 앤트로픽의 기업공개(IPO) 이후 주요 클라우드 파트너인 아마존과 구글이 보유하게 될 합산 지분율이 약 30%에 달할 전망이다.",
-      "tags": [
-        "tech42",
-        "ai요약",
-        "구글",
-        "아마존"
       ],
       "isNew": true
     }
