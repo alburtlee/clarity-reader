@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-12T12:01:04.176Z",
+  "fetchedAt": "2026-12-13T09:50:17.035Z",
   "todayPickIds": [
-    "aHR0cHM6Ly9zdHJhdGVjaGVyeS5jb20vMjAyNi9hcHBsZS1hcHBzLWFuZC1haS8",
+    "aHR0cHM6Ly9zdHJhdGVjaGVyeS5jb20vMjAyNi9zaGFycC10ZWNoLW9uLXZpZGVvLWFwcGxlcy1haS1jb251bmRydW0taG93LXdpbGwtYWdlbnRzLWNoYW5nZS1waG9uZXMtY2hpcC1jb250cm9scy1hbmQtY2hpbmEtY29uY2VybnMv",
     "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMi8xMS8xMTUyNDU2L3RoZS1kb3dubG9hZC1haS1pdmYtYmlvY3JlZXAtbnZpZGlhLWNoaXAtc211Z2dsaW5nLw",
-    "aHR0cHM6Ly93d3cuYWZ0ZXJiYWJlbC5jb20vcC9pdHMtdGltZS10by1yZWNhbGwtYWktdG95cw",
     "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLyVlYSViMiViZCVlYyU5ZiU4MS1haS0lZWElYjglYjgtJWViJWE3JTg5JWVjJTk1JTk4JWViJTgyJTk4LSVlYiVhOSU5NCVlZCU4MyU4MC0lZWMlOTklOTMlZWMlYjglYTAlZWMlOTUlYjEtJWVjJWIwJWE4JWViJThiJWE4LSVlZCU5OCU5MCVlYyU5ZCU5OC0lZWMlOTglODElZWElYjUlYWQtJWViJWIwJTk4JWViJThmJTg1Lz91dG1fc291cmNlPXJzcyZ1dG1fbWVkaXVtPXJzcyZ1dG1fY2FtcGFpZ249JTI1ZWElMjViMiUyNWJkJTI1ZWMlMjU5ZiUyNTgxLWFpLSUyNWVhJTI1YjglMjViOC0lMjVlYiUyNWE3JTI1ODklMjVlYyUyNTk1JTI1OTglMjVlYiUyNTgyJTI1OTgtJTI1ZWIlMjVhOSUyNTk0JTI1ZWQlMjU4MyUyNTgwLSUyNWVjJTI1OTklMjU5MyUyNWVjJTI1YjglMjVhMCUyNWVjJTI1OTUlMjViMS0lMjVlYyUyNWIwJTI1YTglMjVlYiUyNThiJTI1YTgtJTI1ZWQlMjU5OCUyNTkwJTI1ZWMlMjU5ZCUyNTk4LSUyNWVjJTI1OTglMjU4MSUyNWVhJTI1YjUlMjVhZC0lMjVlYiUyNWIwJTI1OTglMjVlYiUyNThmJTI1ODU",
-    "aHR0cHM6Ly9qYWNrLWNsYXJrLm5ldC8yMDI2LzEyLzA3L2ltcG9ydC1haS00ODQtc2VtaS1hdXRvbm9tb3VzLWFpLXJlc2VhcmNoLWdvb2dsZXMtY2VsbC1sbG0tYW5kLWEtbG92ZS1sZXR0ZXItZm9yLWFuLWFpLw"
+    "aHR0cHM6Ly9qYWNrLWNsYXJrLm5ldC8yMDI2LzEyLzA3L2ltcG9ydC1haS00ODQtc2VtaS1hdXRvbm9tb3VzLWFpLXJlc2VhcmNoLWdvb2dsZXMtY2VsbC1sbG0tYW5kLWEtbG92ZS1sZXR0ZXItZm9yLWFuLWFpLw",
+    "aHR0cHM6Ly93d3cub25ldXNlZnVsdGhpbmcub3JnL3AvcmVhbC1haS1hZ2VudHMtYW5kLXJlYWwtd29yaw"
   ],
   "sourceCount": 9,
   "articleCount": 300,
@@ -866,26 +866,6 @@
         "uncategorized"
       ],
       "isNew": false
-    },
-    {
-      "id": "aHR0cHM6Ly9zdHJhdGVjaGVyeS5jb20vMjAyNi9hcHBsZS1hcHBzLWFuZC1haS8",
-      "title": "2026.50: Apple, Apps, and AI",
-      "source": "Stratechery",
-      "sourceUrl": "https://stratechery.com/feed/",
-      "articleUrl": "https://stratechery.com/2026/apple-apps-and-ai/",
-      "thumbnailUrl": null,
-      "author": "Ben Thompson",
-      "category": "Business Strategy",
-      "publishedAt": "2026-12-11T18:00:00.000Z",
-      "readingMinutes": 4,
-      "score": 106,
-      "whyItMatters": "AI 변화가 사회와 일에 어떤 파장을 만드는지 읽게 해준다.",
-      "excerpt": "The best Stratechery content from the week of December 7, 2026, including a week of fun with Apple, what perfect chip enforcement might cost, and cryptography questions and concerns.",
-      "tags": [
-        "stratechery",
-        "this week in stratechery"
-      ],
-      "isNew": true
     },
     {
       "id": "aHR0cHM6Ly9qYWNrLWNsYXJrLm5ldC8yMDI2LzEyLzA3L2ltcG9ydC1haS00ODQtc2VtaS1hdXRvbm9tb3VzLWFpLXJlc2VhcmNoLWdvb2dsZXMtY2VsbC1sbG0tYW5kLWEtbG92ZS1sZXR0ZXItZm9yLWFuLWFpLw",
@@ -1797,26 +1777,6 @@
       "isNew": false
     },
     {
-      "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMi8xMS8xMTUyNDU2L3RoZS1kb3dubG9hZC1haS1pdmYtYmlvY3JlZXAtbnZpZGlhLWNoaXAtc211Z2dsaW5nLw",
-      "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
-      "source": "MIT Technology Review",
-      "sourceUrl": "https://www.technologyreview.com/feed/",
-      "articleUrl": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
-      "thumbnailUrl": null,
-      "author": "Thomas Macaulay",
-      "category": "AI + Society",
-      "publishedAt": "2026-12-11T13:10:00.000Z",
-      "readingMinutes": 4,
-      "score": 104,
-      "whyItMatters": "시의성과 사회적 함의를 함께 읽게 해주는 좋은 균형점이다.",
-      "excerpt": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelligence is rapidly inf",
-      "tags": [
-        "mit-technology-review",
-        "the download"
-      ],
-      "isNew": true
-    },
-    {
       "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLyVlYSViMiViZCVlYyU5ZiU4MS1haS0lZWElYjglYjgtJWViJWE3JTg5JWVjJTk1JTk4JWViJTgyJTk4LSVlYiVhOSU5NCVlZCU4MyU4MC0lZWMlOTklOTMlZWMlYjglYTAlZWMlOTUlYjEtJWVjJWIwJWE4JWViJThiJWE4LSVlZCU5OCU5MCVlYyU5ZCU5OC0lZWMlOTglODElZWElYjUlYWQtJWViJWIwJTk4JWViJThmJTg1Lz91dG1fc291cmNlPXJzcyZ1dG1fbWVkaXVtPXJzcyZ1dG1fY2FtcGFpZ249JTI1ZWElMjViMiUyNWJkJTI1ZWMlMjU5ZiUyNTgxLWFpLSUyNWVhJTI1YjglMjViOC0lMjVlYiUyNWE3JTI1ODklMjVlYyUyNTk1JTI1OTglMjVlYiUyNTgyJTI1OTgtJTI1ZWIlMjVhOSUyNTk0JTI1ZWQlMjU4MyUyNTgwLSUyNWVjJTI1OTklMjU5MyUyNWVjJTI1YjglMjVhMCUyNWVjJTI1OTUlMjViMS0lMjVlYyUyNWIwJTI1YTglMjVlYiUyNThiJTI1YTgtJTI1ZWQlMjU5OCUyNTkwJTI1ZWMlMjU5ZCUyNTk4LSUyNWVjJTI1OTglMjU4MSUyNWVhJTI1YjUlMjVhZC0lMjVlYiUyNWIwJTI1OTglMjVlYiUyNThmJTI1ODU",
       "title": "\"경쟁 AI 길 막았나\"… 메타, 왓츠앱 차단 혐의 영국 반독점 조사 돌입",
       "source": "Tech42",
@@ -1837,28 +1797,6 @@
         "왓츠앱"
       ],
       "isNew": true
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMi8wOS8xMTUxOTAxL2FpLTIwMjctcmVwb3J0LWNoZWNrZWQtaWYtb24tdHJhY2sv",
-      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-      "source": "MIT Technology Review",
-      "sourceUrl": "https://www.technologyreview.com/feed/",
-      "articleUrl": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-      "thumbnailUrl": null,
-      "author": "Amit Katwala",
-      "category": "AI + Society",
-      "publishedAt": "2026-12-09T14:54:05.000Z",
-      "readingMinutes": 4,
-      "score": 104,
-      "whyItMatters": "시의성과 사회적 함의를 함께 읽게 해주는 좋은 균형점이다.",
-      "excerpt": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its le",
-      "tags": [
-        "mit-technology-review",
-        "artificial intelligence",
-        "app",
-        "artificial intelligence"
-      ],
-      "isNew": false
     },
     {
       "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLyVlYiVhMSU5YyVlYSViNyViOCVlYyU5ZCViOCVlYiViNiU4MCVlZCU4NCViMC0lZWElYjIlYjAlZWMlYTAlOWMlYzIlYjclZWQlOWElOGMlZWMlOWQlOTgtJWVjJWIwJWI4JWVjJTg0JTlkJWVhJWI5JThjJWVjJWE3JTgwLWFpJWVhJWIwJTgwLSVlYiU4YyU4MCVlYyU4YiVhMCVlZCU5NSU5YyVlYiU4YiVhNC0lZWMlOTglYTQvP3V0bV9zb3VyY2U9cnNzJnV0bV9tZWRpdW09cnNzJnV0bV9jYW1wYWlnbj0lMjVlYiUyNWExJTI1OWMlMjVlYSUyNWI3JTI1YjglMjVlYyUyNTlkJTI1YjglMjVlYiUyNWI2JTI1ODAlMjVlZCUyNTg0JTI1YjAtJTI1ZWElMjViMiUyNWIwJTI1ZWMlMjVhMCUyNTljJTI1YzIlMjViNyUyNWVkJTI1OWElMjU4YyUyNWVjJTI1OWQlMjU5OC0lMjVlYyUyNWIwJTI1YjglMjVlYyUyNTg0JTI1OWQlMjVlYSUyNWI5JTI1OGMlMjVlYyUyNWE3JTI1ODAtYWklMjVlYSUyNWIwJTI1ODAtJTI1ZWIlMjU4YyUyNTgwJTI1ZWMlMjU4YiUyNWEwJTI1ZWQlMjU5NSUyNTljJTI1ZWIlMjU4YiUyNWE0LSUyNWVjJTI1OTglMjVhNA",
@@ -4132,6 +4070,26 @@
       "isNew": false
     },
     {
+      "id": "aHR0cHM6Ly9zdHJhdGVjaGVyeS5jb20vMjAyNi9hcHBsZS1hcHBzLWFuZC1haS8",
+      "title": "2026.50: Apple, Apps, and AI",
+      "source": "Stratechery",
+      "sourceUrl": "https://stratechery.com/feed/",
+      "articleUrl": "https://stratechery.com/2026/apple-apps-and-ai/",
+      "thumbnailUrl": null,
+      "author": "Ben Thompson",
+      "category": "Business Strategy",
+      "publishedAt": "2026-12-11T18:00:00.000Z",
+      "readingMinutes": 4,
+      "score": 102,
+      "whyItMatters": "AI 변화가 사회와 일에 어떤 파장을 만드는지 읽게 해준다.",
+      "excerpt": "The best Stratechery content from the week of December 7, 2026, including a week of fun with Apple, what perfect chip enforcement might cost, and cryptography questions and concerns.",
+      "tags": [
+        "stratechery",
+        "this week in stratechery"
+      ],
+      "isNew": true
+    },
+    {
       "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMC8yOS8xMTQ3ODI0L21vbml0b3ItYWktYWdlbnRzLWFjdGlvbnMtcmVhbC10aW1lLw",
       "title": "We urgently need to monitor AI agents’ actions in real time",
       "source": "MIT Technology Review",
@@ -5390,21 +5348,22 @@
       "isNew": false
     },
     {
-      "id": "aHR0cHM6Ly93d3cuYWZ0ZXJiYWJlbC5jb20vcC9pdHMtdGltZS10by1yZWNhbGwtYWktdG95cw",
-      "title": "It Is Time to Recall AI Toys",
-      "source": "After Babel",
-      "sourceUrl": "https://www.afterbabel.com/feed",
-      "articleUrl": "https://www.afterbabel.com/p/its-time-to-recall-ai-toys",
+      "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMi8xMS8xMTUyNDU2L3RoZS1kb3dubG9hZC1haS1pdmYtYmlvY3JlZXAtbnZpZGlhLWNoaXAtc211Z2dsaW5nLw",
+      "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/feed/",
+      "articleUrl": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
       "thumbnailUrl": null,
-      "author": "Gaia Bernstein",
+      "author": "Thomas Macaulay",
       "category": "AI + Society",
-      "publishedAt": "2026-12-11T12:02:33.000Z",
+      "publishedAt": "2026-12-11T13:10:00.000Z",
       "readingMinutes": 4,
       "score": 100,
-      "whyItMatters": "AI 변화가 사회와 일에 어떤 파장을 만드는지 읽게 해준다.",
-      "excerpt": "Do you really want to buy your niece a stuffed rabbit powered by ChatGPT?",
+      "whyItMatters": "시의성과 사회적 함의를 함께 읽게 해주는 좋은 균형점이다.",
+      "excerpt": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelligence is rapidly inf",
       "tags": [
-        "after-babel"
+        "mit-technology-review",
+        "the download"
       ],
       "isNew": true
     },
@@ -5473,6 +5432,28 @@
         "ai 어시스턴트"
       ],
       "isNew": true
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMi8wOS8xMTUxOTAxL2FpLTIwMjctcmVwb3J0LWNoZWNrZWQtaWYtb24tdHJhY2sv",
+      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/feed/",
+      "articleUrl": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "thumbnailUrl": null,
+      "author": "Amit Katwala",
+      "category": "AI + Society",
+      "publishedAt": "2026-12-09T14:54:05.000Z",
+      "readingMinutes": 4,
+      "score": 100,
+      "whyItMatters": "시의성과 사회적 함의를 함께 읽게 해주는 좋은 균형점이다.",
+      "excerpt": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its le",
+      "tags": [
+        "mit-technology-review",
+        "artificial intelligence",
+        "app",
+        "artificial intelligence"
+      ],
+      "isNew": false
     },
     {
       "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLyVlYyViYSU5NCVlYiViMCU5NC0lZWElYjAlOTAlZWMlOWIlOTAlYzIlYjclZWMlODQlYjElZWMlOWUlYTUtJWViJTkxJTk0JWVkJTk5JTk0LSVlYiU5YSVhYiVlYSViMyVhMC0lZWMlODMlODgtYWktJWVjJWJkJTk0JWViJTlkJWJjLSVlYyViNiU5YyVlYyU4YiU5Yy8/dXRtX3NvdXJjZT1yc3MmdXRtX21lZGl1bT1yc3MmdXRtX2NhbXBhaWduPSUyNWVjJTI1YmElMjU5NCUyNWViJTI1YjAlMjU5NC0lMjVlYSUyNWIwJTI1OTAlMjVlYyUyNTliJTI1OTAlMjVjMiUyNWI3JTI1ZWMlMjU4NCUyNWIxJTI1ZWMlMjU5ZSUyNWE1LSUyNWViJTI1OTElMjU5NCUyNWVkJTI1OTklMjU5NC0lMjVlYiUyNTlhJTI1YWIlMjVlYSUyNWIzJTI1YTAtJTI1ZWMlMjU4MyUyNTg4LWFpLSUyNWVjJTI1YmQlMjU5NCUyNWViJTI1OWQlMjViYy0lMjVlYyUyNWI2JTI1OWMlMjVlYyUyNThiJTI1OWM",
@@ -6341,6 +6322,25 @@
       "score": 100,
       "whyItMatters": "AI를 실제 업무 판단으로 연결해주는 현실 감각이 있다.",
       "excerpt": "My new book is out today... what happened since the last one",
+      "tags": [
+        "one-useful-thing"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cub25ldXNlZnVsdGhpbmcub3JnL3AvdGhlLWRvdC1hbmQtdGhlLXN3YXJt",
+      "title": "The Dot and the Swarm",
+      "source": "One Useful Thing",
+      "sourceUrl": "https://www.oneusefulthing.org/feed",
+      "articleUrl": "https://www.oneusefulthing.org/p/the-dot-and-the-swarm",
+      "thumbnailUrl": null,
+      "author": "Ethan Mollick",
+      "category": "AI + Work",
+      "publishedAt": "2026-10-01T10:54:12.000Z",
+      "readingMinutes": 4,
+      "score": 100,
+      "whyItMatters": "AI를 실제 업무 판단으로 연결해주는 현실 감각이 있다.",
+      "excerpt": "Benefitting from the Bitter Lesson",
       "tags": [
         "one-useful-thing"
       ],
