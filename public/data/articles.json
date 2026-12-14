@@ -1,9 +1,9 @@
 {
-  "fetchedAt": "2026-12-13T09:50:17.035Z",
+  "fetchedAt": "2026-12-14T10:19:16.574Z",
   "todayPickIds": [
+    "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMi8xNC8xMTUyNzUxL2RvY3RvcnMtYXJlLWdldHRpbmctcGFpZC01MDAtYW4taG91ci10by1jcmVhdGUtYWktY2xvbmVzLW9mLXRoZW1zZWx2ZXMv",
+    "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyL2FpJWVhJWIwJTgwLSVlYyU5ZCViYyVlZCU5NSU5OCVlYSViMyVhMC0lZWMlOWQlYjglZWElYjAlODQlZWMlOWQlYjQtJWVkJThjJTkwJWViJThiJWE4JWVkJTk1JTk4JWViJThhJTk0LSVlYyU4YiU5YyVlYiU4YyU4MCVlYiVhNyU4OCVlYyU5ZCViNCVlZCU4MSVhYyVlYiVhMSU5YyVlYyU4NiU4YyVlZCU5NCU4NCVlZCU4YSViOC8/dXRtX3NvdXJjZT1yc3MmdXRtX21lZGl1bT1yc3MmdXRtX2NhbXBhaWduPWFpJTI1ZWElMjViMCUyNTgwLSUyNWVjJTI1OWQlMjViYyUyNWVkJTI1OTUlMjU5OCUyNWVhJTI1YjMlMjVhMC0lMjVlYyUyNTlkJTI1YjglMjVlYSUyNWIwJTI1ODQlMjVlYyUyNTlkJTI1YjQtJTI1ZWQlMjU4YyUyNTkwJTI1ZWIlMjU4YiUyNWE4JTI1ZWQlMjU5NSUyNTk4JTI1ZWIlMjU4YSUyNTk0LSUyNWVjJTI1OGIlMjU5YyUyNWViJTI1OGMlMjU4MCUyNWViJTI1YTclMjU4OCUyNWVjJTI1OWQlMjViNCUyNWVkJTI1ODElMjVhYyUyNWViJTI1YTElMjU5YyUyNWVjJTI1ODYlMjU4YyUyNWVkJTI1OTQlMjU4NCUyNWVkJTI1OGElMjViOA",
     "aHR0cHM6Ly9zdHJhdGVjaGVyeS5jb20vMjAyNi9zaGFycC10ZWNoLW9uLXZpZGVvLWFwcGxlcy1haS1jb251bmRydW0taG93LXdpbGwtYWdlbnRzLWNoYW5nZS1waG9uZXMtY2hpcC1jb250cm9scy1hbmQtY2hpbmEtY29uY2VybnMv",
-    "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMi8xMS8xMTUyNDU2L3RoZS1kb3dubG9hZC1haS1pdmYtYmlvY3JlZXAtbnZpZGlhLWNoaXAtc211Z2dsaW5nLw",
-    "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLyVlYSViMiViZCVlYyU5ZiU4MS1haS0lZWElYjglYjgtJWViJWE3JTg5JWVjJTk1JTk4JWViJTgyJTk4LSVlYiVhOSU5NCVlZCU4MyU4MC0lZWMlOTklOTMlZWMlYjglYTAlZWMlOTUlYjEtJWVjJWIwJWE4JWViJThiJWE4LSVlZCU5OCU5MCVlYyU5ZCU5OC0lZWMlOTglODElZWElYjUlYWQtJWViJWIwJTk4JWViJThmJTg1Lz91dG1fc291cmNlPXJzcyZ1dG1fbWVkaXVtPXJzcyZ1dG1fY2FtcGFpZ249JTI1ZWElMjViMiUyNWJkJTI1ZWMlMjU5ZiUyNTgxLWFpLSUyNWVhJTI1YjglMjViOC0lMjVlYiUyNWE3JTI1ODklMjVlYyUyNTk1JTI1OTglMjVlYiUyNTgyJTI1OTgtJTI1ZWIlMjVhOSUyNTk0JTI1ZWQlMjU4MyUyNTgwLSUyNWVjJTI1OTklMjU5MyUyNWVjJTI1YjglMjVhMCUyNWVjJTI1OTUlMjViMS0lMjVlYyUyNWIwJTI1YTglMjVlYiUyNThiJTI1YTgtJTI1ZWQlMjU5OCUyNTkwJTI1ZWMlMjU5ZCUyNTk4LSUyNWVjJTI1OTglMjU4MSUyNWVhJTI1YjUlMjVhZC0lMjVlYiUyNWIwJTI1OTglMjVlYiUyNThmJTI1ODU",
     "aHR0cHM6Ly9qYWNrLWNsYXJrLm5ldC8yMDI2LzEyLzA3L2ltcG9ydC1haS00ODQtc2VtaS1hdXRvbm9tb3VzLWFpLXJlc2VhcmNoLWdvb2dsZXMtY2VsbC1sbG0tYW5kLWEtbG92ZS1sZXR0ZXItZm9yLWFuLWFpLw",
     "aHR0cHM6Ly93d3cub25ldXNlZnVsdGhpbmcub3JnL3AvcmVhbC1haS1hZ2VudHMtYW5kLXJlYWwtd29yaw"
   ],
@@ -192,27 +192,6 @@
         "artificial intelligence"
       ],
       "isNew": true
-    },
-    {
-      "id": "aHR0cHM6Ly9zdHJhdGVjaGVyeS5jb20vMjAyNi9hbi1pbnRlcnZpZXctd2l0aC1tYXJrLWd1cm1hbi1hYm91dC1jb3ZlcmluZy1hcHBsZXMtcGFzdC1hbmQtZnV0dXJlLw",
-      "title": "An Interview With Mark Gurman About Covering Apple’s Past and Future",
-      "source": "Stratechery",
-      "sourceUrl": "https://stratechery.com/feed/",
-      "articleUrl": "https://stratechery.com/2026/an-interview-with-mark-gurman-about-covering-apples-past-and-future/",
-      "thumbnailUrl": null,
-      "author": "Ben Thompson",
-      "category": "Business Strategy",
-      "publishedAt": "2026-12-10T11:00:00.000Z",
-      "readingMinutes": 4,
-      "score": 111,
-      "whyItMatters": "정보보다 해석, 속보보다 관점을 남기는 글에 가깝다.",
-      "excerpt": "An interview with Mark Gurman about covering Apple, the company's risk aversion, and why its focus on apps may make it miss the agentic future. Plus, why John Ternus has such a big job in front of him.",
-      "tags": [
-        "stratechery",
-        "daily update",
-        "interviews"
-      ],
-      "isNew": false
     },
     {
       "id": "aHR0cHM6Ly93d3cub25ldXNlZnVsdGhpbmcub3JnL3AvY28tZXhpc3RlbmNlLWFuZC10aGUtZW5kLW9mLWNvLWludGVsbGlnZW5jZQ",
@@ -717,7 +696,28 @@
         "daily update",
         "sharp tech video"
       ],
-      "isNew": true
+      "isNew": false
+    },
+    {
+      "id": "aHR0cHM6Ly9zdHJhdGVjaGVyeS5jb20vMjAyNi9hbi1pbnRlcnZpZXctd2l0aC1tYXJrLWd1cm1hbi1hYm91dC1jb3ZlcmluZy1hcHBsZXMtcGFzdC1hbmQtZnV0dXJlLw",
+      "title": "An Interview With Mark Gurman About Covering Apple’s Past and Future",
+      "source": "Stratechery",
+      "sourceUrl": "https://stratechery.com/feed/",
+      "articleUrl": "https://stratechery.com/2026/an-interview-with-mark-gurman-about-covering-apples-past-and-future/",
+      "thumbnailUrl": null,
+      "author": "Ben Thompson",
+      "category": "Business Strategy",
+      "publishedAt": "2026-12-10T11:00:00.000Z",
+      "readingMinutes": 4,
+      "score": 107,
+      "whyItMatters": "정보보다 해석, 속보보다 관점을 남기는 글에 가깝다.",
+      "excerpt": "An interview with Mark Gurman about covering Apple, the company's risk aversion, and why its focus on apps may make it miss the agentic future. Plus, why John Ternus has such a big job in front of him.",
+      "tags": [
+        "stratechery",
+        "daily update",
+        "interviews"
+      ],
+      "isNew": false
     },
     {
       "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLyVlYyU4OCU5OCVlYyU5ZCViNC0lZWMlOGIlYjElZWElYjAlODAlZWQlOGYlYWMlZWIlYTUlYjQlZWMlODQlOWMtJWViJWIyJWEwJWVjJTlkJWI0JWVjJThhJWE0JWVjJWJhJWEwJWVkJTk0JTg0LTIwMjYtJWVhJWIwJTljJWVjJWI1JTljYWktJWVjJTk3JTkwJWVjJTlkJWI0JWVjJWEwJTg0Lz91dG1fc291cmNlPXJzcyZ1dG1fbWVkaXVtPXJzcyZ1dG1fY2FtcGFpZ249JTI1ZWMlMjU4OCUyNTk4JTI1ZWMlMjU5ZCUyNWI0LSUyNWVjJTI1OGIlMjViMSUyNWVhJTI1YjAlMjU4MCUyNWVkJTI1OGYlMjVhYyUyNWViJTI1YTUlMjViNCUyNWVjJTI1ODQlMjU5Yy0lMjVlYiUyNWIyJTI1YTAlMjVlYyUyNTlkJTI1YjQlMjVlYyUyNThhJTI1YTQlMjVlYyUyNWJhJTI1YTAlMjVlZCUyNTk0JTI1ODQtMjAyNi0lMjVlYSUyNWIwJTI1OWMlMjVlYyUyNWI1JTI1OWNhaS0lMjVlYyUyNTk3JTI1OTAlMjVlYyUyNTlkJTI1YjQlMjVlYyUyNWEwJTI1ODQ",
@@ -866,6 +866,28 @@
         "uncategorized"
       ],
       "isNew": false
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMi8xNC8xMTUyNzUxL2RvY3RvcnMtYXJlLWdldHRpbmctcGFpZC01MDAtYW4taG91ci10by1jcmVhdGUtYWktY2xvbmVzLW9mLXRoZW1zZWx2ZXMv",
+      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/feed/",
+      "articleUrl": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "thumbnailUrl": null,
+      "author": "James O'Donnell",
+      "category": "AI + Society",
+      "publishedAt": "2026-12-14T10:00:00.000Z",
+      "readingMinutes": 4,
+      "score": 106,
+      "whyItMatters": "시의성과 사회적 함의를 함께 읽게 해주는 좋은 균형점이다.",
+      "excerpt": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview ",
+      "tags": [
+        "mit-technology-review",
+        "artificial intelligence",
+        "app",
+        "artificial intelligence"
+      ],
+      "isNew": true
     },
     {
       "id": "aHR0cHM6Ly9qYWNrLWNsYXJrLm5ldC8yMDI2LzEyLzA3L2ltcG9ydC1haS00ODQtc2VtaS1hdXRvbm9tb3VzLWFpLXJlc2VhcmNoLWdvb2dsZXMtY2VsbC1sbG0tYW5kLWEtbG92ZS1sZXR0ZXItZm9yLWFuLWFpLw",
@@ -4087,7 +4109,7 @@
         "stratechery",
         "this week in stratechery"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMC8yOS8xMTQ3ODI0L21vbml0b3ItYWktYWdlbnRzLWFjdGlvbnMtcmVhbC10aW1lLw",
@@ -5348,6 +5370,50 @@
       "isNew": false
     },
     {
+      "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyL2FpJWVhJWIwJTgwLSVlYyU5ZCViYyVlZCU5NSU5OCVlYSViMyVhMC0lZWMlOWQlYjglZWElYjAlODQlZWMlOWQlYjQtJWVkJThjJTkwJWViJThiJWE4JWVkJTk1JTk4JWViJThhJTk0LSVlYyU4YiU5YyVlYiU4YyU4MCVlYiVhNyU4OCVlYyU5ZCViNCVlZCU4MSVhYyVlYiVhMSU5YyVlYyU4NiU4YyVlZCU5NCU4NCVlZCU4YSViOC8/dXRtX3NvdXJjZT1yc3MmdXRtX21lZGl1bT1yc3MmdXRtX2NhbXBhaWduPWFpJTI1ZWElMjViMCUyNTgwLSUyNWVjJTI1OWQlMjViYyUyNWVkJTI1OTUlMjU5OCUyNWVhJTI1YjMlMjVhMC0lMjVlYyUyNTlkJTI1YjglMjVlYSUyNWIwJTI1ODQlMjVlYyUyNTlkJTI1YjQtJTI1ZWQlMjU4YyUyNTkwJTI1ZWIlMjU4YiUyNWE4JTI1ZWQlMjU5NSUyNTk4JTI1ZWIlMjU4YSUyNTk0LSUyNWVjJTI1OGIlMjU5YyUyNWViJTI1OGMlMjU4MCUyNWViJTI1YTclMjU4OCUyNWVjJTI1OWQlMjViNCUyNWVkJTI1ODElMjVhYyUyNWViJTI1YTElMjU5YyUyNWVjJTI1ODYlMjU4YyUyNWVkJTI1OTQlMjU4NCUyNWVkJTI1OGElMjViOA",
+      "title": "AI가 일하고 인간이 판단하는 시대…마이크로소프트가 던진 2027년의 질문",
+      "source": "Tech42",
+      "sourceUrl": "https://www.tech42.co.kr/feed/",
+      "articleUrl": "https://www.tech42.co.kr/ai%ea%b0%80-%ec%9d%bc%ed%95%98%ea%b3%a0-%ec%9d%b8%ea%b0%84%ec%9d%b4-%ed%8c%90%eb%8b%a8%ed%95%98%eb%8a%94-%ec%8b%9c%eb%8c%80%eb%a7%88%ec%9d%b4%ed%81%ac%eb%a1%9c%ec%86%8c%ed%94%84%ed%8a%b8/?utm_source=rss&utm_medium=rss&utm_campaign=ai%25ea%25b0%2580-%25ec%259d%25bc%25ed%2595%2598%25ea%25b3%25a0-%25ec%259d%25b8%25ea%25b0%2584%25ec%259d%25b4-%25ed%258c%2590%25eb%258b%25a8%25ed%2595%2598%25eb%258a%2594-%25ec%258b%259c%25eb%258c%2580%25eb%25a7%2588%25ec%259d%25b4%25ed%2581%25ac%25eb%25a1%259c%25ec%2586%258c%25ed%2594%2584%25ed%258a%25b8",
+      "thumbnailUrl": null,
+      "author": "김한수 기자",
+      "category": "AI + Korea",
+      "publishedAt": "2026-12-14T00:05:04.000Z",
+      "readingMinutes": 4,
+      "score": 100,
+      "whyItMatters": "한국어 기반으로 AI 산업과 정책 흐름을 빠르게 정리해준다.",
+      "excerpt": "마이크로소프트는 14일 이 같은 변화에 주목한 ‘2027년을 향한 7가지 질문(7 Big Questions for 2027)’을 국내에 소개했다. 자사 주요 리더 7인이 참여한 이번 전망에는 AI 에이전트의 보안 문제부터 업무 환경, 소프트웨어 개발, 과학 연구, 의료, 사이버범죄 대응에 이르는 분야별 과제가 담겼다.",
+      "tags": [
+        "tech42",
+        "인사이트42",
+        "2027년",
+        "7가지 질문"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLyVlYiU4OCU4OCVlYyU5NSU5ZSVlYyU5ZCU5OC0lZWQlOTIlOGQlZWElYjIlYmQlZWIlOGYlODQtJWVjJWI5JWI0JWVjJWI5JWI0JWVjJTk4JWE0JWVkJTg2JWExJWVjJTljJWJjJWViJWExJTljLSVlYSViMyViNSVlYyU5YyVhMCVlYyViOSViNCVlYyViOSViNCVlYyU5OCVhNCVjMiViNyVlYSViNSVhYyVlYSViOCU4MC1haS8/dXRtX3NvdXJjZT1yc3MmdXRtX21lZGl1bT1yc3MmdXRtX2NhbXBhaWduPSUyNWViJTI1ODglMjU4OCUyNWVjJTI1OTUlMjU5ZSUyNWVjJTI1OWQlMjU5OC0lMjVlZCUyNTkyJTI1OGQlMjVlYSUyNWIyJTI1YmQlMjVlYiUyNThmJTI1ODQtJTI1ZWMlMjViOSUyNWI0JTI1ZWMlMjViOSUyNWI0JTI1ZWMlMjU5OCUyNWE0JTI1ZWQlMjU4NiUyNWExJTI1ZWMlMjU5YyUyNWJjJTI1ZWIlMjVhMSUyNTljLSUyNWVhJTI1YjMlMjViNSUyNWVjJTI1OWMlMjVhMCUyNWVjJTI1YjklMjViNCUyNWVjJTI1YjklMjViNCUyNWVjJTI1OTglMjVhNCUyNWMyJTI1YjclMjVlYSUyNWI1JTI1YWMlMjVlYSUyNWI4JTI1ODAtYWk",
+      "title": "눈앞의 풍경도 카카오톡으로 공유…카카오·구글, AI 글래스 협력 첫 성과",
+      "source": "Tech42",
+      "sourceUrl": "https://www.tech42.co.kr/feed/",
+      "articleUrl": "https://www.tech42.co.kr/%eb%88%88%ec%95%9e%ec%9d%98-%ed%92%8d%ea%b2%bd%eb%8f%84-%ec%b9%b4%ec%b9%b4%ec%98%a4%ed%86%a1%ec%9c%bc%eb%a1%9c-%ea%b3%b5%ec%9c%a0%ec%b9%b4%ec%b9%b4%ec%98%a4%c2%b7%ea%b5%ac%ea%b8%80-ai/?utm_source=rss&utm_medium=rss&utm_campaign=%25eb%2588%2588%25ec%2595%259e%25ec%259d%2598-%25ed%2592%258d%25ea%25b2%25bd%25eb%258f%2584-%25ec%25b9%25b4%25ec%25b9%25b4%25ec%2598%25a4%25ed%2586%25a1%25ec%259c%25bc%25eb%25a1%259c-%25ea%25b3%25b5%25ec%259c%25a0%25ec%25b9%25b4%25ec%25b9%25b4%25ec%2598%25a4%25c2%25b7%25ea%25b5%25ac%25ea%25b8%2580-ai",
+      "thumbnailUrl": null,
+      "author": "조상돈 기자",
+      "category": "AI + Korea",
+      "publishedAt": "2026-12-14T00:02:48.000Z",
+      "readingMinutes": 4,
+      "score": 100,
+      "whyItMatters": "한국어 기반으로 AI 산업과 정책 흐름을 빠르게 정리해준다.",
+      "excerpt": "카카오톡의 이용 환경이 인공지능(AI) 웨어러블 기기로 확장된다. 안경을 착용한 상태에서 메시지를 확인하고 답장을 보내는 것은 물론 영상통화 상대방에게 자신이 바라보는 풍경을 실시간으로 전달할 수 있게 됐다.",
+      "tags": [
+        "tech42",
+        "테크놀로지",
+        "ai 글래스 협력",
+        "구글"
+      ],
+      "isNew": true
+    },
+    {
       "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMi8xMS8xMTUyNDU2L3RoZS1kb3dubG9hZC1haS1pdmYtYmlvY3JlZXAtbnZpZGlhLWNoaXAtc211Z2dsaW5nLw",
       "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
       "source": "MIT Technology Review",
@@ -5364,50 +5430,6 @@
       "tags": [
         "mit-technology-review",
         "the download"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMi8xMS8xMTUyMjYwL2FpLWlzLWluZmlsdHJhdGluZy1pdmYtd2UtZG9udC1rbm93LWlmLWl0cy1hY3R1YWxseS1oZWxwaW5nLw",
-      "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
-      "source": "MIT Technology Review",
-      "sourceUrl": "https://www.technologyreview.com/feed/",
-      "articleUrl": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
-      "thumbnailUrl": null,
-      "author": "Jessica Hamzelou",
-      "category": "AI + Society",
-      "publishedAt": "2026-12-11T10:00:00.000Z",
-      "readingMinutes": 4,
-      "score": 100,
-      "whyItMatters": "시의성과 사회적 함의를 함께 읽게 해주는 좋은 균형점이다.",
-      "excerpt": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the hope of plenty of do",
-      "tags": [
-        "mit-technology-review",
-        "biotechnology and health",
-        "app",
-        "summary"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMi8xMC8xMTUyMDYzL2dhcy1zdGF0aW9ucy1jbG9zaW5nLw",
-      "title": "The EV transition is coming. What happens to gas stations?",
-      "source": "MIT Technology Review",
-      "sourceUrl": "https://www.technologyreview.com/feed/",
-      "articleUrl": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/",
-      "thumbnailUrl": null,
-      "author": "Casey Crownhart",
-      "category": "AI + Society",
-      "publishedAt": "2026-12-10T11:00:00.000Z",
-      "readingMinutes": 4,
-      "score": 100,
-      "whyItMatters": "시의성과 사회적 함의를 함께 읽게 해주는 좋은 균형점이다.",
-      "excerpt": "Imagine a future where most drivers have switched to EVs and there are just a handful of gas-powered stragglers driving around your city. Those holdouts will still need to fuel up, but they certainly won’t need all the gas stations we have ",
-      "tags": [
-        "mit-technology-review",
-        "climate change and energy",
-        "app",
-        "summary"
       ],
       "isNew": false
     },
@@ -6322,25 +6344,6 @@
       "score": 100,
       "whyItMatters": "AI를 실제 업무 판단으로 연결해주는 현실 감각이 있다.",
       "excerpt": "My new book is out today... what happened since the last one",
-      "tags": [
-        "one-useful-thing"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cub25ldXNlZnVsdGhpbmcub3JnL3AvdGhlLWRvdC1hbmQtdGhlLXN3YXJt",
-      "title": "The Dot and the Swarm",
-      "source": "One Useful Thing",
-      "sourceUrl": "https://www.oneusefulthing.org/feed",
-      "articleUrl": "https://www.oneusefulthing.org/p/the-dot-and-the-swarm",
-      "thumbnailUrl": null,
-      "author": "Ethan Mollick",
-      "category": "AI + Work",
-      "publishedAt": "2026-10-01T10:54:12.000Z",
-      "readingMinutes": 4,
-      "score": 100,
-      "whyItMatters": "AI를 실제 업무 판단으로 연결해주는 현실 감각이 있다.",
-      "excerpt": "Benefitting from the Bitter Lesson",
       "tags": [
         "one-useful-thing"
       ],
