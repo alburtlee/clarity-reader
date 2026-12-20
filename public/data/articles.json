@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-12-19T01:46:35.086Z",
+  "fetchedAt": "2026-12-20T01:31:13.453Z",
   "todayPickIds": [
     "aHR0cHM6Ly9zdHJhdGVjaGVyeS5jb20vMjAyNi93aWRnZXRzLWFuZC13b3JrYmVuY2hlcy8",
-    "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMi8xOC8xMTU0MDEwL3RoZS1zaG9ja2luZy1tZXRoYW5lLW1hdGgtb2YtdGhlLWRhdGEtY2VudGVyLWRldmVsb3BtZW50LWJvb20v",
+    "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMi8xNy8xMTUzMzY3L2NoYXJ0cy1haS0yMDI2Lw",
     "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLyVlYSViMyVhMCVlYSViMCU5ZCVlYyU5ZCU4NC0lZWElYjglYjAlZWMlOTYlYjUlZWQlOTUlOTglZWElYjMlYTAtJWVkJTliJTg0JWVjJTg2JThkLSVlYyU5NyU4NSVlYiVhYyViNCVlYSViOSU4YyVlYyVhNyU4MC0lZWMlOWQlYmMlZWIlYTAlODglZWIlYjglOTAlZWIlOWUlYTklZWMlOGElYTQtYWktJWVjJTk3JTkwJWVjJTlkJWI0Lz91dG1fc291cmNlPXJzcyZ1dG1fbWVkaXVtPXJzcyZ1dG1fY2FtcGFpZ249JTI1ZWElMjViMyUyNWEwJTI1ZWElMjViMCUyNTlkJTI1ZWMlMjU5ZCUyNTg0LSUyNWVhJTI1YjglMjViMCUyNWVjJTI1OTYlMjViNSUyNWVkJTI1OTUlMjU5OCUyNWVhJTI1YjMlMjVhMC0lMjVlZCUyNTliJTI1ODQlMjVlYyUyNTg2JTI1OGQtJTI1ZWMlMjU5NyUyNTg1JTI1ZWIlMjVhYyUyNWI0JTI1ZWElMjViOSUyNThjJTI1ZWMlMjVhNyUyNTgwLSUyNWVjJTI1OWQlMjViYyUyNWViJTI1YTAlMjU4OCUyNWViJTI1YjglMjU5MCUyNWViJTI1OWUlMjVhOSUyNWVjJTI1OGElMjVhNC1haS0lMjVlYyUyNTk3JTI1OTAlMjVlYyUyNTlkJTI1YjQ",
     "aHR0cHM6Ly93d3cub25ldXNlZnVsdGhpbmcub3JnL3AvcmVhbC1haS1hZ2VudHMtYW5kLXJlYWwtd29yaw",
     "aHR0cHM6Ly93d3cub25ldXNlZnVsdGhpbmcub3JnL3AvbWFuYWdlbWVudC1hcy1haS1zdXBlcnBvd2Vy"
@@ -10,26 +10,6 @@
   "sourceCount": 9,
   "articleCount": 300,
   "articles": [
-    {
-      "id": "aHR0cHM6Ly9zdHJhdGVjaGVyeS5jb20vMjAyNi93aWRnZXRzLWFuZC13b3JrYmVuY2hlcy8",
-      "title": "2026.51: Widgets and Workbenches",
-      "source": "Stratechery",
-      "sourceUrl": "https://stratechery.com/feed/",
-      "articleUrl": "https://stratechery.com/2026/widgets-and-workbenches/",
-      "thumbnailUrl": null,
-      "author": "Ben Thompson",
-      "category": "AI + Work",
-      "publishedAt": "2026-12-18T18:00:00.000Z",
-      "readingMinutes": 4,
-      "score": 118,
-      "whyItMatters": "정보보다 해석, 속보보다 관점을 남기는 글에 가깝다.",
-      "excerpt": "The best Stratechery content from the week of December 14, 2026, including the future of devices in an AI world, widgets and Skydive, and Andy Jassy on Amazon, AWS, and agents.",
-      "tags": [
-        "stratechery",
-        "this week in stratechery"
-      ],
-      "isNew": true
-    },
     {
       "id": "aHR0cHM6Ly93d3cub25ldXNlZnVsdGhpbmcub3JnL3AvcmVhbC1haS1hZ2VudHMtYW5kLXJlYWwtd29yaw",
       "title": "Real AI Agents and Real Work",
@@ -88,23 +68,22 @@
       "isNew": false
     },
     {
-      "id": "aHR0cHM6Ly9zdHJhdGVjaGVyeS5jb20vMjAyNi9zaGFycC10ZWNoLW9uLXZpZGVvLWJ1aWxkaW5nLW5ldy1jb21wdXRlcnMtb3BlbmFpcy1za3lkaXZlLWFuZC1jbGF1ZGUtd2lkZ2V0cy1waHlzaWNhbC13b3JsZC1tb2F0cy8",
-      "title": "Sharp Tech on Video: Building New Computers, OpenAI’s Skydive and Claude Widgets, Physical World Moats",
+      "id": "aHR0cHM6Ly9zdHJhdGVjaGVyeS5jb20vMjAyNi93aWRnZXRzLWFuZC13b3JrYmVuY2hlcy8",
+      "title": "2026.51: Widgets and Workbenches",
       "source": "Stratechery",
       "sourceUrl": "https://stratechery.com/feed/",
-      "articleUrl": "https://stratechery.com/2026/sharp-tech-on-video-building-new-computers-openais-skydive-and-claude-widgets-physical-world-moats/",
+      "articleUrl": "https://stratechery.com/2026/widgets-and-workbenches/",
       "thumbnailUrl": null,
       "author": "Ben Thompson",
-      "category": "Business Strategy",
-      "publishedAt": "2026-12-18T11:00:00.000Z",
+      "category": "AI + Work",
+      "publishedAt": "2026-12-18T18:00:00.000Z",
       "readingMinutes": 4,
       "score": 114,
-      "whyItMatters": "AI 변화가 사회와 일에 어떤 파장을 만드는지 읽게 해준다.",
-      "excerpt": "Sharp Tech is now available on video, you can watch on YouTube or Spotify.",
+      "whyItMatters": "정보보다 해석, 속보보다 관점을 남기는 글에 가깝다.",
+      "excerpt": "The best Stratechery content from the week of December 14, 2026, including the future of devices in an AI world, widgets and Skydive, and Andy Jassy on Amazon, AWS, and agents.",
       "tags": [
         "stratechery",
-        "daily update",
-        "sharp tech video"
+        "this week in stratechery"
       ],
       "isNew": true
     },
@@ -271,6 +250,27 @@
         "one-useful-thing"
       ],
       "isNew": false
+    },
+    {
+      "id": "aHR0cHM6Ly9zdHJhdGVjaGVyeS5jb20vMjAyNi9zaGFycC10ZWNoLW9uLXZpZGVvLWJ1aWxkaW5nLW5ldy1jb21wdXRlcnMtb3BlbmFpcy1za3lkaXZlLWFuZC1jbGF1ZGUtd2lkZ2V0cy1waHlzaWNhbC13b3JsZC1tb2F0cy8",
+      "title": "Sharp Tech on Video: Building New Computers, OpenAI’s Skydive and Claude Widgets, Physical World Moats",
+      "source": "Stratechery",
+      "sourceUrl": "https://stratechery.com/feed/",
+      "articleUrl": "https://stratechery.com/2026/sharp-tech-on-video-building-new-computers-openais-skydive-and-claude-widgets-physical-world-moats/",
+      "thumbnailUrl": null,
+      "author": "Ben Thompson",
+      "category": "Business Strategy",
+      "publishedAt": "2026-12-18T11:00:00.000Z",
+      "readingMinutes": 4,
+      "score": 110,
+      "whyItMatters": "AI 변화가 사회와 일에 어떤 파장을 만드는지 읽게 해준다.",
+      "excerpt": "Sharp Tech is now available on video, you can watch on YouTube or Spotify.",
+      "tags": [
+        "stratechery",
+        "daily update",
+        "sharp tech video"
+      ],
+      "isNew": true
     },
     {
       "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8wOS8wOC8xMTQzNzQ3L3doYXQtb3BlbmFpcy1sYXRlc3QtY29udHJvdmVyc3ktdGVsbHMtdXMtYWJvdXQtdGhlLWZ1dHVyZS1vZi1tYXRoLw",
@@ -737,7 +737,7 @@
         "daily update",
         "interviews"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLyVlYyU4OCU5OCVlYyU5ZCViNC0lZWMlOGIlYjElZWElYjAlODAlZWQlOGYlYWMlZWIlYTUlYjQlZWMlODQlOWMtJWViJWIyJWEwJWVjJTlkJWI0JWVjJThhJWE0JWVjJWJhJWEwJWVkJTk0JTg0LTIwMjYtJWVhJWIwJTljJWVjJWI1JTljYWktJWVjJTk3JTkwJWVjJTlkJWI0JWVjJWEwJTg0Lz91dG1fc291cmNlPXJzcyZ1dG1fbWVkaXVtPXJzcyZ1dG1fY2FtcGFpZ249JTI1ZWMlMjU4OCUyNTk4JTI1ZWMlMjU5ZCUyNWI0LSUyNWVjJTI1OGIlMjViMSUyNWVhJTI1YjAlMjU4MCUyNWVkJTI1OGYlMjVhYyUyNWViJTI1YTUlMjViNCUyNWVjJTI1ODQlMjU5Yy0lMjVlYiUyNWIyJTI1YTAlMjVlYyUyNTlkJTI1YjQlMjVlYyUyNThhJTI1YTQlMjVlYyUyNWJhJTI1YTAlMjVlZCUyNTk0JTI1ODQtMjAyNi0lMjVlYSUyNWIwJTI1OWMlMjVlYyUyNWI1JTI1OWNhaS0lMjVlYyUyNTk3JTI1OTAlMjVlYyUyNTlkJTI1YjQlMjVlYyUyNWEwJTI1ODQ",
@@ -884,26 +884,6 @@
       "tags": [
         "import-ai",
         "uncategorized"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "aHR0cHM6Ly9zdHJhdGVjaGVyeS5jb20vMjAyNi9za3lkaXZlLXRoZS10cmFuc2l0aW9uLXBlcmlvZC1jbGF1ZGUtd2lkZ2V0cy8",
-      "title": "Skydive, The Transition Period, Claude Widgets",
-      "source": "Stratechery",
-      "sourceUrl": "https://stratechery.com/feed/",
-      "articleUrl": "https://stratechery.com/2026/skydive-the-transition-period-claude-widgets/",
-      "thumbnailUrl": null,
-      "author": "Ben Thompson",
-      "category": "Business Strategy",
-      "publishedAt": "2026-12-16T11:00:00.000Z",
-      "readingMinutes": 4,
-      "score": 106,
-      "whyItMatters": "정보보다 해석, 속보보다 관점을 남기는 글에 가깝다.",
-      "excerpt": "Skydive is impressive, but less important than it seems; Claude Widgets is more impressive strategically, and an embarrassment for Apple.",
-      "tags": [
-        "stratechery",
-        "daily update"
       ],
       "isNew": false
     },
@@ -4219,6 +4199,26 @@
       "isNew": false
     },
     {
+      "id": "aHR0cHM6Ly9zdHJhdGVjaGVyeS5jb20vMjAyNi9za3lkaXZlLXRoZS10cmFuc2l0aW9uLXBlcmlvZC1jbGF1ZGUtd2lkZ2V0cy8",
+      "title": "Skydive, The Transition Period, Claude Widgets",
+      "source": "Stratechery",
+      "sourceUrl": "https://stratechery.com/feed/",
+      "articleUrl": "https://stratechery.com/2026/skydive-the-transition-period-claude-widgets/",
+      "thumbnailUrl": null,
+      "author": "Ben Thompson",
+      "category": "Business Strategy",
+      "publishedAt": "2026-12-16T11:00:00.000Z",
+      "readingMinutes": 4,
+      "score": 102,
+      "whyItMatters": "정보보다 해석, 속보보다 관점을 남기는 글에 가깝다.",
+      "excerpt": "Skydive is impressive, but less important than it seems; Claude Widgets is more impressive strategically, and an embarrassment for Apple.",
+      "tags": [
+        "stratechery",
+        "daily update"
+      ],
+      "isNew": false
+    },
+    {
       "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMi8xNC8xMTUyNzUxL2RvY3RvcnMtYXJlLWdldHRpbmctcGFpZC01MDAtYW4taG91ci10by1jcmVhdGUtYWktY2xvbmVzLW9mLXRoZW1zZWx2ZXMv",
       "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
       "source": "MIT Technology Review",
@@ -5542,27 +5542,6 @@
       "isNew": false
     },
     {
-      "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMi8xOC8xMTU0MDEwL3RoZS1zaG9ja2luZy1tZXRoYW5lLW1hdGgtb2YtdGhlLWRhdGEtY2VudGVyLWRldmVsb3BtZW50LWJvb20v",
-      "title": "The shocking methane math of the data center boom",
-      "source": "MIT Technology Review",
-      "sourceUrl": "https://www.technologyreview.com/feed/",
-      "articleUrl": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
-      "thumbnailUrl": null,
-      "author": "James Temple",
-      "category": "AI + Society",
-      "publishedAt": "2026-12-18T10:00:00.000Z",
-      "readingMinutes": 4,
-      "score": 100,
-      "whyItMatters": "시의성과 사회적 함의를 함께 읽게 해주는 좋은 균형점이다.",
-      "excerpt": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or w",
-      "tags": [
-        "mit-technology-review",
-        "climate change and energy",
-        "app"
-      ],
-      "isNew": true
-    },
-    {
       "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMi8xNy8xMTUzMzY3L2NoYXJ0cy1haS0yMDI2Lw",
       "title": "These 10 charts show what changed in AI in 2026",
       "source": "MIT Technology Review",
@@ -5582,7 +5561,7 @@
         "2026 year in review",
         "app"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLyVlYyU5YyVhMCVlYyU5NSU4NCVlYyU5ZCViNCVlZCU4YyVhOCVlYyU4YSVhNC0lZWElYjglYjAlZWMlOTclODUtYWktJWVjJWEzJWJjJWVhJWI2JThjLSVlYSViMCU5NSVlZCU5OSU5NC0lZWMlOWUlOTAlZWMlYjIlYjQtJWVjJTlkJWI4JWVkJTk0JTg0JWViJTlkJWJjJWVjJTk3JTkwJWVjJTg0JTljJWViJThmJTg0LSVlYyU5NyU5MC8/dXRtX3NvdXJjZT1yc3MmdXRtX21lZGl1bT1yc3MmdXRtX2NhbXBhaWduPSUyNWVjJTI1OWMlMjVhMCUyNWVjJTI1OTUlMjU4NCUyNWVjJTI1OWQlMjViNCUyNWVkJTI1OGMlMjVhOCUyNWVjJTI1OGElMjVhNC0lMjVlYSUyNWI4JTI1YjAlMjVlYyUyNTk3JTI1ODUtYWktJTI1ZWMlMjVhMyUyNWJjJTI1ZWElMjViNiUyNThjLSUyNWVhJTI1YjAlMjU5NSUyNWVkJTI1OTklMjU5NC0lMjVlYyUyNTllJTI1OTAlMjVlYyUyNWIyJTI1YjQtJTI1ZWMlMjU5ZCUyNWI4JTI1ZWQlMjU5NCUyNTg0JTI1ZWIlMjU5ZCUyNWJjJTI1ZWMlMjU5NyUyNTkwJTI1ZWMlMjU4NCUyNTljJTI1ZWIlMjU4ZiUyNTg0LSUyNWVjJTI1OTclMjU5MA",
@@ -6340,6 +6319,25 @@
       "score": 100,
       "whyItMatters": "AI를 실제 업무 판단으로 연결해주는 현실 감각이 있다.",
       "excerpt": "My new book is out today... what happened since the last one",
+      "tags": [
+        "one-useful-thing"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cub25ldXNlZnVsdGhpbmcub3JnL3AvdGhlLWRvdC1hbmQtdGhlLXN3YXJt",
+      "title": "The Dot and the Swarm",
+      "source": "One Useful Thing",
+      "sourceUrl": "https://www.oneusefulthing.org/feed",
+      "articleUrl": "https://www.oneusefulthing.org/p/the-dot-and-the-swarm",
+      "thumbnailUrl": null,
+      "author": "Ethan Mollick",
+      "category": "AI + Work",
+      "publishedAt": "2026-10-01T10:54:12.000Z",
+      "readingMinutes": 4,
+      "score": 100,
+      "whyItMatters": "AI를 실제 업무 판단으로 연결해주는 현실 감각이 있다.",
+      "excerpt": "Benefitting from the Bitter Lesson",
       "tags": [
         "one-useful-thing"
       ],
