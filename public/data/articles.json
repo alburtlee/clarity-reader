@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-12-23T02:59:37.653Z",
+  "fetchedAt": "2026-12-24T02:58:13.458Z",
   "todayPickIds": [
-    "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLyVlYyViMSU5N2dwdCVjMiViNyVlZCU4MSViNCVlYiVhMSU5YyVlYiU5MyU5YyVlYiU4ZiU4NC0lZWQlOWElOGMlZWMlOWQlOTglZWIlYTElOWQtJWVjJTlkJWJkJWViJThhJTk0JWViJThiJWE0JWVjJTlkJWJjJWViJWEwJTg4JWViJWI4JTkwJWViJTllJWE5JWVjJThhJWE0LSVlYiVhNyVhNSVlYyU5YSVhOS8/dXRtX3NvdXJjZT1yc3MmdXRtX21lZGl1bT1yc3MmdXRtX2NhbXBhaWduPSUyNWVjJTI1YjElMjU5N2dwdCUyNWMyJTI1YjclMjVlZCUyNTgxJTI1YjQlMjVlYiUyNWExJTI1OWMlMjVlYiUyNTkzJTI1OWMlMjVlYiUyNThmJTI1ODQtJTI1ZWQlMjU5YSUyNThjJTI1ZWMlMjU5ZCUyNTk4JTI1ZWIlMjVhMSUyNTlkLSUyNWVjJTI1OWQlMjViZCUyNWViJTI1OGElMjU5NCUyNWViJTI1OGIlMjVhNCUyNWVjJTI1OWQlMjViYyUyNWViJTI1YTAlMjU4OCUyNWViJTI1YjglMjU5MCUyNWViJTI1OWUlMjVhOSUyNWVjJTI1OGElMjVhNC0lMjVlYiUyNWE3JTI1YTUlMjVlYyUyNTlhJTI1YTk",
-    "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMi8yMi8xMTUxMzcxL2FpLXNjaWVuY2UtNS1leGlzdGVudGlhbC1xdWVzdGlvbnMtYW5zd2VyZWQv",
-    "aHR0cHM6Ly9zdHJhdGVjaGVyeS5jb20vMjAyNi93aW50ZXItYnJlYWstZGVjZW1iZXItMjJuZC10by1qYW51YXJ5LTR0aC8",
+    "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyL2h0dHBzLXd3dy10ZWNoNDItY28ta3ItYWktNDAtdHJpbGxpb24td29uLXNlY3VyaXR5LWNoYW5nZS8/dXRtX3NvdXJjZT1yc3MmdXRtX21lZGl1bT1yc3MmdXRtX2NhbXBhaWduPWh0dHBzLXd3dy10ZWNoNDItY28ta3ItYWktNDAtdHJpbGxpb24td29uLXNlY3VyaXR5LWNoYW5nZQ",
+    "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMi8yMy8xMTU0NTk1L3NlZS10aGUtZGF0YS1iZWhpbmQtb3VyLWludmVzdGlnYXRpb24tb2YtZGVhdGhzLWF0LXRoZS1ib3JkZXIv",
     "aHR0cHM6Ly93d3cub25ldXNlZnVsdGhpbmcub3JnL3AvbWFjaGluZXMtaS1idWlsdC1pbi1teS1zbGVlcA",
+    "aHR0cHM6Ly9zdHJhdGVjaGVyeS5jb20vMjAyNi93aWRnZXRzLWFuZC13b3JrYmVuY2hlcy8",
     "aHR0cHM6Ly93d3cub25ldXNlZnVsdGhpbmcub3JnL3AvcmVhbC1haS1hZ2VudHMtYW5kLXJlYWwtd29yaw"
   ],
   "sourceCount": 9,
@@ -862,7 +862,7 @@
       "tags": [
         "one-useful-thing"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "aHR0cHM6Ly9zdHJhdGVjaGVyeS5jb20vMjAyNi9zaGFycC10ZWNoLW9uLXZpZGVvLWJ1aWxkaW5nLW5ldy1jb21wdXRlcnMtb3BlbmFpcy1za3lkaXZlLWFuZC1jbGF1ZGUtd2lkZ2V0cy1waHlzaWNhbC13b3JsZC1tb2F0cy8",
@@ -1816,28 +1816,6 @@
         "one-useful-thing"
       ],
       "isNew": false
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMi8yMi8xMTUxMzcxL2FpLXNjaWVuY2UtNS1leGlzdGVudGlhbC1xdWVzdGlvbnMtYW5zd2VyZWQv",
-      "title": "AI in science: 5 existential questions, answered",
-      "source": "MIT Technology Review",
-      "sourceUrl": "https://www.technologyreview.com/feed/",
-      "articleUrl": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-      "thumbnailUrl": null,
-      "author": "Daniel Grushkin",
-      "category": "AI + Society",
-      "publishedAt": "2026-12-22T10:00:00.000Z",
-      "readingMinutes": 4,
-      "score": 104,
-      "whyItMatters": "시의성과 사회적 함의를 함께 읽게 해주는 좋은 균형점이다.",
-      "excerpt": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts",
-      "tags": [
-        "mit-technology-review",
-        "artificial intelligence",
-        "app",
-        "artificial intelligence"
-      ],
-      "isNew": true
     },
     {
       "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyL2FpJWVjJTk5JTgwLSVlYiU4MiU5OCVlYiU4OCU4OC0lZWIlOGMlODAlZWQlOTklOTQlZWIlYTElOWMtJWVhJWI0JTkxJWVhJWIzJWEwLSVlYiU5ZCU4NCVlYyU5YSViNCVlYiU4YiVhNC0lZWIlYTklOTQlZWQlODMlODAtJWVhJWI0JTgwJWVjJThiJWFjJWVjJTgyJWFjLSVlYyViYiVhNCVlYiU4NCVhNSVlZCU4NCViMC8/dXRtX3NvdXJjZT1yc3MmdXRtX21lZGl1bT1yc3MmdXRtX2NhbXBhaWduPWFpJTI1ZWMlMjU5OSUyNTgwLSUyNWViJTI1ODIlMjU5OCUyNWViJTI1ODglMjU4OC0lMjVlYiUyNThjJTI1ODAlMjVlZCUyNTk5JTI1OTQlMjVlYiUyNWExJTI1OWMtJTI1ZWElMjViNCUyNTkxJTI1ZWElMjViMyUyNWEwLSUyNWViJTI1OWQlMjU4NCUyNWVjJTI1OWElMjViNCUyNWViJTI1OGIlMjVhNC0lMjVlYiUyNWE5JTI1OTQlMjVlZCUyNTgzJTI1ODAtJTI1ZWElMjViNCUyNTgwJTI1ZWMlMjU4YiUyNWFjJTI1ZWMlMjU4MiUyNWFjLSUyNWVjJTI1YmIlMjVhNCUyNWViJTI1ODQlMjVhNSUyNWVkJTI1ODQlMjViMA",
@@ -4306,26 +4284,6 @@
       "isNew": false
     },
     {
-      "id": "aHR0cHM6Ly9zdHJhdGVjaGVyeS5jb20vMjAyNi9za3lkaXZlLXRoZS10cmFuc2l0aW9uLXBlcmlvZC1jbGF1ZGUtd2lkZ2V0cy8",
-      "title": "Skydive, The Transition Period, Claude Widgets",
-      "source": "Stratechery",
-      "sourceUrl": "https://stratechery.com/feed/",
-      "articleUrl": "https://stratechery.com/2026/skydive-the-transition-period-claude-widgets/",
-      "thumbnailUrl": null,
-      "author": "Ben Thompson",
-      "category": "Business Strategy",
-      "publishedAt": "2026-12-16T11:00:00.000Z",
-      "readingMinutes": 4,
-      "score": 102,
-      "whyItMatters": "정보보다 해석, 속보보다 관점을 남기는 글에 가깝다.",
-      "excerpt": "Skydive is impressive, but less important than it seems; Claude Widgets is more impressive strategically, and an embarrassment for Apple.",
-      "tags": [
-        "stratechery",
-        "daily update"
-      ],
-      "isNew": false
-    },
-    {
       "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMi8xNC8xMTUyNzUxL2RvY3RvcnMtYXJlLWdldHRpbmctcGFpZC01MDAtYW4taG91ci10by1jcmVhdGUtYWktY2xvbmVzLW9mLXRoZW1zZWx2ZXMv",
       "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
       "source": "MIT Technology Review",
@@ -4800,6 +4758,28 @@
         "space",
         "app",
         "mit technology review explains"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMi8yMy8xMTU0NTk1L3NlZS10aGUtZGF0YS1iZWhpbmQtb3VyLWludmVzdGlnYXRpb24tb2YtZGVhdGhzLWF0LXRoZS1ib3JkZXIv",
+      "title": "See the data behind our investigation of deaths at the border",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/feed/",
+      "articleUrl": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+      "thumbnailUrl": null,
+      "author": "James O'Donnell",
+      "category": "AI + Society",
+      "publishedAt": "2026-12-23T17:00:00.000Z",
+      "readingMinutes": 4,
+      "score": 101,
+      "whyItMatters": "시의성과 사회적 함의를 함께 읽게 해주는 좋은 균형점이다.",
+      "excerpt": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for othe",
+      "tags": [
+        "mit-technology-review",
+        "artificial intelligence",
+        "app",
+        "border towers"
       ],
       "isNew": true
     },
@@ -5671,6 +5651,72 @@
       "isNew": false
     },
     {
+      "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyL2h0dHBzLXd3dy10ZWNoNDItY28ta3ItYWktNDAtdHJpbGxpb24td29uLXNlY3VyaXR5LWNoYW5nZS8/dXRtX3NvdXJjZT1yc3MmdXRtX21lZGl1bT1yc3MmdXRtX2NhbXBhaWduPWh0dHBzLXd3dy10ZWNoNDItY28ta3ItYWktNDAtdHJpbGxpb24td29uLXNlY3VyaXR5LWNoYW5nZQ",
+      "title": "일주일 만에 40조 원이 자물쇠를 바꿨다...AI가 찾아낸 '비트코인' 균열, 남은 시간은 8년이다",
+      "source": "Tech42",
+      "sourceUrl": "https://www.tech42.co.kr/feed/",
+      "articleUrl": "https://www.tech42.co.kr/https-www-tech42-co-kr-ai-40-trillion-won-security-change/?utm_source=rss&utm_medium=rss&utm_campaign=https-www-tech42-co-kr-ai-40-trillion-won-security-change",
+      "thumbnailUrl": null,
+      "author": "김광우 기자",
+      "category": "AI + Korea",
+      "publishedAt": "2026-12-23T23:53:01.000Z",
+      "readingMinutes": 4,
+      "score": 100,
+      "whyItMatters": "한국어 기반으로 AI 산업과 정책 흐름을 빠르게 정리해준다.",
+      "excerpt": "지난달 1일 비트코인은 5만9,600달러(약 8,000만 원)를 가리켰다. 4일엔 하루 만에 4만2,000달러(약 5,600만 원) 언저리까지 곤두박질쳤고, 5만 달러 밑으로 내려간 것은 2년여 만이었다.",
+      "tags": [
+        "tech42",
+        "인사이트42",
+        "ai",
+        "공포탐욕지수"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyL2h0dHBzLXd3dy10ZWNoNDItY28ta3ItaW50ZXJ2aWV3LXNraW5zZW91bC1sYWItY2VvLXBhcmstZ2V1bi15b3VuZy0zMDAwMC1rLWJlYXV0eS1wcm9kdWN0cy0yMzAtYWktYWdlbnRzLz91dG1fc291cmNlPXJzcyZ1dG1fbWVkaXVtPXJzcyZ1dG1fY2FtcGFpZ249aHR0cHMtd3d3LXRlY2g0Mi1jby1rci1pbnRlcnZpZXctc2tpbnNlb3VsLWxhYi1jZW8tcGFyay1nZXVuLXlvdW5nLTMwMDAwLWstYmVhdXR5LXByb2R1Y3RzLTIzMC1haS1hZ2VudHM",
+      "title": "[인터뷰] 3만개 K-뷰티 상품, 230개 AI 에이전트…박근영 스킨서울랩 대표가 노리는 ‘뷰티 전문 AI’의 미래",
+      "source": "Tech42",
+      "sourceUrl": "https://www.tech42.co.kr/feed/",
+      "articleUrl": "https://www.tech42.co.kr/https-www-tech42-co-kr-interview-skinseoul-lab-ceo-park-geun-young-30000-k-beauty-products-230-ai-agents/?utm_source=rss&utm_medium=rss&utm_campaign=https-www-tech42-co-kr-interview-skinseoul-lab-ceo-park-geun-young-30000-k-beauty-products-230-ai-agents",
+      "thumbnailUrl": null,
+      "author": "황정호 기자",
+      "category": "AI + Korea",
+      "publishedAt": "2026-12-23T23:22:14.000Z",
+      "readingMinutes": 4,
+      "score": 100,
+      "whyItMatters": "한국어 기반으로 AI 산업과 정책 흐름을 빠르게 정리해준다.",
+      "excerpt": "요즘은 아예 창업할 때부터 AI에 맡길 일을 먼저 정하고 그에 맞춰 조직을 꾸리는 기업들도 등장하고 있다. 이른바 ‘AI 네이티브(AI Native)’ 스타트업이다. 이른바 ‘AI 네이티브(AI Native)’ 스타트업이다. 이를테면 해외 소비자를 대상으로 온라인 쇼핑몰을 연다고 해보자. 상품을 골라 각국 언어로 소개하고 현지 사정에 맞춰 판매가를 정하는 일까지 AI가 해준다면, 직원 한 명이 쇼핑몰에 올릴 수 있는 상품은 몇",
+      "tags": [
+        "tech42",
+        "인사이트42",
+        "스타트업",
+        "인터뷰"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMi8yMy8xMTUzOTgwL2Nyb3AtYmFzZWQtamV0LWZ1ZWwtc2FmLw",
+      "title": "The problem with crop-based jet fuel",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/feed/",
+      "articleUrl": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+      "thumbnailUrl": null,
+      "author": "Casey Crownhart",
+      "category": "AI + Society",
+      "publishedAt": "2026-12-23T17:00:00.000Z",
+      "readingMinutes": 4,
+      "score": 100,
+      "whyItMatters": "시의성과 사회적 함의를 함께 읽게 해주는 좋은 균형점이다.",
+      "excerpt": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes? That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn an",
+      "tags": [
+        "mit-technology-review",
+        "climate change and energy",
+        "app",
+        "summary"
+      ],
+      "isNew": true
+    },
+    {
       "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyL21ldHItJWVjJTk1JWE0JWVkJThhJWI4JWViJWExJTljJWVkJTk0JWJkLWFpLSVlYyU5NyU5MCVlYyU5ZCViNCVlYyVhMCU4NCVlZCU4YSViOC0lZWIlYjYlODAlZWMlYTAlOTUlZWQlOTYlODklZWMlOWMlODQtJWVjJTlkJTgwJWVkJThmJTkwLSVlYyU4YiU5YyVlYiU4ZiU4NC00MC0lZWIlODQlOTglZWMlOTYlYjQvP3V0bV9zb3VyY2U9cnNzJnV0bV9tZWRpdW09cnNzJnV0bV9jYW1wYWlnbj1tZXRyLSUyNWVjJTI1OTUlMjVhNCUyNWVkJTI1OGElMjViOCUyNWViJTI1YTElMjU5YyUyNWVkJTI1OTQlMjViZC1haS0lMjVlYyUyNTk3JTI1OTAlMjVlYyUyNTlkJTI1YjQlMjVlYyUyNWEwJTI1ODQlMjVlZCUyNThhJTI1YjgtJTI1ZWIlMjViNiUyNTgwJTI1ZWMlMjVhMCUyNTk1JTI1ZWQlMjU5NiUyNTg5JTI1ZWMlMjU5YyUyNTg0LSUyNWVjJTI1OWQlMjU4MCUyNWVkJTI1OGYlMjU5MC0lMjVlYyUyNThiJTI1OWMlMjVlYiUyNThmJTI1ODQtNDAtJTI1ZWIlMjU4NCUyNTk4JTI1ZWMlMjU5NiUyNWI0",
       "title": "METR “앤트로픽 AI 에이전트, 부정행위 은폐 시도 40% 넘어”",
       "source": "Tech42",
@@ -5715,22 +5761,24 @@
       "isNew": true
     },
     {
-      "id": "aHR0cHM6Ly9zdHJhdGVjaGVyeS5jb20vMjAyNi93aW50ZXItYnJlYWstZGVjZW1iZXItMjJuZC10by1qYW51YXJ5LTR0aC8",
-      "title": "Winter Break: December 22nd to January 4th",
-      "source": "Stratechery",
-      "sourceUrl": "https://stratechery.com/feed/",
-      "articleUrl": "https://stratechery.com/2026/winter-break-december-22nd-to-january-4th/",
+      "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMi8yMi8xMTUxMzcxL2FpLXNjaWVuY2UtNS1leGlzdGVudGlhbC1xdWVzdGlvbnMtYW5zd2VyZWQv",
+      "title": "AI in science: 5 existential questions, answered",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/feed/",
+      "articleUrl": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
       "thumbnailUrl": null,
-      "author": "Ben Thompson",
-      "category": "Business Strategy",
-      "publishedAt": "2026-12-22T15:04:04.000Z",
+      "author": "Daniel Grushkin",
+      "category": "AI + Society",
+      "publishedAt": "2026-12-22T10:00:00.000Z",
       "readingMinutes": 4,
       "score": 100,
-      "whyItMatters": "정보보다 해석, 속보보다 관점을 남기는 글에 가깝다.",
-      "excerpt": "Stratechery is on holiday from December 22, 2025 to January 2, 2026; the next Stratechery Update will be on Tuesday, January 5. In addition, Sharp Tech, Sharp China, and Dithering will all return the week of January 4. Greatest of All Talk ",
+      "whyItMatters": "시의성과 사회적 함의를 함께 읽게 해주는 좋은 균형점이다.",
+      "excerpt": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts",
       "tags": [
-        "stratechery",
-        "announcements"
+        "mit-technology-review",
+        "artificial intelligence",
+        "app",
+        "artificial intelligence"
       ],
       "isNew": true
     },
@@ -5996,6 +6044,26 @@
         "구글"
       ],
       "isNew": true
+    },
+    {
+      "id": "aHR0cHM6Ly9zdHJhdGVjaGVyeS5jb20vMjAyNi9za3lkaXZlLXRoZS10cmFuc2l0aW9uLXBlcmlvZC1jbGF1ZGUtd2lkZ2V0cy8",
+      "title": "Skydive, The Transition Period, Claude Widgets",
+      "source": "Stratechery",
+      "sourceUrl": "https://stratechery.com/feed/",
+      "articleUrl": "https://stratechery.com/2026/skydive-the-transition-period-claude-widgets/",
+      "thumbnailUrl": null,
+      "author": "Ben Thompson",
+      "category": "Business Strategy",
+      "publishedAt": "2026-12-16T11:00:00.000Z",
+      "readingMinutes": 4,
+      "score": 100,
+      "whyItMatters": "정보보다 해석, 속보보다 관점을 남기는 글에 가깝다.",
+      "excerpt": "Skydive is impressive, but less important than it seems; Claude Widgets is more impressive strategically, and an embarrassment for Apple.",
+      "tags": [
+        "stratechery",
+        "daily update"
+      ],
+      "isNew": false
     },
     {
       "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLyVlYyU4YSVhNCVlZCU4MyU4MCVlZCU4YSViOCVlYyU5NyU4NS0lZWMlOTUlODglZWQlODUlOGMlZWIlODIlOTgtJWViJTg0JWE0JWVjJTlkJWI0JWVjJTg0JTljJWMyJWI3JWVjJTk4JWFjJWViJWE3JTg4JWVjJTlkJWI0JWVkJThiJWIwJWVjJWJhJWEwJWVkJThkJWJjJWVjJThhJWE0JWMyJWI3JWViJThkJTk0JWViJWE3JTg4JWViJWEwJTg4Lz91dG1fc291cmNlPXJzcyZ1dG1fbWVkaXVtPXJzcyZ1dG1fY2FtcGFpZ249JTI1ZWMlMjU4YSUyNWE0JTI1ZWQlMjU4MyUyNTgwJTI1ZWQlMjU4YSUyNWI4JTI1ZWMlMjU5NyUyNTg1LSUyNWVjJTI1OTUlMjU4OCUyNWVkJTI1ODUlMjU4YyUyNWViJTI1ODIlMjU5OC0lMjVlYiUyNTg0JTI1YTQlMjVlYyUyNTlkJTI1YjQlMjVlYyUyNTg0JTI1OWMlMjVjMiUyNWI3JTI1ZWMlMjU5OCUyNWFjJTI1ZWIlMjVhNyUyNTg4JTI1ZWMlMjU5ZCUyNWI0JTI1ZWQlMjU4YiUyNWIwJTI1ZWMlMjViYSUyNWEwJTI1ZWQlMjU4ZCUyNWJjJTI1ZWMlMjU4YSUyNWE0JTI1YzIlMjViNyUyNWViJTI1OGQlMjU5NCUyNWViJTI1YTclMjU4OCUyNWViJTI1YTAlMjU4OA",
@@ -6280,72 +6348,6 @@
         "테크요약",
         "앤트로픽",
         "클로드"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMi8wOC8xMTUxNjE3L2NyZWF0b3ItcG9rZW1vbi1nby1haS1tb2RlbC1yZWFsLXdvcmxkLw",
-      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-      "source": "MIT Technology Review",
-      "sourceUrl": "https://www.technologyreview.com/feed/",
-      "articleUrl": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-      "thumbnailUrl": null,
-      "author": "Amit Katwala",
-      "category": "AI + Society",
-      "publishedAt": "2026-12-08T17:00:00.000Z",
-      "readingMinutes": 4,
-      "score": 100,
-      "whyItMatters": "시의성과 사회적 함의를 함께 읽게 해주는 좋은 균형점이다.",
-      "excerpt": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile ",
-      "tags": [
-        "mit-technology-review",
-        "artificial intelligence",
-        "app",
-        "artificial intelligence"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLyVlYiVhZiViOC1uc2ElZWMlOWQlOTgtJWVjJTk2JTkxJWVjJTllJTkwJWViJTgyJWI0JWVjJTg0JWIxJWVjJTk1JTk0JWVkJTk4JWI4LSVlYyVhMCU4NCVlZCU5OSU5OC0lZWElYjIlYmQlZWElYjMlYTAlZWQlOGYlYWMlZWQlOGIlYjAlZWIlODQlYjclZWMlOWQlYjQtJWVjJWEwJTljJWVjJThiJTljJWVkJTk1JTljLSVlYSViOCViMC8/dXRtX3NvdXJjZT1yc3MmdXRtX21lZGl1bT1yc3MmdXRtX2NhbXBhaWduPSUyNWViJTI1YWYlMjViOC1uc2ElMjVlYyUyNTlkJTI1OTgtJTI1ZWMlMjU5NiUyNTkxJTI1ZWMlMjU5ZSUyNTkwJTI1ZWIlMjU4MiUyNWI0JTI1ZWMlMjU4NCUyNWIxJTI1ZWMlMjU5NSUyNTk0JTI1ZWQlMjU5OCUyNWI4LSUyNWVjJTI1YTAlMjU4NCUyNWVkJTI1OTklMjU5OC0lMjVlYSUyNWIyJTI1YmQlMjVlYSUyNWIzJTI1YTAlMjVlZCUyNThmJTI1YWMlMjVlZCUyNThiJTI1YjAlMjVlYiUyNTg0JTI1YjclMjVlYyUyNTlkJTI1YjQtJTI1ZWMlMjVhMCUyNTljJTI1ZWMlMjU4YiUyNTljJTI1ZWQlMjU5NSUyNTljLSUyNWVhJTI1YjglMjViMA",
-      "title": "미 NSA의 양자내성암호 전환 경고…포티넷이 제시한 기업 보안 대응 전략은?",
-      "source": "Tech42",
-      "sourceUrl": "https://www.tech42.co.kr/feed/",
-      "articleUrl": "https://www.tech42.co.kr/%eb%af%b8-nsa%ec%9d%98-%ec%96%91%ec%9e%90%eb%82%b4%ec%84%b1%ec%95%94%ed%98%b8-%ec%a0%84%ed%99%98-%ea%b2%bd%ea%b3%a0%ed%8f%ac%ed%8b%b0%eb%84%b7%ec%9d%b4-%ec%a0%9c%ec%8b%9c%ed%95%9c-%ea%b8%b0/?utm_source=rss&utm_medium=rss&utm_campaign=%25eb%25af%25b8-nsa%25ec%259d%2598-%25ec%2596%2591%25ec%259e%2590%25eb%2582%25b4%25ec%2584%25b1%25ec%2595%2594%25ed%2598%25b8-%25ec%25a0%2584%25ed%2599%2598-%25ea%25b2%25bd%25ea%25b3%25a0%25ed%258f%25ac%25ed%258b%25b0%25eb%2584%25b7%25ec%259d%25b4-%25ec%25a0%259c%25ec%258b%259c%25ed%2595%259c-%25ea%25b8%25b0",
-      "thumbnailUrl": null,
-      "author": "김한수 기자",
-      "category": "AI + Korea",
-      "publishedAt": "2026-12-07T00:50:17.000Z",
-      "readingMinutes": 4,
-      "score": 100,
-      "whyItMatters": "한국어 기반으로 AI 산업과 정책 흐름을 빠르게 정리해준다.",
-      "excerpt": "인공지능(AI)과 양자컴퓨팅 기술의 발전으로 기업의 암호 체계 전환 문제가 시급한 보안 과제로 부상하고 있다. 기존 암호 기술의 취약성에 대한 우려가 커지는 가운데 미국 정부도 양자내성암호(PQC·Post-Quantum Cryptography) 전환을 촉구하고 나섰다.",
-      "tags": [
-        "tech42",
-        "테크놀로지",
-        "ai",
-        "nsa"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyL2FpJWViJWExJTljJWViJWE3JThjLSVlYiVhNyU4YyVlYiU5MyVhMC0lZWMlOWQlOGMlZWMlOTUlODUlZWMlOTclOTQtJWVhJWI1JWFjJWViJThmJTg1JWViJWEzJThjLSVlYyVhMCU5NSVlYyU4MiViMC0lZWMlOTUlODgtJWVkJTk1JTljJWViJThiJWE0LSVlYyU5YyVhMCVlZCU4YSU5YyVlYiViOCU4Yy0lZWMlOWQlYjglZWElYjAlODQvP3V0bV9zb3VyY2U9cnNzJnV0bV9tZWRpdW09cnNzJnV0bV9jYW1wYWlnbj1haSUyNWViJTI1YTElMjU5YyUyNWViJTI1YTclMjU4Yy0lMjVlYiUyNWE3JTI1OGMlMjVlYiUyNTkzJTI1YTAtJTI1ZWMlMjU5ZCUyNThjJTI1ZWMlMjU5NSUyNTg1JTI1ZWMlMjU5NyUyNTk0LSUyNWVhJTI1YjUlMjVhYyUyNWViJTI1OGYlMjU4NSUyNWViJTI1YTMlMjU4Yy0lMjVlYyUyNWEwJTI1OTUlMjVlYyUyNTgyJTI1YjAtJTI1ZWMlMjU5NSUyNTg4LSUyNWVkJTI1OTUlMjU5YyUyNWViJTI1OGIlMjVhNC0lMjVlYyUyNTljJTI1YTAlMjVlZCUyNThhJTI1OWMlMjVlYiUyNWI4JTI1OGMtJTI1ZWMlMjU5ZCUyNWI4JTI1ZWElMjViMCUyNTg0",
-      "title": "AI로만 만든 음악엔 구독료 정산 안 한다… 유튜브, 인간 창작자 보호 승부수",
-      "source": "Tech42",
-      "sourceUrl": "https://www.tech42.co.kr/feed/",
-      "articleUrl": "https://www.tech42.co.kr/ai%eb%a1%9c%eb%a7%8c-%eb%a7%8c%eb%93%a0-%ec%9d%8c%ec%95%85%ec%97%94-%ea%b5%ac%eb%8f%85%eb%a3%8c-%ec%a0%95%ec%82%b0-%ec%95%88-%ed%95%9c%eb%8b%a4-%ec%9c%a0%ed%8a%9c%eb%b8%8c-%ec%9d%b8%ea%b0%84/?utm_source=rss&utm_medium=rss&utm_campaign=ai%25eb%25a1%259c%25eb%25a7%258c-%25eb%25a7%258c%25eb%2593%25a0-%25ec%259d%258c%25ec%2595%2585%25ec%2597%2594-%25ea%25b5%25ac%25eb%258f%2585%25eb%25a3%258c-%25ec%25a0%2595%25ec%2582%25b0-%25ec%2595%2588-%25ed%2595%259c%25eb%258b%25a4-%25ec%259c%25a0%25ed%258a%259c%25eb%25b8%258c-%25ec%259d%25b8%25ea%25b0%2584",
-      "thumbnailUrl": null,
-      "author": "앨리스",
-      "category": "AI + Korea",
-      "publishedAt": "2026-12-07T00:23:39.000Z",
-      "readingMinutes": 4,
-      "score": 100,
-      "whyItMatters": "한국어 기반으로 AI 산업과 정책 흐름을 빠르게 정리해준다.",
-      "excerpt": "글로벌 동영상 플랫폼 유튜브가 인공지능 기술 확산 속에서 인간 음악가의 권익과 수익을 보호하기 위해 100% AI로 생성된 음원을 구독 수익 배분 대상에서 제외하기로 결정했다.",
-      "tags": [
-        "tech42",
-        "테크요약",
-        "ai",
-        "유튜브"
       ],
       "isNew": true
     }
