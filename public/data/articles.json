@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-12-24T02:58:13.458Z",
+  "fetchedAt": "2026-12-25T02:50:21.914Z",
   "todayPickIds": [
-    "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyL2h0dHBzLXd3dy10ZWNoNDItY28ta3ItYWktNDAtdHJpbGxpb24td29uLXNlY3VyaXR5LWNoYW5nZS8/dXRtX3NvdXJjZT1yc3MmdXRtX21lZGl1bT1yc3MmdXRtX2NhbXBhaWduPWh0dHBzLXd3dy10ZWNoNDItY28ta3ItYWktNDAtdHJpbGxpb24td29uLXNlY3VyaXR5LWNoYW5nZQ",
-    "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMi8yMy8xMTU0NTk1L3NlZS10aGUtZGF0YS1iZWhpbmQtb3VyLWludmVzdGlnYXRpb24tb2YtZGVhdGhzLWF0LXRoZS1ib3JkZXIv",
+    "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMi8yNC8xMTUxNjU1L2Jvb2stcmV2aWV3LWFpLWdpdmluZy1leHRyZW1lLWZ1dHVyZS1zaG9jay8",
+    "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLyVlYyViMSU5N2dwdCVjMiViNyVlZCU4MSViNCVlYiVhMSU5YyVlYiU5MyU5YyVlYiU4ZiU4NC0lZWQlOWElOGMlZWMlOWQlOTglZWIlYTElOWQtJWVjJTlkJWJkJWViJThhJTk0JWViJThiJWE0JWVjJTlkJWJjJWViJWEwJTg4JWViJWI4JTkwJWViJTllJWE5JWVjJThhJWE0LSVlYiVhNyVhNSVlYyU5YSVhOS8/dXRtX3NvdXJjZT1yc3MmdXRtX21lZGl1bT1yc3MmdXRtX2NhbXBhaWduPSUyNWVjJTI1YjElMjU5N2dwdCUyNWMyJTI1YjclMjVlZCUyNTgxJTI1YjQlMjVlYiUyNWExJTI1OWMlMjVlYiUyNTkzJTI1OWMlMjVlYiUyNThmJTI1ODQtJTI1ZWQlMjU5YSUyNThjJTI1ZWMlMjU5ZCUyNTk4JTI1ZWIlMjVhMSUyNTlkLSUyNWVjJTI1OWQlMjViZCUyNWViJTI1OGElMjU5NCUyNWViJTI1OGIlMjVhNCUyNWVjJTI1OWQlMjViYyUyNWViJTI1YTAlMjU4OCUyNWViJTI1YjglMjU5MCUyNWViJTI1OWUlMjVhOSUyNWVjJTI1OGElMjVhNC0lMjVlYiUyNWE3JTI1YTUlMjVlYyUyNTlhJTI1YTk",
     "aHR0cHM6Ly93d3cub25ldXNlZnVsdGhpbmcub3JnL3AvbWFjaGluZXMtaS1idWlsdC1pbi1teS1zbGVlcA",
     "aHR0cHM6Ly9zdHJhdGVjaGVyeS5jb20vMjAyNi93aWRnZXRzLWFuZC13b3JrYmVuY2hlcy8",
     "aHR0cHM6Ly93d3cub25ldXNlZnVsdGhpbmcub3JnL3AvcmVhbC1haS1hZ2VudHMtYW5kLXJlYWwtd29yaw"
@@ -291,6 +291,28 @@
         "one-useful-thing"
       ],
       "isNew": false
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMi8yNC8xMTUxNjU1L2Jvb2stcmV2aWV3LWFpLWdpdmluZy1leHRyZW1lLWZ1dHVyZS1zaG9jay8",
+      "title": "AI is giving people an extreme case of future shock",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/feed/",
+      "articleUrl": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "thumbnailUrl": null,
+      "author": "Lee Vinsel",
+      "category": "AI + Society",
+      "publishedAt": "2026-12-24T10:00:00.000Z",
+      "readingMinutes": 4,
+      "score": 109,
+      "whyItMatters": "시의성과 사회적 함의를 함께 읽게 해주는 좋은 균형점이다.",
+      "excerpt": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away,",
+      "tags": [
+        "mit-technology-review",
+        "artificial intelligence",
+        "app",
+        "artificial intelligence"
+      ],
+      "isNew": true
     },
     {
       "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMC8xOS8xMTQ3MTQ5L3dlLXdlcmUtbG9va2luZy1hdC1pdC13cm9uZy10aGUtZXhwbG9zaXZlLWNsYWltLXRoYXRzLXVwZW5kZWQtdGhlLWFpLXdvcmxkLw",
@@ -842,25 +864,6 @@
       "tags": [
         "import-ai",
         "uncategorized"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cub25ldXNlZnVsdGhpbmcub3JnL3AvbWFjaGluZXMtaS1idWlsdC1pbi1teS1zbGVlcA",
-      "title": "Machines I Built in My Sleep",
-      "source": "One Useful Thing",
-      "sourceUrl": "https://www.oneusefulthing.org/feed",
-      "articleUrl": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
-      "thumbnailUrl": null,
-      "author": "Ethan Mollick",
-      "category": "AI + Work",
-      "publishedAt": "2026-12-21T19:38:51.000Z",
-      "readingMinutes": 4,
-      "score": 106,
-      "whyItMatters": "AI를 실제 업무 판단으로 연결해주는 현실 감각이 있다.",
-      "excerpt": "Led by Opus 5.6, things are changing fast",
-      "tags": [
-        "one-useful-thing"
       ],
       "isNew": false
     },
@@ -3295,27 +3298,6 @@
       "isNew": true
     },
     {
-      "id": "aHR0cHM6Ly9zdHJhdGVjaGVyeS5jb20vMjAyNi9hbi1pbnRlcnZpZXctd2l0aC1hbWF6b24tY2VvLWFuZHktamFzc3ktYWJvdXQtYWktaW52ZXN0bWVudC1hbmQtYWdlbnRpYy1jb21tZXJjZS8",
-      "title": "An Interview With Amazon CEO Andy Jassy About AI Investment and Agentic Commerce",
-      "source": "Stratechery",
-      "sourceUrl": "https://stratechery.com/feed/",
-      "articleUrl": "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/",
-      "thumbnailUrl": null,
-      "author": "Ben Thompson",
-      "category": "Business Strategy",
-      "publishedAt": "2026-12-17T11:00:00.000Z",
-      "readingMinutes": 4,
-      "score": 103,
-      "whyItMatters": "AI 변화가 사회와 일에 어떤 파장을 만드는지 읽게 해준다.",
-      "excerpt": "An interview with Amazon CEO Andy Jassy about building AWS, why AI is the biggest opportunity Amazon has ever seen, and what exactly agentic commerce means.",
-      "tags": [
-        "stratechery",
-        "daily update",
-        "interviews"
-      ],
-      "isNew": false
-    },
-    {
       "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMi8xNi8xMTUzMjkwL2ludHJvZHVjaW5nLWFpLXdvcmsv",
       "title": "Introducing AI @ Work",
       "source": "MIT Technology Review",
@@ -4284,6 +4266,25 @@
       "isNew": false
     },
     {
+      "id": "aHR0cHM6Ly93d3cub25ldXNlZnVsdGhpbmcub3JnL3AvbWFjaGluZXMtaS1idWlsdC1pbi1teS1zbGVlcA",
+      "title": "Machines I Built in My Sleep",
+      "source": "One Useful Thing",
+      "sourceUrl": "https://www.oneusefulthing.org/feed",
+      "articleUrl": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+      "thumbnailUrl": null,
+      "author": "Ethan Mollick",
+      "category": "AI + Work",
+      "publishedAt": "2026-12-21T19:38:51.000Z",
+      "readingMinutes": 4,
+      "score": 102,
+      "whyItMatters": "AI를 실제 업무 판단으로 연결해주는 현실 감각이 있다.",
+      "excerpt": "Led by Opus 5.6, things are changing fast",
+      "tags": [
+        "one-useful-thing"
+      ],
+      "isNew": false
+    },
+    {
       "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMi8xNC8xMTUyNzUxL2RvY3RvcnMtYXJlLWdldHRpbmctcGFpZC01MDAtYW4taG91ci10by1jcmVhdGUtYWktY2xvbmVzLW9mLXRoZW1zZWx2ZXMv",
       "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
       "source": "MIT Technology Review",
@@ -4762,28 +4763,6 @@
       "isNew": true
     },
     {
-      "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMi8yMy8xMTU0NTk1L3NlZS10aGUtZGF0YS1iZWhpbmQtb3VyLWludmVzdGlnYXRpb24tb2YtZGVhdGhzLWF0LXRoZS1ib3JkZXIv",
-      "title": "See the data behind our investigation of deaths at the border",
-      "source": "MIT Technology Review",
-      "sourceUrl": "https://www.technologyreview.com/feed/",
-      "articleUrl": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
-      "thumbnailUrl": null,
-      "author": "James O'Donnell",
-      "category": "AI + Society",
-      "publishedAt": "2026-12-23T17:00:00.000Z",
-      "readingMinutes": 4,
-      "score": 101,
-      "whyItMatters": "시의성과 사회적 함의를 함께 읽게 해주는 좋은 균형점이다.",
-      "excerpt": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for othe",
-      "tags": [
-        "mit-technology-review",
-        "artificial intelligence",
-        "app",
-        "border towers"
-      ],
-      "isNew": true
-    },
-    {
       "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLyVlYyViMSU5N2dwdCVjMiViNyVlZCU4MSViNCVlYiVhMSU5YyVlYiU5MyU5YyVlYiU4ZiU4NC0lZWQlOWElOGMlZWMlOWQlOTglZWIlYTElOWQtJWVjJTlkJWJkJWViJThhJTk0JWViJThiJWE0JWVjJTlkJWJjJWViJWEwJTg4JWViJWI4JTkwJWViJTllJWE5JWVjJThhJWE0LSVlYiVhNyVhNSVlYyU5YSVhOS8/dXRtX3NvdXJjZT1yc3MmdXRtX21lZGl1bT1yc3MmdXRtX2NhbXBhaWduPSUyNWVjJTI1YjElMjU5N2dwdCUyNWMyJTI1YjclMjVlZCUyNTgxJTI1YjQlMjVlYiUyNWExJTI1OWMlMjVlYiUyNTkzJTI1OWMlMjVlYiUyNThmJTI1ODQtJTI1ZWQlMjU5YSUyNThjJTI1ZWMlMjU5ZCUyNTk4JTI1ZWIlMjVhMSUyNTlkLSUyNWVjJTI1OWQlMjViZCUyNWViJTI1OGElMjU5NCUyNWViJTI1OGIlMjVhNCUyNWVjJTI1OWQlMjViYyUyNWViJTI1YTAlMjU4OCUyNWViJTI1YjglMjU5MCUyNWViJTI1OWUlMjVhOSUyNWVjJTI1OGElMjVhNC0lMjVlYiUyNWE3JTI1YTUlMjVlYyUyNTlhJTI1YTk",
       "title": "챗GPT·클로드도 회의록 읽는다…일레븐랩스, 맥용 ‘일레븐AI’ 공개",
       "source": "Tech42",
@@ -4804,6 +4783,27 @@
         "일레븐ai"
       ],
       "isNew": true
+    },
+    {
+      "id": "aHR0cHM6Ly9zdHJhdGVjaGVyeS5jb20vMjAyNi9hbi1pbnRlcnZpZXctd2l0aC1hbWF6b24tY2VvLWFuZHktamFzc3ktYWJvdXQtYWktaW52ZXN0bWVudC1hbmQtYWdlbnRpYy1jb21tZXJjZS8",
+      "title": "An Interview With Amazon CEO Andy Jassy About AI Investment and Agentic Commerce",
+      "source": "Stratechery",
+      "sourceUrl": "https://stratechery.com/feed/",
+      "articleUrl": "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/",
+      "thumbnailUrl": null,
+      "author": "Ben Thompson",
+      "category": "Business Strategy",
+      "publishedAt": "2026-12-17T11:00:00.000Z",
+      "readingMinutes": 4,
+      "score": 101,
+      "whyItMatters": "AI 변화가 사회와 일에 어떤 파장을 만드는지 읽게 해준다.",
+      "excerpt": "An interview with Amazon CEO Andy Jassy about building AWS, why AI is the biggest opportunity Amazon has ever seen, and what exactly agentic commerce means.",
+      "tags": [
+        "stratechery",
+        "daily update",
+        "interviews"
+      ],
+      "isNew": false
     },
     {
       "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLyVlYyVhMCU4NCVlZCU5OSU5NC0lZWElYjElYjglZWMlOTYlYjQtJWVjJTk4JTg4JWVjJTk1JWJkJWVkJTk1JTk4JWVhJWIzJWEwLSVlYyVhMyViYyVlYiVhYyViOCVlYSViOSU4YyVlYyVhNyU4MC0lZWMlYjIlOTklZWMlYjIlOTklZWElYjUlYWMlZWElYjglODAtJWVjJWEwJTljJWViJWFmJWI4JWViJTgyJTk4Lz91dG1fc291cmNlPXJzcyZ1dG1fbWVkaXVtPXJzcyZ1dG1fY2FtcGFpZ249JTI1ZWMlMjVhMCUyNTg0JTI1ZWQlMjU5OSUyNTk0LSUyNWVhJTI1YjElMjViOCUyNWVjJTI1OTYlMjViNC0lMjVlYyUyNTk4JTI1ODglMjVlYyUyNTk1JTI1YmQlMjVlZCUyNTk1JTI1OTglMjVlYSUyNWIzJTI1YTAtJTI1ZWMlMjVhMyUyNWJjJTI1ZWIlMjVhYyUyNWI4JTI1ZWElMjViOSUyNThjJTI1ZWMlMjVhNyUyNTgwLSUyNWVjJTI1YjIlMjU5OSUyNWVjJTI1YjIlMjU5OSUyNWVhJTI1YjUlMjVhYyUyNWVhJTI1YjglMjU4MC0lMjVlYyUyNWEwJTI1OWMlMjVlYiUyNWFmJTI1YjglMjVlYiUyNTgyJTI1OTg",
@@ -5651,72 +5651,6 @@
       "isNew": false
     },
     {
-      "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyL2h0dHBzLXd3dy10ZWNoNDItY28ta3ItYWktNDAtdHJpbGxpb24td29uLXNlY3VyaXR5LWNoYW5nZS8/dXRtX3NvdXJjZT1yc3MmdXRtX21lZGl1bT1yc3MmdXRtX2NhbXBhaWduPWh0dHBzLXd3dy10ZWNoNDItY28ta3ItYWktNDAtdHJpbGxpb24td29uLXNlY3VyaXR5LWNoYW5nZQ",
-      "title": "일주일 만에 40조 원이 자물쇠를 바꿨다...AI가 찾아낸 '비트코인' 균열, 남은 시간은 8년이다",
-      "source": "Tech42",
-      "sourceUrl": "https://www.tech42.co.kr/feed/",
-      "articleUrl": "https://www.tech42.co.kr/https-www-tech42-co-kr-ai-40-trillion-won-security-change/?utm_source=rss&utm_medium=rss&utm_campaign=https-www-tech42-co-kr-ai-40-trillion-won-security-change",
-      "thumbnailUrl": null,
-      "author": "김광우 기자",
-      "category": "AI + Korea",
-      "publishedAt": "2026-12-23T23:53:01.000Z",
-      "readingMinutes": 4,
-      "score": 100,
-      "whyItMatters": "한국어 기반으로 AI 산업과 정책 흐름을 빠르게 정리해준다.",
-      "excerpt": "지난달 1일 비트코인은 5만9,600달러(약 8,000만 원)를 가리켰다. 4일엔 하루 만에 4만2,000달러(약 5,600만 원) 언저리까지 곤두박질쳤고, 5만 달러 밑으로 내려간 것은 2년여 만이었다.",
-      "tags": [
-        "tech42",
-        "인사이트42",
-        "ai",
-        "공포탐욕지수"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyL2h0dHBzLXd3dy10ZWNoNDItY28ta3ItaW50ZXJ2aWV3LXNraW5zZW91bC1sYWItY2VvLXBhcmstZ2V1bi15b3VuZy0zMDAwMC1rLWJlYXV0eS1wcm9kdWN0cy0yMzAtYWktYWdlbnRzLz91dG1fc291cmNlPXJzcyZ1dG1fbWVkaXVtPXJzcyZ1dG1fY2FtcGFpZ249aHR0cHMtd3d3LXRlY2g0Mi1jby1rci1pbnRlcnZpZXctc2tpbnNlb3VsLWxhYi1jZW8tcGFyay1nZXVuLXlvdW5nLTMwMDAwLWstYmVhdXR5LXByb2R1Y3RzLTIzMC1haS1hZ2VudHM",
-      "title": "[인터뷰] 3만개 K-뷰티 상품, 230개 AI 에이전트…박근영 스킨서울랩 대표가 노리는 ‘뷰티 전문 AI’의 미래",
-      "source": "Tech42",
-      "sourceUrl": "https://www.tech42.co.kr/feed/",
-      "articleUrl": "https://www.tech42.co.kr/https-www-tech42-co-kr-interview-skinseoul-lab-ceo-park-geun-young-30000-k-beauty-products-230-ai-agents/?utm_source=rss&utm_medium=rss&utm_campaign=https-www-tech42-co-kr-interview-skinseoul-lab-ceo-park-geun-young-30000-k-beauty-products-230-ai-agents",
-      "thumbnailUrl": null,
-      "author": "황정호 기자",
-      "category": "AI + Korea",
-      "publishedAt": "2026-12-23T23:22:14.000Z",
-      "readingMinutes": 4,
-      "score": 100,
-      "whyItMatters": "한국어 기반으로 AI 산업과 정책 흐름을 빠르게 정리해준다.",
-      "excerpt": "요즘은 아예 창업할 때부터 AI에 맡길 일을 먼저 정하고 그에 맞춰 조직을 꾸리는 기업들도 등장하고 있다. 이른바 ‘AI 네이티브(AI Native)’ 스타트업이다. 이른바 ‘AI 네이티브(AI Native)’ 스타트업이다. 이를테면 해외 소비자를 대상으로 온라인 쇼핑몰을 연다고 해보자. 상품을 골라 각국 언어로 소개하고 현지 사정에 맞춰 판매가를 정하는 일까지 AI가 해준다면, 직원 한 명이 쇼핑몰에 올릴 수 있는 상품은 몇",
-      "tags": [
-        "tech42",
-        "인사이트42",
-        "스타트업",
-        "인터뷰"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMi8yMy8xMTUzOTgwL2Nyb3AtYmFzZWQtamV0LWZ1ZWwtc2FmLw",
-      "title": "The problem with crop-based jet fuel",
-      "source": "MIT Technology Review",
-      "sourceUrl": "https://www.technologyreview.com/feed/",
-      "articleUrl": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
-      "thumbnailUrl": null,
-      "author": "Casey Crownhart",
-      "category": "AI + Society",
-      "publishedAt": "2026-12-23T17:00:00.000Z",
-      "readingMinutes": 4,
-      "score": 100,
-      "whyItMatters": "시의성과 사회적 함의를 함께 읽게 해주는 좋은 균형점이다.",
-      "excerpt": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes? That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn an",
-      "tags": [
-        "mit-technology-review",
-        "climate change and energy",
-        "app",
-        "summary"
-      ],
-      "isNew": true
-    },
-    {
       "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyL21ldHItJWVjJTk1JWE0JWVkJThhJWI4JWViJWExJTljJWVkJTk0JWJkLWFpLSVlYyU5NyU5MCVlYyU5ZCViNCVlYyVhMCU4NCVlZCU4YSViOC0lZWIlYjYlODAlZWMlYTAlOTUlZWQlOTYlODklZWMlOWMlODQtJWVjJTlkJTgwJWVkJThmJTkwLSVlYyU4YiU5YyVlYiU4ZiU4NC00MC0lZWIlODQlOTglZWMlOTYlYjQvP3V0bV9zb3VyY2U9cnNzJnV0bV9tZWRpdW09cnNzJnV0bV9jYW1wYWlnbj1tZXRyLSUyNWVjJTI1OTUlMjVhNCUyNWVkJTI1OGElMjViOCUyNWViJTI1YTElMjU5YyUyNWVkJTI1OTQlMjViZC1haS0lMjVlYyUyNTk3JTI1OTAlMjVlYyUyNTlkJTI1YjQlMjVlYyUyNWEwJTI1ODQlMjVlZCUyNThhJTI1YjgtJTI1ZWIlMjViNiUyNTgwJTI1ZWMlMjVhMCUyNTk1JTI1ZWQlMjU5NiUyNTg5JTI1ZWMlMjU5YyUyNTg0LSUyNWVjJTI1OWQlMjU4MCUyNWVkJTI1OGYlMjU5MC0lMjVlYyUyNThiJTI1OWMlMjVlYiUyNThmJTI1ODQtNDAtJTI1ZWIlMjU4NCUyNTk4JTI1ZWMlMjU5NiUyNWI0",
       "title": "METR “앤트로픽 AI 에이전트, 부정행위 은폐 시도 40% 넘어”",
       "source": "Tech42",
@@ -5780,7 +5714,7 @@
         "app",
         "artificial intelligence"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLyVlYiViMCVhOSVlZCU5OSU5NCVlYiViMiU5NCVlYyU5NyU5MCVlYSViMiU4Yy0lZWMlODYlOGMlZWQlOTklOTQlZWElYjglYjAtJWVjJTgyJWFjJWViJThhJTk0LSVlYSViMiVhOS0lZWIlODIlOTglZWIlOGQlYjglZWIlOWQlYmMtbXMtY2VvLWFpLSVlYyU5NyViMCVlYSViNSVhYyVlYyU4NiU4Yy0lZWMlODglOTglZWMlOWQlYjUvP3V0bV9zb3VyY2U9cnNzJnV0bV9tZWRpdW09cnNzJnV0bV9jYW1wYWlnbj0lMjVlYiUyNWIwJTI1YTklMjVlZCUyNTk5JTI1OTQlMjVlYiUyNWIyJTI1OTQlMjVlYyUyNTk3JTI1OTAlMjVlYSUyNWIyJTI1OGMtJTI1ZWMlMjU4NiUyNThjJTI1ZWQlMjU5OSUyNTk0JTI1ZWElMjViOCUyNWIwLSUyNWVjJTI1ODIlMjVhYyUyNWViJTI1OGElMjU5NC0lMjVlYSUyNWIyJTI1YTktJTI1ZWIlMjU4MiUyNTk4JTI1ZWIlMjU4ZCUyNWI4JTI1ZWIlMjU5ZCUyNWJjLW1zLWNlby1haS0lMjVlYyUyNTk3JTI1YjAlMjVlYSUyNWI1JTI1YWMlMjVlYyUyNTg2JTI1OGMtJTI1ZWMlMjU4OCUyNTk4JTI1ZWMlMjU5ZCUyNWI1",
@@ -6350,6 +6284,63 @@
         "클로드"
       ],
       "isNew": true
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cub25ldXNlZnVsdGhpbmcub3JnL3AvZmFibGUtNTItYW5kLWphZ2dlZC1hZ2k",
+      "title": "Fable 5.2 and Jagged AGI",
+      "source": "One Useful Thing",
+      "sourceUrl": "https://www.oneusefulthing.org/feed",
+      "articleUrl": "https://www.oneusefulthing.org/p/fable-52-and-jagged-agi",
+      "thumbnailUrl": null,
+      "author": "Ethan Mollick",
+      "category": "AI + Work",
+      "publishedAt": "2026-11-09T19:04:26.000Z",
+      "readingMinutes": 4,
+      "score": 100,
+      "whyItMatters": "AI를 실제 업무 판단으로 연결해주는 현실 감각이 있다.",
+      "excerpt": "General, often expert, and sometimes jagged",
+      "tags": [
+        "one-useful-thing"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cub25ldXNlZnVsdGhpbmcub3JnL3AvMzAtbW9udGhzLW9uLXRoZS1leHBvbmVudGlhbC1pbi1jaGFydHM",
+      "title": "30 Months on the Exponential (in Charts)",
+      "source": "One Useful Thing",
+      "sourceUrl": "https://www.oneusefulthing.org/feed",
+      "articleUrl": "https://www.oneusefulthing.org/p/30-months-on-the-exponential-in-charts",
+      "thumbnailUrl": null,
+      "author": "Ethan Mollick",
+      "category": "AI + Work",
+      "publishedAt": "2026-10-20T15:57:59.000Z",
+      "readingMinutes": 4,
+      "score": 100,
+      "whyItMatters": "AI를 실제 업무 판단으로 연결해주는 현실 감각이 있다.",
+      "excerpt": "My new book is out today... what happened since the last one",
+      "tags": [
+        "one-useful-thing"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cub25ldXNlZnVsdGhpbmcub3JnL3AvdGhlLWRvdC1hbmQtdGhlLXN3YXJt",
+      "title": "The Dot and the Swarm",
+      "source": "One Useful Thing",
+      "sourceUrl": "https://www.oneusefulthing.org/feed",
+      "articleUrl": "https://www.oneusefulthing.org/p/the-dot-and-the-swarm",
+      "thumbnailUrl": null,
+      "author": "Ethan Mollick",
+      "category": "AI + Work",
+      "publishedAt": "2026-10-01T10:54:12.000Z",
+      "readingMinutes": 4,
+      "score": 100,
+      "whyItMatters": "AI를 실제 업무 판단으로 연결해주는 현실 감각이 있다.",
+      "excerpt": "Benefitting from the Bitter Lesson",
+      "tags": [
+        "one-useful-thing"
+      ],
+      "isNew": false
     }
   ]
 }
