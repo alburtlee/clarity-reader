@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-25T02:50:21.914Z",
+  "fetchedAt": "2026-12-26T02:41:41.186Z",
   "todayPickIds": [
     "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMi8yNC8xMTUxNjU1L2Jvb2stcmV2aWV3LWFpLWdpdmluZy1leHRyZW1lLWZ1dHVyZS1zaG9jay8",
     "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLyVlYyViMSU5N2dwdCVjMiViNyVlZCU4MSViNCVlYiVhMSU5YyVlYiU5MyU5YyVlYiU4ZiU4NC0lZWQlOWElOGMlZWMlOWQlOTglZWIlYTElOWQtJWVjJTlkJWJkJWViJThhJTk0JWViJThiJWE0JWVjJTlkJWJjJWViJWEwJTg4JWViJWI4JTkwJWViJTllJWE5JWVjJThhJWE0LSVlYiVhNyVhNSVlYyU5YSVhOS8/dXRtX3NvdXJjZT1yc3MmdXRtX21lZGl1bT1yc3MmdXRtX2NhbXBhaWduPSUyNWVjJTI1YjElMjU5N2dwdCUyNWMyJTI1YjclMjVlZCUyNTgxJTI1YjQlMjVlYiUyNWExJTI1OWMlMjVlYiUyNTkzJTI1OWMlMjVlYiUyNThmJTI1ODQtJTI1ZWQlMjU5YSUyNThjJTI1ZWMlMjU5ZCUyNTk4JTI1ZWIlMjVhMSUyNTlkLSUyNWVjJTI1OWQlMjViZCUyNWViJTI1OGElMjU5NCUyNWViJTI1OGIlMjVhNCUyNWVjJTI1OWQlMjViYyUyNWViJTI1YTAlMjU4OCUyNWViJTI1YjglMjU5MCUyNWViJTI1OWUlMjVhOSUyNWVjJTI1OGElMjVhNC0lMjVlYiUyNWE3JTI1YTUlMjVlYyUyNTlhJTI1YTk",
     "aHR0cHM6Ly93d3cub25ldXNlZnVsdGhpbmcub3JnL3AvbWFjaGluZXMtaS1idWlsdC1pbi1teS1zbGVlcA",
-    "aHR0cHM6Ly9zdHJhdGVjaGVyeS5jb20vMjAyNi93aWRnZXRzLWFuZC13b3JrYmVuY2hlcy8",
-    "aHR0cHM6Ly93d3cub25ldXNlZnVsdGhpbmcub3JnL3AvcmVhbC1haS1hZ2VudHMtYW5kLXJlYWwtd29yaw"
+    "aHR0cHM6Ly93d3cub25ldXNlZnVsdGhpbmcub3JnL3AvcmVhbC1haS1hZ2VudHMtYW5kLXJlYWwtd29yaw",
+    "aHR0cHM6Ly93d3cub25ldXNlZnVsdGhpbmcub3JnL3AvbWFuYWdlbWVudC1hcy1haS1zdXBlcnBvd2Vy"
   ],
   "sourceCount": 9,
   "articleCount": 300,
@@ -232,26 +232,6 @@
       "isNew": false
     },
     {
-      "id": "aHR0cHM6Ly9zdHJhdGVjaGVyeS5jb20vMjAyNi93aWRnZXRzLWFuZC13b3JrYmVuY2hlcy8",
-      "title": "2026.51: Widgets and Workbenches",
-      "source": "Stratechery",
-      "sourceUrl": "https://stratechery.com/feed/",
-      "articleUrl": "https://stratechery.com/2026/widgets-and-workbenches/",
-      "thumbnailUrl": null,
-      "author": "Ben Thompson",
-      "category": "AI + Work",
-      "publishedAt": "2026-12-18T18:00:00.000Z",
-      "readingMinutes": 4,
-      "score": 110,
-      "whyItMatters": "정보보다 해석, 속보보다 관점을 남기는 글에 가깝다.",
-      "excerpt": "The best Stratechery content from the week of December 14, 2026, including the future of devices in an AI world, widgets and Skydive, and Andy Jassy on Amazon, AWS, and agents.",
-      "tags": [
-        "stratechery",
-        "this week in stratechery"
-      ],
-      "isNew": false
-    },
-    {
       "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8wOS8wOC8xMTQzNzQ3L3doYXQtb3BlbmFpcy1sYXRlc3QtY29udHJvdmVyc3ktdGVsbHMtdXMtYWJvdXQtdGhlLWZ1dHVyZS1vZi1tYXRoLw",
       "title": "What OpenAI’s latest controversy tells us about the future of math",
       "source": "MIT Technology Review",
@@ -291,28 +271,6 @@
         "one-useful-thing"
       ],
       "isNew": false
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMi8yNC8xMTUxNjU1L2Jvb2stcmV2aWV3LWFpLWdpdmluZy1leHRyZW1lLWZ1dHVyZS1zaG9jay8",
-      "title": "AI is giving people an extreme case of future shock",
-      "source": "MIT Technology Review",
-      "sourceUrl": "https://www.technologyreview.com/feed/",
-      "articleUrl": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-      "thumbnailUrl": null,
-      "author": "Lee Vinsel",
-      "category": "AI + Society",
-      "publishedAt": "2026-12-24T10:00:00.000Z",
-      "readingMinutes": 4,
-      "score": 109,
-      "whyItMatters": "시의성과 사회적 함의를 함께 읽게 해주는 좋은 균형점이다.",
-      "excerpt": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away,",
-      "tags": [
-        "mit-technology-review",
-        "artificial intelligence",
-        "app",
-        "artificial intelligence"
-      ],
-      "isNew": true
     },
     {
       "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMC8xOS8xMTQ3MTQ5L3dlLXdlcmUtbG9va2luZy1hdC1pdC13cm9uZy10aGUtZXhwbG9zaXZlLWNsYWltLXRoYXRzLXVwZW5kZWQtdGhlLWFpLXdvcmxkLw",
@@ -438,6 +396,26 @@
       "tags": [
         "import-ai",
         "uncategorized"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "aHR0cHM6Ly9zdHJhdGVjaGVyeS5jb20vMjAyNi93aWRnZXRzLWFuZC13b3JrYmVuY2hlcy8",
+      "title": "2026.51: Widgets and Workbenches",
+      "source": "Stratechery",
+      "sourceUrl": "https://stratechery.com/feed/",
+      "articleUrl": "https://stratechery.com/2026/widgets-and-workbenches/",
+      "thumbnailUrl": null,
+      "author": "Ben Thompson",
+      "category": "AI + Work",
+      "publishedAt": "2026-12-18T18:00:00.000Z",
+      "readingMinutes": 4,
+      "score": 108,
+      "whyItMatters": "정보보다 해석, 속보보다 관점을 남기는 글에 가깝다.",
+      "excerpt": "The best Stratechery content from the week of December 14, 2026, including the future of devices in an AI world, widgets and Skydive, and Andy Jassy on Amazon, AWS, and agents.",
+      "tags": [
+        "stratechery",
+        "this week in stratechery"
       ],
       "isNew": false
     },
@@ -868,27 +846,6 @@
       "isNew": false
     },
     {
-      "id": "aHR0cHM6Ly9zdHJhdGVjaGVyeS5jb20vMjAyNi9zaGFycC10ZWNoLW9uLXZpZGVvLWJ1aWxkaW5nLW5ldy1jb21wdXRlcnMtb3BlbmFpcy1za3lkaXZlLWFuZC1jbGF1ZGUtd2lkZ2V0cy1waHlzaWNhbC13b3JsZC1tb2F0cy8",
-      "title": "Sharp Tech on Video: Building New Computers, OpenAI’s Skydive and Claude Widgets, Physical World Moats",
-      "source": "Stratechery",
-      "sourceUrl": "https://stratechery.com/feed/",
-      "articleUrl": "https://stratechery.com/2026/sharp-tech-on-video-building-new-computers-openais-skydive-and-claude-widgets-physical-world-moats/",
-      "thumbnailUrl": null,
-      "author": "Ben Thompson",
-      "category": "Business Strategy",
-      "publishedAt": "2026-12-18T11:00:00.000Z",
-      "readingMinutes": 4,
-      "score": 106,
-      "whyItMatters": "AI 변화가 사회와 일에 어떤 파장을 만드는지 읽게 해준다.",
-      "excerpt": "Sharp Tech is now available on video, you can watch on YouTube or Spotify.",
-      "tags": [
-        "stratechery",
-        "daily update",
-        "sharp tech video"
-      ],
-      "isNew": false
-    },
-    {
       "id": "aHR0cHM6Ly93d3cub25ldXNlZnVsdGhpbmcub3JnL3AvdGhlLW9yZ2FuaXphdGlvbmFsLWFpLWdhcA",
       "title": "The Organizational AI Gap",
       "source": "One Useful Thing",
@@ -1164,6 +1121,28 @@
         "one-useful-thing"
       ],
       "isNew": false
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMi8yNC8xMTUxNjU1L2Jvb2stcmV2aWV3LWFpLWdpdmluZy1leHRyZW1lLWZ1dHVyZS1zaG9jay8",
+      "title": "AI is giving people an extreme case of future shock",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/feed/",
+      "articleUrl": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "thumbnailUrl": null,
+      "author": "Lee Vinsel",
+      "category": "AI + Society",
+      "publishedAt": "2026-12-24T10:00:00.000Z",
+      "readingMinutes": 4,
+      "score": 105,
+      "whyItMatters": "시의성과 사회적 함의를 함께 읽게 해주는 좋은 균형점이다.",
+      "excerpt": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away,",
+      "tags": [
+        "mit-technology-review",
+        "artificial intelligence",
+        "app",
+        "artificial intelligence"
+      ],
+      "isNew": true
     },
     {
       "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLyVlYSViMyVhMCVlYSViMCU5ZCVlYyU5ZCU4NC0lZWElYjglYjAlZWMlOTYlYjUlZWQlOTUlOTglZWElYjMlYTAtJWVkJTliJTg0JWVjJTg2JThkLSVlYyU5NyU4NSVlYiVhYyViNCVlYSViOSU4YyVlYyVhNyU4MC0lZWMlOWQlYmMlZWIlYTAlODglZWIlYjglOTAlZWIlOWUlYTklZWMlOGElYTQtYWktJWVjJTk3JTkwJWVjJTlkJWI0Lz91dG1fc291cmNlPXJzcyZ1dG1fbWVkaXVtPXJzcyZ1dG1fY2FtcGFpZ249JTI1ZWElMjViMyUyNWEwJTI1ZWElMjViMCUyNTlkJTI1ZWMlMjU5ZCUyNTg0LSUyNWVhJTI1YjglMjViMCUyNWVjJTI1OTYlMjViNSUyNWVkJTI1OTUlMjU5OCUyNWVhJTI1YjMlMjVhMC0lMjVlZCUyNTliJTI1ODQlMjVlYyUyNTg2JTI1OGQtJTI1ZWMlMjU5NyUyNTg1JTI1ZWIlMjVhYyUyNWI0JTI1ZWElMjViOSUyNThjJTI1ZWMlMjVhNyUyNTgwLSUyNWVjJTI1OWQlMjViYyUyNWViJTI1YTAlMjU4OCUyNWViJTI1YjglMjU5MCUyNWViJTI1OWUlMjVhOSUyNWVjJTI1OGElMjVhNC1haS0lMjVlYyUyNTk3JTI1OTAlMjVlYyUyNTlkJTI1YjQ",
@@ -1841,6 +1820,27 @@
         "메타"
       ],
       "isNew": true
+    },
+    {
+      "id": "aHR0cHM6Ly9zdHJhdGVjaGVyeS5jb20vMjAyNi9zaGFycC10ZWNoLW9uLXZpZGVvLWJ1aWxkaW5nLW5ldy1jb21wdXRlcnMtb3BlbmFpcy1za3lkaXZlLWFuZC1jbGF1ZGUtd2lkZ2V0cy1waHlzaWNhbC13b3JsZC1tb2F0cy8",
+      "title": "Sharp Tech on Video: Building New Computers, OpenAI’s Skydive and Claude Widgets, Physical World Moats",
+      "source": "Stratechery",
+      "sourceUrl": "https://stratechery.com/feed/",
+      "articleUrl": "https://stratechery.com/2026/sharp-tech-on-video-building-new-computers-openais-skydive-and-claude-widgets-physical-world-moats/",
+      "thumbnailUrl": null,
+      "author": "Ben Thompson",
+      "category": "Business Strategy",
+      "publishedAt": "2026-12-18T11:00:00.000Z",
+      "readingMinutes": 4,
+      "score": 104,
+      "whyItMatters": "AI 변화가 사회와 일에 어떤 파장을 만드는지 읽게 해준다.",
+      "excerpt": "Sharp Tech is now available on video, you can watch on YouTube or Spotify.",
+      "tags": [
+        "stratechery",
+        "daily update",
+        "sharp tech video"
+      ],
+      "isNew": false
     },
     {
       "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLyVlYyU4YSVhNCVlYiVhNyU4OCVlZCU4YSViOC0lZWMlOTUlODglZWElYjIlYmQlZWMlOTclOTAtYWktJWViJWI5JTg0JWVjJTg0JTljLSVlYiU5OCU5MC0lZWIlODQlYTMlZWMlOTclODglZWIlOGIlYTQtJWViJWE5JTk0JWVkJTgzJTgwLSVlYiVhZSVhNCVlYyVhNiU4OC0lZWIlYjIlYTAlZWQlODMlODAtJWViJWIwJWIwLz91dG1fc291cmNlPXJzcyZ1dG1fbWVkaXVtPXJzcyZ1dG1fY2FtcGFpZ249JTI1ZWMlMjU4YSUyNWE0JTI1ZWIlMjVhNyUyNTg4JTI1ZWQlMjU4YSUyNWI4LSUyNWVjJTI1OTUlMjU4OCUyNWVhJTI1YjIlMjViZCUyNWVjJTI1OTclMjU5MC1haS0lMjVlYiUyNWI5JTI1ODQlMjVlYyUyNTg0JTI1OWMtJTI1ZWIlMjU5OCUyNTkwLSUyNWViJTI1ODQlMjVhMyUyNWVjJTI1OTclMjU4OCUyNWViJTI1OGIlMjVhNC0lMjVlYiUyNWE5JTI1OTQlMjVlZCUyNTgzJTI1ODAtJTI1ZWIlMjVhZSUyNWE0JTI1ZWMlMjVhNiUyNTg4LSUyNWViJTI1YjIlMjVhMCUyNWVkJTI1ODMlMjU4MC0lMjVlYiUyNWIwJTI1YjA",
@@ -5695,28 +5695,6 @@
       "isNew": true
     },
     {
-      "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMi8yMi8xMTUxMzcxL2FpLXNjaWVuY2UtNS1leGlzdGVudGlhbC1xdWVzdGlvbnMtYW5zd2VyZWQv",
-      "title": "AI in science: 5 existential questions, answered",
-      "source": "MIT Technology Review",
-      "sourceUrl": "https://www.technologyreview.com/feed/",
-      "articleUrl": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-      "thumbnailUrl": null,
-      "author": "Daniel Grushkin",
-      "category": "AI + Society",
-      "publishedAt": "2026-12-22T10:00:00.000Z",
-      "readingMinutes": 4,
-      "score": 100,
-      "whyItMatters": "시의성과 사회적 함의를 함께 읽게 해주는 좋은 균형점이다.",
-      "excerpt": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts",
-      "tags": [
-        "mit-technology-review",
-        "artificial intelligence",
-        "app",
-        "artificial intelligence"
-      ],
-      "isNew": false
-    },
-    {
       "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLyVlYiViMCVhOSVlZCU5OSU5NCVlYiViMiU5NCVlYyU5NyU5MCVlYSViMiU4Yy0lZWMlODYlOGMlZWQlOTklOTQlZWElYjglYjAtJWVjJTgyJWFjJWViJThhJTk0LSVlYSViMiVhOS0lZWIlODIlOTglZWIlOGQlYjglZWIlOWQlYmMtbXMtY2VvLWFpLSVlYyU5NyViMCVlYSViNSVhYyVlYyU4NiU4Yy0lZWMlODglOTglZWMlOWQlYjUvP3V0bV9zb3VyY2U9cnNzJnV0bV9tZWRpdW09cnNzJnV0bV9jYW1wYWlnbj0lMjVlYiUyNWIwJTI1YTklMjVlZCUyNTk5JTI1OTQlMjVlYiUyNWIyJTI1OTQlMjVlYyUyNTk3JTI1OTAlMjVlYSUyNWIyJTI1OGMtJTI1ZWMlMjU4NiUyNThjJTI1ZWQlMjU5OSUyNTk0JTI1ZWElMjViOCUyNWIwLSUyNWVjJTI1ODIlMjVhYyUyNWViJTI1OGElMjU5NC0lMjVlYSUyNWIyJTI1YTktJTI1ZWIlMjU4MiUyNTk4JTI1ZWIlMjU4ZCUyNWI4JTI1ZWIlMjU5ZCUyNWJjLW1zLWNlby1haS0lMjVlYyUyNTk3JTI1YjAlMjVlYSUyNWI1JTI1YWMlMjVlYyUyNTg2JTI1OGMtJTI1ZWMlMjU4OCUyNTk4JTI1ZWMlMjU5ZCUyNWI1",
       "title": "방화범에게 소화기 사는 격… 나델라 MS CEO, AI 연구소 수익 모델 맹비난",
       "source": "Tech42",
@@ -6337,6 +6315,25 @@
       "score": 100,
       "whyItMatters": "AI를 실제 업무 판단으로 연결해주는 현실 감각이 있다.",
       "excerpt": "Benefitting from the Bitter Lesson",
+      "tags": [
+        "one-useful-thing"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cub25ldXNlZnVsdGhpbmcub3JnL3AvdGhlLW92ZXJoYW5n",
+      "title": "The Overhang",
+      "source": "One Useful Thing",
+      "sourceUrl": "https://www.oneusefulthing.org/feed",
+      "articleUrl": "https://www.oneusefulthing.org/p/the-overhang",
+      "thumbnailUrl": null,
+      "author": "Ethan Mollick",
+      "category": "AI + Work",
+      "publishedAt": "2026-09-18T17:54:32.000Z",
+      "readingMinutes": 4,
+      "score": 100,
+      "whyItMatters": "AI를 실제 업무 판단으로 연결해주는 현실 감각이 있다.",
+      "excerpt": "Using your deep knowledge, wide knowledge, taste, and agency",
       "tags": [
         "one-useful-thing"
       ],
