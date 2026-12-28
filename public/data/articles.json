@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-12-27T02:03:41.883Z",
+  "fetchedAt": "2026-12-28T02:29:19.388Z",
   "todayPickIds": [
+    "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyL2h0dHBzLXd3dy10ZWNoNDItY28ta3Itc2VuZC0xMDAwMDAtd29uLWFzLWEtd2VkZGluZy1naWZ0LXRoZS1lcmEtb2YtY2hhdGdwdC1tb25leS10cmFuc2ZlcnMvP3V0bV9zb3VyY2U9cnNzJnV0bV9tZWRpdW09cnNzJnV0bV9jYW1wYWlnbj1odHRwcy13d3ctdGVjaDQyLWNvLWtyLXNlbmQtMTAwMDAwLXdvbi1hcy1hLXdlZGRpbmctZ2lmdC10aGUtZXJhLW9mLWNoYXRncHQtbW9uZXktdHJhbnNmZXJz",
     "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMi8yNC8xMTUxNjU1L2Jvb2stcmV2aWV3LWFpLWdpdmluZy1leHRyZW1lLWZ1dHVyZS1zaG9jay8",
-    "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLyVlYyViMSU5N2dwdCVjMiViNyVlZCU4MSViNCVlYiVhMSU5YyVlYiU5MyU5YyVlYiU4ZiU4NC0lZWQlOWElOGMlZWMlOWQlOTglZWIlYTElOWQtJWVjJTlkJWJkJWViJThhJTk0JWViJThiJWE0JWVjJTlkJWJjJWViJWEwJTg4JWViJWI4JTkwJWViJTllJWE5JWVjJThhJWE0LSVlYiVhNyVhNSVlYyU5YSVhOS8/dXRtX3NvdXJjZT1yc3MmdXRtX21lZGl1bT1yc3MmdXRtX2NhbXBhaWduPSUyNWVjJTI1YjElMjU5N2dwdCUyNWMyJTI1YjclMjVlZCUyNTgxJTI1YjQlMjVlYiUyNWExJTI1OWMlMjVlYiUyNTkzJTI1OWMlMjVlYiUyNThmJTI1ODQtJTI1ZWQlMjU5YSUyNThjJTI1ZWMlMjU5ZCUyNTk4JTI1ZWIlMjVhMSUyNTlkLSUyNWVjJTI1OWQlMjViZCUyNWViJTI1OGElMjU5NCUyNWViJTI1OGIlMjVhNCUyNWVjJTI1OWQlMjViYyUyNWViJTI1YTAlMjU4OCUyNWViJTI1YjglMjU5MCUyNWViJTI1OWUlMjVhOSUyNWVjJTI1OGElMjVhNC0lMjVlYiUyNWE3JTI1YTUlMjVlYyUyNTlhJTI1YTk",
     "aHR0cHM6Ly93d3cub25ldXNlZnVsdGhpbmcub3JnL3AvbWFjaGluZXMtaS1idWlsdC1pbi1teS1zbGVlcA",
     "aHR0cHM6Ly93d3cub25ldXNlZnVsdGhpbmcub3JnL3AvcmVhbC1haS1hZ2VudHMtYW5kLXJlYWwtd29yaw",
     "aHR0cHM6Ly93d3cub25ldXNlZnVsdGhpbmcub3JnL3AvbWFuYWdlbWVudC1hcy1haS1zdXBlcnBvd2Vy"
@@ -1123,28 +1123,6 @@
       "isNew": false
     },
     {
-      "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMi8yNC8xMTUxNjU1L2Jvb2stcmV2aWV3LWFpLWdpdmluZy1leHRyZW1lLWZ1dHVyZS1zaG9jay8",
-      "title": "AI is giving people an extreme case of future shock",
-      "source": "MIT Technology Review",
-      "sourceUrl": "https://www.technologyreview.com/feed/",
-      "articleUrl": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-      "thumbnailUrl": null,
-      "author": "Lee Vinsel",
-      "category": "AI + Society",
-      "publishedAt": "2026-12-24T10:00:00.000Z",
-      "readingMinutes": 4,
-      "score": 105,
-      "whyItMatters": "시의성과 사회적 함의를 함께 읽게 해주는 좋은 균형점이다.",
-      "excerpt": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away,",
-      "tags": [
-        "mit-technology-review",
-        "artificial intelligence",
-        "app",
-        "artificial intelligence"
-      ],
-      "isNew": false
-    },
-    {
       "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLyVlYSViMyVhMCVlYSViMCU5ZCVlYyU5ZCU4NC0lZWElYjglYjAlZWMlOTYlYjUlZWQlOTUlOTglZWElYjMlYTAtJWVkJTliJTg0JWVjJTg2JThkLSVlYyU5NyU4NSVlYiVhYyViNCVlYSViOSU4YyVlYyVhNyU4MC0lZWMlOWQlYmMlZWIlYTAlODglZWIlYjglOTAlZWIlOWUlYTklZWMlOGElYTQtYWktJWVjJTk3JTkwJWVjJTlkJWI0Lz91dG1fc291cmNlPXJzcyZ1dG1fbWVkaXVtPXJzcyZ1dG1fY2FtcGFpZ249JTI1ZWElMjViMyUyNWEwJTI1ZWElMjViMCUyNTlkJTI1ZWMlMjU5ZCUyNTg0LSUyNWVhJTI1YjglMjViMCUyNWVjJTI1OTYlMjViNSUyNWVkJTI1OTUlMjU5OCUyNWVhJTI1YjMlMjVhMC0lMjVlZCUyNTliJTI1ODQlMjVlYyUyNTg2JTI1OGQtJTI1ZWMlMjU5NyUyNTg1JTI1ZWIlMjVhYyUyNWI0JTI1ZWElMjViOSUyNThjJTI1ZWMlMjVhNyUyNTgwLSUyNWVjJTI1OWQlMjViYyUyNWViJTI1YTAlMjU4OCUyNWViJTI1YjglMjU5MCUyNWViJTI1OWUlMjVhOSUyNWVjJTI1OGElMjVhNC1haS0lMjVlYyUyNTk3JTI1OTAlMjVlYyUyNTlkJTI1YjQ",
       "title": "고객을 기억하고 후속 업무까지… 일레븐랩스, AI 에이전트 기능 확장",
       "source": "Tech42",
@@ -1798,6 +1776,28 @@
         "one-useful-thing"
       ],
       "isNew": false
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyL2h0dHBzLXd3dy10ZWNoNDItY28ta3Itc2VuZC0xMDAwMDAtd29uLWFzLWEtd2VkZGluZy1naWZ0LXRoZS1lcmEtb2YtY2hhdGdwdC1tb25leS10cmFuc2ZlcnMvP3V0bV9zb3VyY2U9cnNzJnV0bV9tZWRpdW09cnNzJnV0bV9jYW1wYWlnbj1odHRwcy13d3ctdGVjaDQyLWNvLWtyLXNlbmQtMTAwMDAwLXdvbi1hcy1hLXdlZGRpbmctZ2lmdC10aGUtZXJhLW9mLWNoYXRncHQtbW9uZXktdHJhbnNmZXJz",
+      "title": "“축의금 10만원 보내줘”…챗GPT에 송금 요청하는 시대, 금융앱은 살아남을까",
+      "source": "Tech42",
+      "sourceUrl": "https://www.tech42.co.kr/feed/",
+      "articleUrl": "https://www.tech42.co.kr/https-www-tech42-co-kr-send-100000-won-as-a-wedding-gift-the-era-of-chatgpt-money-transfers/?utm_source=rss&utm_medium=rss&utm_campaign=https-www-tech42-co-kr-send-100000-won-as-a-wedding-gift-the-era-of-chatgpt-money-transfers",
+      "thumbnailUrl": null,
+      "author": "황정호 기자",
+      "category": "AI + Korea",
+      "publishedAt": "2026-12-27T23:25:21.000Z",
+      "readingMinutes": 4,
+      "score": 104,
+      "whyItMatters": "한국어 기반으로 AI 산업과 정책 흐름을 빠르게 정리해준다.",
+      "excerpt": "카카오톡으로 받은 모바일 청첩장에서 친구의 계좌번호를 확인하고 은행 애플리케이션(앱)이나 토스 등을 실행해 돈을 보내는 일은 이제 우리에게 익숙한 일상이 됐다. 계좌번호를 몰라도 카카오톡 친구 목록에서 상대방을 찾아 송금할 수 있고, 여럿이 함께한 식사 자리에서 각자 부담할 비용을 계산해 정산을 요청하는 것도 어렵지 않다. 그런데 평소 업무를 돕고 일정을 관리해 주던 인공지능(AI) 비서에게 이 모든 일을 부탁하고 마지막에 송",
+      "tags": [
+        "tech42",
+        "인사이트42",
+        "테크놀로지",
+        "ai 비서"
+      ],
+      "isNew": true
     },
     {
       "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyL2FpJWVjJTk5JTgwLSVlYiU4MiU5OCVlYiU4OCU4OC0lZWIlOGMlODAlZWQlOTklOTQlZWIlYTElOWMtJWVhJWI0JTkxJWVhJWIzJWEwLSVlYiU5ZCU4NCVlYyU5YSViNCVlYiU4YiVhNC0lZWIlYTklOTQlZWQlODMlODAtJWVhJWI0JTgwJWVjJThiJWFjJWVjJTgyJWFjLSVlYyViYiVhNCVlYiU4NCVhNSVlZCU4NCViMC8/dXRtX3NvdXJjZT1yc3MmdXRtX21lZGl1bT1yc3MmdXRtX2NhbXBhaWduPWFpJTI1ZWMlMjU5OSUyNTgwLSUyNWViJTI1ODIlMjU5OCUyNWViJTI1ODglMjU4OC0lMjVlYiUyNThjJTI1ODAlMjVlZCUyNTk5JTI1OTQlMjVlYiUyNWExJTI1OWMtJTI1ZWElMjViNCUyNTkxJTI1ZWElMjViMyUyNWEwLSUyNWViJTI1OWQlMjU4NCUyNWVjJTI1OWElMjViNCUyNWViJTI1OGIlMjVhNC0lMjVlYiUyNWE5JTI1OTQlMjVlZCUyNTgzJTI1ODAtJTI1ZWElMjViNCUyNTgwJTI1ZWMlMjU4YiUyNWFjJTI1ZWMlMjU4MiUyNWFjLSUyNWVjJTI1YmIlMjVhNCUyNWViJTI1ODQlMjVhNSUyNWVkJTI1ODQlMjViMA",
@@ -3252,6 +3252,28 @@
         "uncategorized"
       ],
       "isNew": false
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyL2h0dHBzLXd3dy10ZWNoNDItY28ta3Itc3RhcnR1cC1hbnRlbm5hLWRlZmVuc2UtYWktbmV3dHlwZS1pbmR1c3RyaWVzLXByZS1zZXJpZXMtYS8/dXRtX3NvdXJjZT1yc3MmdXRtX21lZGl1bT1yc3MmdXRtX2NhbXBhaWduPWh0dHBzLXd3dy10ZWNoNDItY28ta3Itc3RhcnR1cC1hbnRlbm5hLWRlZmVuc2UtYWktbmV3dHlwZS1pbmR1c3RyaWVzLXByZS1zZXJpZXMtYQ",
+      "title": "[스타트업 안테나] 방산 AI 뉴타입인더스트리즈, 프리A 투자 유치…애드쉴드, 연환산 광고 복구액 1억달러 돌파",
+      "source": "Tech42",
+      "sourceUrl": "https://www.tech42.co.kr/feed/",
+      "articleUrl": "https://www.tech42.co.kr/https-www-tech42-co-kr-startup-antenna-defense-ai-newtype-industries-pre-series-a/?utm_source=rss&utm_medium=rss&utm_campaign=https-www-tech42-co-kr-startup-antenna-defense-ai-newtype-industries-pre-series-a",
+      "thumbnailUrl": null,
+      "author": "황정호 기자",
+      "category": "AI + Korea",
+      "publishedAt": "2026-12-28T00:33:36.000Z",
+      "readingMinutes": 4,
+      "score": 103,
+      "whyItMatters": "한국어 기반으로 AI 산업과 정책 흐름을 빠르게 정리해준다.",
+      "excerpt": "28일 군 무전망으로 들어오는 음성 보고를 인공지능(AI)으로 분석하는 뉴타입인더스트리즈가 미국과 유럽 시장 진출을 위한 투자금을 확보했다. 연어 가공 과정에서 나오는 부산물로 화장품·의료기기용 소재를 개발하는 신성바이오팜은 씨엔티테크와 젠엑시스가 공동 운용하는 수산펀드의 첫 투자처로 낙점됐다.",
+      "tags": [
+        "tech42",
+        "스타트업",
+        "ukf",
+        "구루이엔티"
+      ],
+      "isNew": true
     },
     {
       "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLyVlYyU4YSVhNCVlZCU4MyU4MCVlZCU4YSViOCVlYyU5NyU4NS0lZWMlOTUlODglZWQlODUlOGMlZWIlODIlOTgtJWViJWIwJTk0JWVjJTlkJWI0JWVjJTk4JWE0JWViJTkzJTljLTM0JWVjJTk2JWI1JWVjJTliJTkwLSVlZCU4OCVhYyVlYyU5ZSU5MC0lZWMlOWMlYTAlZWMlYjklOTglYzIlYjclZWMlOTclOTglZWIlYTYlYWMlZWMlOGElYTQvP3V0bV9zb3VyY2U9cnNzJnV0bV9tZWRpdW09cnNzJnV0bV9jYW1wYWlnbj0lMjVlYyUyNThhJTI1YTQlMjVlZCUyNTgzJTI1ODAlMjVlZCUyNThhJTI1YjglMjVlYyUyNTk3JTI1ODUtJTI1ZWMlMjU5NSUyNTg4JTI1ZWQlMjU4NSUyNThjJTI1ZWIlMjU4MiUyNTk4LSUyNWViJTI1YjAlMjU5NCUyNWVjJTI1OWQlMjViNCUyNWVjJTI1OTglMjVhNCUyNWViJTI1OTMlMjU5Yy0zNCUyNWVjJTI1OTYlMjViNSUyNWVjJTI1OWIlMjU5MC0lMjVlZCUyNTg4JTI1YWMlMjVlYyUyNTllJTI1OTAtJTI1ZWMlMjU5YyUyNWEwJTI1ZWMlMjViOSUyNTk4JTI1YzIlMjViNyUyNWVjJTI1OTclMjU5OCUyNWViJTI1YTYlMjVhYyUyNWVjJTI1OGElMjVhNA",
@@ -4763,6 +4785,28 @@
       "isNew": true
     },
     {
+      "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMi8yNC8xMTUxNjU1L2Jvb2stcmV2aWV3LWFpLWdpdmluZy1leHRyZW1lLWZ1dHVyZS1zaG9jay8",
+      "title": "AI is giving people an extreme case of future shock",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/feed/",
+      "articleUrl": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "thumbnailUrl": null,
+      "author": "Lee Vinsel",
+      "category": "AI + Society",
+      "publishedAt": "2026-12-24T10:00:00.000Z",
+      "readingMinutes": 4,
+      "score": 101,
+      "whyItMatters": "시의성과 사회적 함의를 함께 읽게 해주는 좋은 균형점이다.",
+      "excerpt": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away,",
+      "tags": [
+        "mit-technology-review",
+        "artificial intelligence",
+        "app",
+        "artificial intelligence"
+      ],
+      "isNew": false
+    },
+    {
       "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLyVlYyViMSU5N2dwdCVjMiViNyVlZCU4MSViNCVlYiVhMSU5YyVlYiU5MyU5YyVlYiU4ZiU4NC0lZWQlOWElOGMlZWMlOWQlOTglZWIlYTElOWQtJWVjJTlkJWJkJWViJThhJTk0JWViJThiJWE0JWVjJTlkJWJjJWViJWEwJTg4JWViJWI4JTkwJWViJTllJWE5JWVjJThhJWE0LSVlYiVhNyVhNSVlYyU5YSVhOS8/dXRtX3NvdXJjZT1yc3MmdXRtX21lZGl1bT1yc3MmdXRtX2NhbXBhaWduPSUyNWVjJTI1YjElMjU5N2dwdCUyNWMyJTI1YjclMjVlZCUyNTgxJTI1YjQlMjVlYiUyNWExJTI1OWMlMjVlYiUyNTkzJTI1OWMlMjVlYiUyNThmJTI1ODQtJTI1ZWQlMjU5YSUyNThjJTI1ZWMlMjU5ZCUyNTk4JTI1ZWIlMjVhMSUyNTlkLSUyNWVjJTI1OWQlMjViZCUyNWViJTI1OGElMjU5NCUyNWViJTI1OGIlMjVhNCUyNWVjJTI1OWQlMjViYyUyNWViJTI1YTAlMjU4OCUyNWViJTI1YjglMjU5MCUyNWViJTI1OWUlMjVhOSUyNWVjJTI1OGElMjVhNC0lMjVlYiUyNWE3JTI1YTUlMjVlYyUyNTlhJTI1YTk",
       "title": "챗GPT·클로드도 회의록 읽는다…일레븐랩스, 맥용 ‘일레븐AI’ 공개",
       "source": "Tech42",
@@ -5651,6 +5695,28 @@
       "isNew": false
     },
     {
+      "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyL2h0dHBzLXd3dy10ZWNoNDItY28ta3ItbWljcm9zb2Z0LXJldmVhbHMtYWktYXR0YWNrLXRhcmdldGluZy0yNS1maW5hbmNpYWwtc2VydmVycy1mb3ItMzAtZG9sbGFycy8/dXRtX3NvdXJjZT1yc3MmdXRtX21lZGl1bT1yc3MmdXRtX2NhbXBhaWduPWh0dHBzLXd3dy10ZWNoNDItY28ta3ItbWljcm9zb2Z0LXJldmVhbHMtYWktYXR0YWNrLXRhcmdldGluZy0yNS1maW5hbmNpYWwtc2VydmVycy1mb3ItMzAtZG9sbGFycw",
+      "title": "AI 추론비 30달러로 금융기관 서버 25곳 겨냥…MS가 공개한 해킹의 실체",
+      "source": "Tech42",
+      "sourceUrl": "https://www.tech42.co.kr/feed/",
+      "articleUrl": "https://www.tech42.co.kr/https-www-tech42-co-kr-microsoft-reveals-ai-attack-targeting-25-financial-servers-for-30-dollars/?utm_source=rss&utm_medium=rss&utm_campaign=https-www-tech42-co-kr-microsoft-reveals-ai-attack-targeting-25-financial-servers-for-30-dollars",
+      "thumbnailUrl": null,
+      "author": "김한수 기자",
+      "category": "AI + Korea",
+      "publishedAt": "2026-12-28T00:37:49.000Z",
+      "readingMinutes": 4,
+      "score": 100,
+      "whyItMatters": "한국어 기반으로 AI 산업과 정책 흐름을 빠르게 정리해준다.",
+      "excerpt": "공격자와 AI 에이전트 간 대화 기록 분석…공격 과정 의사결정까지 위임닷새간 토큰 16억개 사용…저비용 모델과 캐싱으로 공격 비용 절감9분 만에 금융...",
+      "tags": [
+        "tech42",
+        "테크놀로지",
+        "30달러",
+        "ai 추론비"
+      ],
+      "isNew": true
+    },
+    {
       "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyL21ldHItJWVjJTk1JWE0JWVkJThhJWI4JWViJWExJTljJWVkJTk0JWJkLWFpLSVlYyU5NyU5MCVlYyU5ZCViNCVlYyVhMCU4NCVlZCU4YSViOC0lZWIlYjYlODAlZWMlYTAlOTUlZWQlOTYlODklZWMlOWMlODQtJWVjJTlkJTgwJWVkJThmJTkwLSVlYyU4YiU5YyVlYiU4ZiU4NC00MC0lZWIlODQlOTglZWMlOTYlYjQvP3V0bV9zb3VyY2U9cnNzJnV0bV9tZWRpdW09cnNzJnV0bV9jYW1wYWlnbj1tZXRyLSUyNWVjJTI1OTUlMjVhNCUyNWVkJTI1OGElMjViOCUyNWViJTI1YTElMjU5YyUyNWVkJTI1OTQlMjViZC1haS0lMjVlYyUyNTk3JTI1OTAlMjVlYyUyNTlkJTI1YjQlMjVlYyUyNWEwJTI1ODQlMjVlZCUyNThhJTI1YjgtJTI1ZWIlMjViNiUyNTgwJTI1ZWMlMjVhMCUyNTk1JTI1ZWQlMjU5NiUyNTg5JTI1ZWMlMjU5YyUyNTg0LSUyNWVjJTI1OWQlMjU4MCUyNWVkJTI1OGYlMjU5MC0lMjVlYyUyNThiJTI1OWMlMjVlYiUyNThmJTI1ODQtNDAtJTI1ZWIlMjU4NCUyNTk4JTI1ZWMlMjU5NiUyNWI0",
       "title": "METR “앤트로픽 AI 에이전트, 부정행위 은폐 시도 40% 넘어”",
       "source": "Tech42",
@@ -6277,63 +6343,6 @@
       "score": 100,
       "whyItMatters": "AI를 실제 업무 판단으로 연결해주는 현실 감각이 있다.",
       "excerpt": "General, often expert, and sometimes jagged",
-      "tags": [
-        "one-useful-thing"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cub25ldXNlZnVsdGhpbmcub3JnL3AvMzAtbW9udGhzLW9uLXRoZS1leHBvbmVudGlhbC1pbi1jaGFydHM",
-      "title": "30 Months on the Exponential (in Charts)",
-      "source": "One Useful Thing",
-      "sourceUrl": "https://www.oneusefulthing.org/feed",
-      "articleUrl": "https://www.oneusefulthing.org/p/30-months-on-the-exponential-in-charts",
-      "thumbnailUrl": null,
-      "author": "Ethan Mollick",
-      "category": "AI + Work",
-      "publishedAt": "2026-10-20T15:57:59.000Z",
-      "readingMinutes": 4,
-      "score": 100,
-      "whyItMatters": "AI를 실제 업무 판단으로 연결해주는 현실 감각이 있다.",
-      "excerpt": "My new book is out today... what happened since the last one",
-      "tags": [
-        "one-useful-thing"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cub25ldXNlZnVsdGhpbmcub3JnL3AvdGhlLWRvdC1hbmQtdGhlLXN3YXJt",
-      "title": "The Dot and the Swarm",
-      "source": "One Useful Thing",
-      "sourceUrl": "https://www.oneusefulthing.org/feed",
-      "articleUrl": "https://www.oneusefulthing.org/p/the-dot-and-the-swarm",
-      "thumbnailUrl": null,
-      "author": "Ethan Mollick",
-      "category": "AI + Work",
-      "publishedAt": "2026-10-01T10:54:12.000Z",
-      "readingMinutes": 4,
-      "score": 100,
-      "whyItMatters": "AI를 실제 업무 판단으로 연결해주는 현실 감각이 있다.",
-      "excerpt": "Benefitting from the Bitter Lesson",
-      "tags": [
-        "one-useful-thing"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cub25ldXNlZnVsdGhpbmcub3JnL3AvdGhlLW92ZXJoYW5n",
-      "title": "The Overhang",
-      "source": "One Useful Thing",
-      "sourceUrl": "https://www.oneusefulthing.org/feed",
-      "articleUrl": "https://www.oneusefulthing.org/p/the-overhang",
-      "thumbnailUrl": null,
-      "author": "Ethan Mollick",
-      "category": "AI + Work",
-      "publishedAt": "2026-09-18T17:54:32.000Z",
-      "readingMinutes": 4,
-      "score": 100,
-      "whyItMatters": "AI를 실제 업무 판단으로 연결해주는 현실 감각이 있다.",
-      "excerpt": "Using your deep knowledge, wide knowledge, taste, and agency",
       "tags": [
         "one-useful-thing"
       ],
