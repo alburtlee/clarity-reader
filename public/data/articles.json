@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-28T02:29:19.388Z",
+  "fetchedAt": "2026-12-29T04:30:04.062Z",
   "todayPickIds": [
-    "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyL2h0dHBzLXd3dy10ZWNoNDItY28ta3Itc2VuZC0xMDAwMDAtd29uLWFzLWEtd2VkZGluZy1naWZ0LXRoZS1lcmEtb2YtY2hhdGdwdC1tb25leS10cmFuc2ZlcnMvP3V0bV9zb3VyY2U9cnNzJnV0bV9tZWRpdW09cnNzJnV0bV9jYW1wYWlnbj1odHRwcy13d3ctdGVjaDQyLWNvLWtyLXNlbmQtMTAwMDAwLXdvbi1hcy1hLXdlZGRpbmctZ2lmdC10aGUtZXJhLW9mLWNoYXRncHQtbW9uZXktdHJhbnNmZXJz",
+    "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyL2h0dHBzLXd3dy10ZWNoNDItY28ta3ItbnZpZGlhLWV1di1jYXBhY2l0eS0yMDI3Lz91dG1fc291cmNlPXJzcyZ1dG1fbWVkaXVtPXJzcyZ1dG1fY2FtcGFpZ249aHR0cHMtd3d3LXRlY2g0Mi1jby1rci1udmlkaWEtZXV2LWNhcGFjaXR5LTIwMjc",
     "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMi8yNC8xMTUxNjU1L2Jvb2stcmV2aWV3LWFpLWdpdmluZy1leHRyZW1lLWZ1dHVyZS1zaG9jay8",
-    "aHR0cHM6Ly93d3cub25ldXNlZnVsdGhpbmcub3JnL3AvbWFjaGluZXMtaS1idWlsdC1pbi1teS1zbGVlcA",
     "aHR0cHM6Ly93d3cub25ldXNlZnVsdGhpbmcub3JnL3AvcmVhbC1haS1hZ2VudHMtYW5kLXJlYWwtd29yaw",
-    "aHR0cHM6Ly93d3cub25ldXNlZnVsdGhpbmcub3JnL3AvbWFuYWdlbWVudC1hcy1haS1zdXBlcnBvd2Vy"
+    "aHR0cHM6Ly93d3cub25ldXNlZnVsdGhpbmcub3JnL3AvbWFuYWdlbWVudC1hcy1haS1zdXBlcnBvd2Vy",
+    "aHR0cHM6Ly93d3cub25ldXNlZnVsdGhpbmcub3JnL3AvbWFzcy1pbnRlbGxpZ2VuY2U"
   ],
   "sourceCount": 9,
   "articleCount": 300,
@@ -4288,25 +4288,6 @@
       "isNew": false
     },
     {
-      "id": "aHR0cHM6Ly93d3cub25ldXNlZnVsdGhpbmcub3JnL3AvbWFjaGluZXMtaS1idWlsdC1pbi1teS1zbGVlcA",
-      "title": "Machines I Built in My Sleep",
-      "source": "One Useful Thing",
-      "sourceUrl": "https://www.oneusefulthing.org/feed",
-      "articleUrl": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
-      "thumbnailUrl": null,
-      "author": "Ethan Mollick",
-      "category": "AI + Work",
-      "publishedAt": "2026-12-21T19:38:51.000Z",
-      "readingMinutes": 4,
-      "score": 102,
-      "whyItMatters": "AI를 실제 업무 판단으로 연결해주는 현실 감각이 있다.",
-      "excerpt": "Led by Opus 5.6, things are changing fast",
-      "tags": [
-        "one-useful-thing"
-      ],
-      "isNew": false
-    },
-    {
       "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMi8xNC8xMTUyNzUxL2RvY3RvcnMtYXJlLWdldHRpbmctcGFpZC01MDAtYW4taG91ci10by1jcmVhdGUtYWktY2xvbmVzLW9mLXRoZW1zZWx2ZXMv",
       "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
       "source": "MIT Technology Review",
@@ -5695,6 +5676,50 @@
       "isNew": false
     },
     {
+      "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyL2h0dHBzLXd3dy10ZWNoNDItY28ta3ItbnZpZGlhLWV1di1jYXBhY2l0eS0yMDI3Lz91dG1fc291cmNlPXJzcyZ1dG1fbWVkaXVtPXJzcyZ1dG1fY2FtcGFpZ249aHR0cHMtd3d3LXRlY2g0Mi1jby1rci1udmlkaWEtZXV2LWNhcGFjaXR5LTIwMjc",
+      "title": "엔비디아 AI칩, 2027년 EUV 생산능력 8~9% 차지…절반 이상 HBM",
+      "source": "Tech42",
+      "sourceUrl": "https://www.tech42.co.kr/feed/",
+      "articleUrl": "https://www.tech42.co.kr/https-www-tech42-co-kr-nvidia-euv-capacity-2027/?utm_source=rss&utm_medium=rss&utm_campaign=https-www-tech42-co-kr-nvidia-euv-capacity-2027",
+      "thumbnailUrl": null,
+      "author": "버트",
+      "category": "AI + Korea",
+      "publishedAt": "2026-12-29T00:19:39.000Z",
+      "readingMinutes": 4,
+      "score": 100,
+      "whyItMatters": "한국어 기반으로 AI 산업과 정책 흐름을 빠르게 정리해준다.",
+      "excerpt": "오는 2027년 2분기에는 엔비디아 인공지능 칩이 전 세계 극자외선(EUV) 노광 생산능력의 8~9%를 차지할 것이라는 분석이 나왔다.",
+      "tags": [
+        "tech42",
+        "테크요약",
+        "sk하이닉스",
+        "tsmc"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyL2h0dHBzLXd3dy10ZWNoNDItY28ta3Itb24tc2l0ZS1sZWUtc2Vkb2wtcmVmbGVjdHMtb24tZ28tMTAteWVhcnMtYWZ0ZXItYWxwaGFnby1tYXRjaC8/dXRtX3NvdXJjZT1yc3MmdXRtX21lZGl1bT1yc3MmdXRtX2NhbXBhaWduPWh0dHBzLXd3dy10ZWNoNDItY28ta3Itb24tc2l0ZS1sZWUtc2Vkb2wtcmVmbGVjdHMtb24tZ28tMTAteWVhcnMtYWZ0ZXItYWxwaGFnby1tYXRjaA",
+      "title": "[현장] 알파고와 대결한 지 10년…이세돌 9단이 바둑계에서 먼저 목격한 AI 시대의 미래",
+      "source": "Tech42",
+      "sourceUrl": "https://www.tech42.co.kr/feed/",
+      "articleUrl": "https://www.tech42.co.kr/https-www-tech42-co-kr-on-site-lee-sedol-reflects-on-go-10-years-after-alphago-match/?utm_source=rss&utm_medium=rss&utm_campaign=https-www-tech42-co-kr-on-site-lee-sedol-reflects-on-go-10-years-after-alphago-match",
+      "thumbnailUrl": null,
+      "author": "황정호 기자",
+      "category": "AI + Korea",
+      "publishedAt": "2026-12-28T23:58:59.000Z",
+      "readingMinutes": 4,
+      "score": 100,
+      "whyItMatters": "한국어 기반으로 AI 산업과 정책 흐름을 빠르게 정리해준다.",
+      "excerpt": "지난 2016년 3월, 전 세계의 이목이 서울에서 벌어진 다섯 차례의 바둑 대국에 집중됐다. 당시 초미의 관심사는 구글 딥마인드가 개발한 인공지능(AI) 알파고가 과연 인간을 이길 수 있을까였다. 결과는 알파고의 4대 1 승리. 그로부터 10년이 지난 지금, 바둑에서 인간이 AI를 이길 수 있을지 궁금해하는 사람은 찾아보기 어렵다.",
+      "tags": [
+        "tech42",
+        "인사이트42",
+        "테크놀로지",
+        "10년"
+      ],
+      "isNew": true
+    },
+    {
       "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyL2h0dHBzLXd3dy10ZWNoNDItY28ta3ItbWljcm9zb2Z0LXJldmVhbHMtYWktYXR0YWNrLXRhcmdldGluZy0yNS1maW5hbmNpYWwtc2VydmVycy1mb3ItMzAtZG9sbGFycy8/dXRtX3NvdXJjZT1yc3MmdXRtX21lZGl1bT1yc3MmdXRtX2NhbXBhaWduPWh0dHBzLXd3dy10ZWNoNDItY28ta3ItbWljcm9zb2Z0LXJldmVhbHMtYWktYXR0YWNrLXRhcmdldGluZy0yNS1maW5hbmNpYWwtc2VydmVycy1mb3ItMzAtZG9sbGFycw",
       "title": "AI 추론비 30달러로 금융기관 서버 25곳 겨냥…MS가 공개한 해킹의 실체",
       "source": "Tech42",
@@ -5847,6 +5872,25 @@
         "eim1"
       ],
       "isNew": true
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cub25ldXNlZnVsdGhpbmcub3JnL3AvbWFjaGluZXMtaS1idWlsdC1pbi1teS1zbGVlcA",
+      "title": "Machines I Built in My Sleep",
+      "source": "One Useful Thing",
+      "sourceUrl": "https://www.oneusefulthing.org/feed",
+      "articleUrl": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+      "thumbnailUrl": null,
+      "author": "Ethan Mollick",
+      "category": "AI + Work",
+      "publishedAt": "2026-12-21T19:38:51.000Z",
+      "readingMinutes": 4,
+      "score": 100,
+      "whyItMatters": "AI를 실제 업무 판단으로 연결해주는 현실 감각이 있다.",
+      "excerpt": "Led by Opus 5.6, things are changing fast",
+      "tags": [
+        "one-useful-thing"
+      ],
+      "isNew": false
     },
     {
       "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyL2h0dHBzLXd3dy10ZWNoNDItY28ta3ItcGlja2xlLWRvdHMtbXVzZS1haS1hZ2VudC1iYXR0bGUtMjAyNy8/dXRtX3NvdXJjZT1yc3MmdXRtX21lZGl1bT1yc3MmdXRtX2NhbXBhaWduPWh0dHBzLXd3dy10ZWNoNDItY28ta3ItcGlja2xlLWRvdHMtbXVzZS1haS1hZ2VudC1iYXR0bGUtMjAyNw",
@@ -6306,47 +6350,6 @@
         "고위험 ai"
       ],
       "isNew": true
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLyVlYyU5ZCU4MCVlZCU5NiU4OSVjMiViNyVlYyU5ZCViOCVlZCU4NCViMCVlYiU4NCViNy0lZWIlYjMlYjQlZWMlOTUlODgtJWViJTlhJWFiJWViJWE2JWI0JWViJTlkJWJjLSVlYyU5NSVhNCVlZCU4YSViOCVlYiVhMSU5YyVlZCU5NCViZC1haS0lZWQlODElYjQlZWIlYTElOWMlZWIlOTMlOWMtJWVjJTk1JTk0Lz91dG1fc291cmNlPXJzcyZ1dG1fbWVkaXVtPXJzcyZ1dG1fY2FtcGFpZ249JTI1ZWMlMjU5ZCUyNTgwJTI1ZWQlMjU5NiUyNTg5JTI1YzIlMjViNyUyNWVjJTI1OWQlMjViOCUyNWVkJTI1ODQlMjViMCUyNWViJTI1ODQlMjViNy0lMjVlYiUyNWIzJTI1YjQlMjVlYyUyNTk1JTI1ODgtJTI1ZWIlMjU5YSUyNWFiJTI1ZWIlMjVhNiUyNWI0JTI1ZWIlMjU5ZCUyNWJjLSUyNWVjJTI1OTUlMjVhNCUyNWVkJTI1OGElMjViOCUyNWViJTI1YTElMjU5YyUyNWVkJTI1OTQlMjViZC1haS0lMjVlZCUyNTgxJTI1YjQlMjVlYiUyNWExJTI1OWMlMjVlYiUyNTkzJTI1OWMtJTI1ZWMlMjU5NSUyNTk0",
-      "title": "\"은행·인터넷 보안 뚫릴라\"… 앤트로픽, AI '클로드' 암호 해독 악용 전면 금지",
-      "source": "Tech42",
-      "sourceUrl": "https://www.tech42.co.kr/feed/",
-      "articleUrl": "https://www.tech42.co.kr/%ec%9d%80%ed%96%89%c2%b7%ec%9d%b8%ed%84%b0%eb%84%b7-%eb%b3%b4%ec%95%88-%eb%9a%ab%eb%a6%b4%eb%9d%bc-%ec%95%a4%ed%8a%b8%eb%a1%9c%ed%94%bd-ai-%ed%81%b4%eb%a1%9c%eb%93%9c-%ec%95%94/?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%259d%2580%25ed%2596%2589%25c2%25b7%25ec%259d%25b8%25ed%2584%25b0%25eb%2584%25b7-%25eb%25b3%25b4%25ec%2595%2588-%25eb%259a%25ab%25eb%25a6%25b4%25eb%259d%25bc-%25ec%2595%25a4%25ed%258a%25b8%25eb%25a1%259c%25ed%2594%25bd-ai-%25ed%2581%25b4%25eb%25a1%259c%25eb%2593%259c-%25ec%2595%2594",
-      "thumbnailUrl": null,
-      "author": "버트",
-      "category": "AI + Korea",
-      "publishedAt": "2026-12-08T23:42:27.000Z",
-      "readingMinutes": 4,
-      "score": 100,
-      "whyItMatters": "한국어 기반으로 AI 산업과 정책 흐름을 빠르게 정리해준다.",
-      "excerpt": "미국 인공지능 기업 앤트로픽이 금융망과 인터넷 등 핵심 인프라의 암호 체계가 AI에 의해 무력화될 수 있다는 우려가 커짐에 따라, 자사 AI 모델 '클로드'를 활용한 암호 해독 연구 및 수학적 난제 풀이를 금지하는 내용으로 이용 정책을 개편했다.",
-      "tags": [
-        "tech42",
-        "테크요약",
-        "앤트로픽",
-        "클로드"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cub25ldXNlZnVsdGhpbmcub3JnL3AvZmFibGUtNTItYW5kLWphZ2dlZC1hZ2k",
-      "title": "Fable 5.2 and Jagged AGI",
-      "source": "One Useful Thing",
-      "sourceUrl": "https://www.oneusefulthing.org/feed",
-      "articleUrl": "https://www.oneusefulthing.org/p/fable-52-and-jagged-agi",
-      "thumbnailUrl": null,
-      "author": "Ethan Mollick",
-      "category": "AI + Work",
-      "publishedAt": "2026-11-09T19:04:26.000Z",
-      "readingMinutes": 4,
-      "score": 100,
-      "whyItMatters": "AI를 실제 업무 판단으로 연결해주는 현실 감각이 있다.",
-      "excerpt": "General, often expert, and sometimes jagged",
-      "tags": [
-        "one-useful-thing"
-      ],
-      "isNew": false
     }
   ]
 }
