@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-12-30T03:07:32.558Z",
+  "fetchedAt": "2026-12-31T03:13:46.688Z",
   "todayPickIds": [
-    "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyL3N0YXJ0dXAtYW50ZW5uYS1wZWJibG91cy1yYWlzZXMtMy0yLWJpbGxpb24td29uLWVsaWNlLWdyb3VwLWJ1aWxkcy1lZGdlLWFpLWRhdGEtY2VudGVyLz91dG1fc291cmNlPXJzcyZ1dG1fbWVkaXVtPXJzcyZ1dG1fY2FtcGFpZ249c3RhcnR1cC1hbnRlbm5hLXBlYmJsb3VzLXJhaXNlcy0zLTItYmlsbGlvbi13b24tZWxpY2UtZ3JvdXAtYnVpbGRzLWVkZ2UtYWktZGF0YS1jZW50ZXI",
-    "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMi8yNC8xMTUxNjU1L2Jvb2stcmV2aWV3LWFpLWdpdmluZy1leHRyZW1lLWZ1dHVyZS1zaG9jay8",
+    "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLzIwMjctb3V0bG9vay13aWxsLXdlLXN0aWxsLW5lZWQtYmFua2luZy1hcHBzLWluLXRoZS1hZ2Utb2YtYWktYXNzaXN0YW50cy8/dXRtX3NvdXJjZT1yc3MmdXRtX21lZGl1bT1yc3MmdXRtX2NhbXBhaWduPTIwMjctb3V0bG9vay13aWxsLXdlLXN0aWxsLW5lZWQtYmFua2luZy1hcHBzLWluLXRoZS1hZ2Utb2YtYWktYXNzaXN0YW50cw",
+    "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMi8zMC8xMTUxODExL2pvYi10aXRsZXMtbmljaG9sYXMtY2FyZC1uZXVyYWwtaW1wbGFudC10cmFpbmVyLw",
     "aHR0cHM6Ly93d3cub25ldXNlZnVsdGhpbmcub3JnL3AvcmVhbC1haS1hZ2VudHMtYW5kLXJlYWwtd29yaw",
     "aHR0cHM6Ly93d3cub25ldXNlZnVsdGhpbmcub3JnL3AvbWFuYWdlbWVudC1hcy1haS1zdXBlcnBvd2Vy",
     "aHR0cHM6Ly93d3cub25ldXNlZnVsdGhpbmcub3JnL3AvbWFzcy1pbnRlbGxpZ2VuY2U"
@@ -3254,6 +3254,49 @@
       "isNew": false
     },
     {
+      "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLzIwMjctb3V0bG9vay13aWxsLXdlLXN0aWxsLW5lZWQtYmFua2luZy1hcHBzLWluLXRoZS1hZ2Utb2YtYWktYXNzaXN0YW50cy8/dXRtX3NvdXJjZT1yc3MmdXRtX21lZGl1bT1yc3MmdXRtX2NhbXBhaWduPTIwMjctb3V0bG9vay13aWxsLXdlLXN0aWxsLW5lZWQtYmFua2luZy1hcHBzLWluLXRoZS1hZ2Utb2YtYWktYXNzaXN0YW50cw",
+      "title": "[2027, 다음을 묻다①] AI 비서가 내 돈 관리하는 시대, 자산시장의 격변 시작됐나?",
+      "source": "Tech42",
+      "sourceUrl": "https://www.tech42.co.kr/feed/",
+      "articleUrl": "https://www.tech42.co.kr/2027-outlook-will-we-still-need-banking-apps-in-the-age-of-ai-assistants/?utm_source=rss&utm_medium=rss&utm_campaign=2027-outlook-will-we-still-need-banking-apps-in-the-age-of-ai-assistants",
+      "thumbnailUrl": null,
+      "author": "황정호 기자",
+      "category": "AI + Korea",
+      "publishedAt": "2026-12-30T23:47:25.000Z",
+      "readingMinutes": 4,
+      "score": 103,
+      "whyItMatters": "한국어 기반으로 AI 산업과 정책 흐름을 빠르게 정리해준다.",
+      "excerpt": "새해를 하루 앞둔 31일, 내년도 자산시장의 변화를 가늠해 볼 만한 몇 가지 일정이 눈에 띈다. 금융당국은 내년 1월부터 AI 에이전트가 이용자를 대신해 금융 거래를 수행하는 서비스의 단계적 실증을 추진한다. 2월에는 블록체인 기술을 활용한 토큰증권 제도가 시행되고 한국은행의 예금토큰 후속 실거래도 예정돼 있다.",
+      "tags": [
+        "tech42",
+        "인사이트42",
+        "테크놀로지",
+        "2027 다음을 묻다"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMi8zMC8xMTUxODExL2pvYi10aXRsZXMtbmljaG9sYXMtY2FyZC1uZXVyYWwtaW1wbGFudC10cmFpbmVyLw",
+      "title": "Job titles of the future: Neural implant trainer",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/feed/",
+      "articleUrl": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+      "thumbnailUrl": null,
+      "author": "Christina Szalinski",
+      "category": "AI + Society",
+      "publishedAt": "2026-12-30T10:00:00.000Z",
+      "readingMinutes": 4,
+      "score": 103,
+      "whyItMatters": "시의성과 사회적 함의를 함께 읽게 해주는 좋은 균형점이다.",
+      "excerpt": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had impl",
+      "tags": [
+        "mit-technology-review",
+        "biotechnology and health",
+        "app"
+      ],
+      "isNew": true
+    },
+    {
       "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyL2h0dHBzLXd3dy10ZWNoNDItY28ta3Itc3RhcnR1cC1hbnRlbm5hLWRlZmVuc2UtYWktbmV3dHlwZS1pbmR1c3RyaWVzLXByZS1zZXJpZXMtYS8/dXRtX3NvdXJjZT1yc3MmdXRtX21lZGl1bT1yc3MmdXRtX2NhbXBhaWduPWh0dHBzLXd3dy10ZWNoNDItY28ta3Itc3RhcnR1cC1hbnRlbm5hLWRlZmVuc2UtYWktbmV3dHlwZS1pbmR1c3RyaWVzLXByZS1zZXJpZXMtYQ",
       "title": "[스타트업 안테나] 방산 AI 뉴타입인더스트리즈, 프리A 투자 유치…애드쉴드, 연환산 광고 복구액 1억달러 돌파",
       "source": "Tech42",
@@ -5676,6 +5719,72 @@
       "isNew": false
     },
     {
+      "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyL2h0dHBzLXd3dy10ZWNoNDItY28ta3Itc3RhcnR1cC1hbnRlbm5hLXNudS1ob2xkaW5ncy1pbnZlc3RzLTExLTMtYmlsbGlvbi13b24taW4tMzMtc3RhcnR1cHMtaW4tMjAyNi8/dXRtX3NvdXJjZT1yc3MmdXRtX21lZGl1bT1yc3MmdXRtX2NhbXBhaWduPWh0dHBzLXd3dy10ZWNoNDItY28ta3Itc3RhcnR1cC1hbnRlbm5hLXNudS1ob2xkaW5ncy1pbnZlc3RzLTExLTMtYmlsbGlvbi13b24taW4tMzMtc3RhcnR1cHMtaW4tMjAyNg",
+      "title": "[스타트업 안테나] 서울대기술지주, 올해 33개사에 113억원 투자…남다, 싱가포르에 인증 솔루션 수출·스틸컷, SBS에 AI 탐지 솔루션 공급",
+      "source": "Tech42",
+      "sourceUrl": "https://www.tech42.co.kr/feed/",
+      "articleUrl": "https://www.tech42.co.kr/https-www-tech42-co-kr-startup-antenna-snu-holdings-invests-11-3-billion-won-in-33-startups-in-2026/?utm_source=rss&utm_medium=rss&utm_campaign=https-www-tech42-co-kr-startup-antenna-snu-holdings-invests-11-3-billion-won-in-33-startups-in-2026",
+      "thumbnailUrl": null,
+      "author": "황정호 기자",
+      "category": "AI + Korea",
+      "publishedAt": "2026-12-31T00:58:13.000Z",
+      "readingMinutes": 4,
+      "score": 100,
+      "whyItMatters": "한국어 기반으로 AI 산업과 정책 흐름을 빠르게 정리해준다.",
+      "excerpt": "31일 서울대학교기술지주가 올해 스타트업 33곳에 투자한 약 113억원 가운데 38%를 기존 투자 기업 10곳에 다시 투입했다. 초기 투자부터 인연을 맺은 인공지능(AI) 반도체 기업 리벨리온에는 올해만 두 차례 후속투자를 단행했다.",
+      "tags": [
+        "tech42",
+        "스타트업",
+        "sf34",
+        "공카"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyL2h0dHBzLXd3dy10ZWNoNDItY28ta3Itb3JhY2xlLWJyb2FkY29tLWxvYW4tb3BlbmFpLWNoaXBzLz91dG1fc291cmNlPXJzcyZ1dG1fbWVkaXVtPXJzcyZ1dG1fY2FtcGFpZ249aHR0cHMtd3d3LXRlY2g0Mi1jby1rci1vcmFjbGUtYnJvYWRjb20tbG9hbi1vcGVuYWktY2hpcHM",
+      "title": "오라클, 157억 달러(약 20조9,595억 원) 대출로 오픈AI 맞춤칩 산다",
+      "source": "Tech42",
+      "sourceUrl": "https://www.tech42.co.kr/feed/",
+      "articleUrl": "https://www.tech42.co.kr/https-www-tech42-co-kr-oracle-broadcom-loan-openai-chips/?utm_source=rss&utm_medium=rss&utm_campaign=https-www-tech42-co-kr-oracle-broadcom-loan-openai-chips",
+      "thumbnailUrl": null,
+      "author": "버트",
+      "category": "AI + Korea",
+      "publishedAt": "2026-12-31T00:12:28.000Z",
+      "readingMinutes": 4,
+      "score": 100,
+      "whyItMatters": "한국어 기반으로 AI 산업과 정책 흐름을 빠르게 정리해준다.",
+      "excerpt": "브로드컴이 오라클에 인공지능 칩 구매 자금으로 최대 157억 달러(약 20조9,595억 원)를 대출하기로 합의했다고 디 인포메이션이 보도했다.",
+      "tags": [
+        "tech42",
+        "테크요약",
+        "오라클",
+        "오픈ai"
+      ],
+      "isNew": true
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMi8zMC8xMTU0NTQwL3JvdW5kdGFibGVzLXVudmVpbGluZy10aGUtMTAtYnJlYWt0aHJvdWdoLXRlY2hub2xvZ2llcy1vZi0yMDI3Lw",
+      "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/feed/",
+      "articleUrl": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
+      "thumbnailUrl": null,
+      "author": "MIT Technology Review",
+      "category": "AI + Society",
+      "publishedAt": "2026-12-30T10:00:00.000Z",
+      "readingMinutes": 4,
+      "score": 100,
+      "whyItMatters": "시의성과 사회적 함의를 함께 읽게 해주는 좋은 균형점이다.",
+      "excerpt": "Tuesday, January 12, 2027 Each year, MIT Technology Review publishes an annual list of the top ten breakthrough technologies that will have the greatest impact on how we live and work in the future. Join editor in chief Mat Honan, executive",
+      "tags": [
+        "mit-technology-review",
+        "biotechnology and health",
+        "roundtables",
+        "subscriber-only stories"
+      ],
+      "isNew": true
+    },
+    {
       "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyL3N0YXJ0dXAtYW50ZW5uYS1wZWJibG91cy1yYWlzZXMtMy0yLWJpbGxpb24td29uLWVsaWNlLWdyb3VwLWJ1aWxkcy1lZGdlLWFpLWRhdGEtY2VudGVyLz91dG1fc291cmNlPXJzcyZ1dG1fbWVkaXVtPXJzcyZ1dG1fY2FtcGFpZ249c3RhcnR1cC1hbnRlbm5hLXBlYmJsb3VzLXJhaXNlcy0zLTItYmlsbGlvbi13b24tZWxpY2UtZ3JvdXAtYnVpbGRzLWVkZ2UtYWktZGF0YS1jZW50ZXI",
       "title": "[스타트업 안테나] 페블러스, 32억원 투자 유치…엘리스그룹, 부산 산업단지에 엣지 AI 데이터센터 구축",
       "source": "Tech42",
@@ -6238,116 +6347,6 @@
         "테크요약",
         "엔비디아",
         "퍼플렉시티"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLyVlYiVhNyU4OCVlYyU5YSViMCVlYyU4YSVhNCVjMiViNyVlZCU4MiVhNCVlYiViMyViNCVlYiU5MyU5Yy0lZWMlYTIlODUlZWIlYTclOTAtJWVjJTk4JWE0JWViJTgyJTk4JWVjJTk4JWE0JWVkJTk0JTg4YWktJWViJWE3JTkwLSVlZCU5NSU5YyVlYiVhNyU4OCVlYiU5NCU5NCVlYiVhMSU5Yy1wYy0lZWMlYTAlOWMlZWMlOTYlYjQvP3V0bV9zb3VyY2U9cnNzJnV0bV9tZWRpdW09cnNzJnV0bV9jYW1wYWlnbj0lMjVlYiUyNWE3JTI1ODglMjVlYyUyNTlhJTI1YjAlMjVlYyUyNThhJTI1YTQlMjVjMiUyNWI3JTI1ZWQlMjU4MiUyNWE0JTI1ZWIlMjViMyUyNWI0JTI1ZWIlMjU5MyUyNTljLSUyNWVjJTI1YTIlMjU4NSUyNWViJTI1YTclMjU5MC0lMjVlYyUyNTk4JTI1YTQlMjVlYiUyNTgyJTI1OTglMjVlYyUyNTk4JTI1YTQlMjVlZCUyNTk0JTI1ODhhaS0lMjVlYiUyNWE3JTI1OTAtJTI1ZWQlMjU5NSUyNTljJTI1ZWIlMjVhNyUyNTg4JTI1ZWIlMjU5NCUyNTk0JTI1ZWIlMjVhMSUyNTljLXBjLSUyNWVjJTI1YTAlMjU5YyUyNWVjJTI1OTYlMjViNA",
-      "title": "마우스·키보드 종말 오나…오픈AI, 말 한마디로 PC 제어하는 ‘스카이다이브’ 출시",
-      "source": "Tech42",
-      "sourceUrl": "https://www.tech42.co.kr/feed/",
-      "articleUrl": "https://www.tech42.co.kr/%eb%a7%88%ec%9a%b0%ec%8a%a4%c2%b7%ed%82%a4%eb%b3%b4%eb%93%9c-%ec%a2%85%eb%a7%90-%ec%98%a4%eb%82%98%ec%98%a4%ed%94%88ai-%eb%a7%90-%ed%95%9c%eb%a7%88%eb%94%94%eb%a1%9c-pc-%ec%a0%9c%ec%96%b4/?utm_source=rss&utm_medium=rss&utm_campaign=%25eb%25a7%2588%25ec%259a%25b0%25ec%258a%25a4%25c2%25b7%25ed%2582%25a4%25eb%25b3%25b4%25eb%2593%259c-%25ec%25a2%2585%25eb%25a7%2590-%25ec%2598%25a4%25eb%2582%2598%25ec%2598%25a4%25ed%2594%2588ai-%25eb%25a7%2590-%25ed%2595%259c%25eb%25a7%2588%25eb%2594%2594%25eb%25a1%259c-pc-%25ec%25a0%259c%25ec%2596%25b4",
-      "thumbnailUrl": null,
-      "author": "앨리스",
-      "category": "AI + Korea",
-      "publishedAt": "2026-12-14T23:49:32.000Z",
-      "readingMinutes": 4,
-      "score": 100,
-      "whyItMatters": "한국어 기반으로 AI 산업과 정책 흐름을 빠르게 정리해준다.",
-      "excerpt": "인공지능 기업 오픈AI가 음성 명령만으로 컴퓨터 화면을 실시간으로 조작할 수 있는 신규 기능 ‘스카이다이브’를 데스크톱용 챗GPT 앱에 출시했다.",
-      "tags": [
-        "tech42",
-        "테크요약",
-        "스카이다이브",
-        "오픈ai"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLyVlYiVhOSU5NCVlYyU4YiVhMCVlYyVhMCU4MCVlYSViMCU4MC0lZWMlODMlOWQlZWQlOTklOWMtJWVjJTg2JThkLWFpLSVlYyViMCViZCVlYSViNSVhYyVlYiVhMSU5YyVlYyU5OCVhNCVlYiU4YSU5OCVlYiViNiU4MCVlZCU4NCViMC0lZWMlYjklYjQlZWMlYjklYjQlZWMlOTglYTQtJWVkJTg2JWExJWVkJTg2JWExLz91dG1fc291cmNlPXJzcyZ1dG1fbWVkaXVtPXJzcyZ1dG1fY2FtcGFpZ249JTI1ZWIlMjVhOSUyNTk0JTI1ZWMlMjU4YiUyNWEwJTI1ZWMlMjVhMCUyNTgwJTI1ZWElMjViMCUyNTgwLSUyNWVjJTI1ODMlMjU5ZCUyNWVkJTI1OTklMjU5Yy0lMjVlYyUyNTg2JTI1OGQtYWktJTI1ZWMlMjViMCUyNWJkJTI1ZWElMjViNSUyNWFjJTI1ZWIlMjVhMSUyNTljJTI1ZWMlMjU5OCUyNWE0JTI1ZWIlMjU4YSUyNTk4JTI1ZWIlMjViNiUyNTgwJTI1ZWQlMjU4NCUyNWIwLSUyNWVjJTI1YjklMjViNCUyNWVjJTI1YjklMjViNCUyNWVjJTI1OTglMjVhNC0lMjVlZCUyNTg2JTI1YTElMjVlZCUyNTg2JTI1YTE",
-      "title": "메신저가 생활 속 AI 창구로…오늘부터 카카오 ‘톡톡박사’ 서비스 개시",
-      "source": "Tech42",
-      "sourceUrl": "https://www.tech42.co.kr/feed/",
-      "articleUrl": "https://www.tech42.co.kr/%eb%a9%94%ec%8b%a0%ec%a0%80%ea%b0%80-%ec%83%9d%ed%99%9c-%ec%86%8d-ai-%ec%b0%bd%ea%b5%ac%eb%a1%9c%ec%98%a4%eb%8a%98%eb%b6%80%ed%84%b0-%ec%b9%b4%ec%b9%b4%ec%98%a4-%ed%86%a1%ed%86%a1/?utm_source=rss&utm_medium=rss&utm_campaign=%25eb%25a9%2594%25ec%258b%25a0%25ec%25a0%2580%25ea%25b0%2580-%25ec%2583%259d%25ed%2599%259c-%25ec%2586%258d-ai-%25ec%25b0%25bd%25ea%25b5%25ac%25eb%25a1%259c%25ec%2598%25a4%25eb%258a%2598%25eb%25b6%2580%25ed%2584%25b0-%25ec%25b9%25b4%25ec%25b9%25b4%25ec%2598%25a4-%25ed%2586%25a1%25ed%2586%25a1",
-      "thumbnailUrl": null,
-      "author": "조상돈 기자",
-      "category": "AI + Korea",
-      "publishedAt": "2026-12-14T22:57:12.000Z",
-      "readingMinutes": 4,
-      "score": 100,
-      "whyItMatters": "한국어 기반으로 AI 산업과 정책 흐름을 빠르게 정리해준다.",
-      "excerpt": "카카오가 메신저를 기반으로 인공지능(AI) 서비스의 이용 문턱을 낮춘다. 정보를 검색하거나 질문에 답하는 수준을 넘어 교통편 예약, 행정 서비스 이용, 세무 상담 등 일상에서 필요한 업무를 AI와의 대화로 처리할 수 있도록 한다는 전략이다.",
-      "tags": [
-        "tech42",
-        "테크놀로지",
-        "모두의 ai",
-        "카카오"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyL2FpJWVhJWIwJTgwLSVlYyU5ZCViYyVlZCU5NSU5OCVlYSViMyVhMC0lZWMlOWQlYjglZWElYjAlODQlZWMlOWQlYjQtJWVkJThjJTkwJWViJThiJWE4JWVkJTk1JTk4JWViJThhJTk0LSVlYyU4YiU5YyVlYiU4YyU4MCVlYiVhNyU4OCVlYyU5ZCViNCVlZCU4MSVhYyVlYiVhMSU5YyVlYyU4NiU4YyVlZCU5NCU4NCVlZCU4YSViOC8/dXRtX3NvdXJjZT1yc3MmdXRtX21lZGl1bT1yc3MmdXRtX2NhbXBhaWduPWFpJTI1ZWElMjViMCUyNTgwLSUyNWVjJTI1OWQlMjViYyUyNWVkJTI1OTUlMjU5OCUyNWVhJTI1YjMlMjVhMC0lMjVlYyUyNTlkJTI1YjglMjVlYSUyNWIwJTI1ODQlMjVlYyUyNTlkJTI1YjQtJTI1ZWQlMjU4YyUyNTkwJTI1ZWIlMjU4YiUyNWE4JTI1ZWQlMjU5NSUyNTk4JTI1ZWIlMjU4YSUyNTk0LSUyNWVjJTI1OGIlMjU5YyUyNWViJTI1OGMlMjU4MCUyNWViJTI1YTclMjU4OCUyNWVjJTI1OWQlMjViNCUyNWVkJTI1ODElMjVhYyUyNWViJTI1YTElMjU5YyUyNWVjJTI1ODYlMjU4YyUyNWVkJTI1OTQlMjU4NCUyNWVkJTI1OGElMjViOA",
-      "title": "AI가 일하고 인간이 판단하는 시대…마이크로소프트가 던진 2027년의 질문",
-      "source": "Tech42",
-      "sourceUrl": "https://www.tech42.co.kr/feed/",
-      "articleUrl": "https://www.tech42.co.kr/ai%ea%b0%80-%ec%9d%bc%ed%95%98%ea%b3%a0-%ec%9d%b8%ea%b0%84%ec%9d%b4-%ed%8c%90%eb%8b%a8%ed%95%98%eb%8a%94-%ec%8b%9c%eb%8c%80%eb%a7%88%ec%9d%b4%ed%81%ac%eb%a1%9c%ec%86%8c%ed%94%84%ed%8a%b8/?utm_source=rss&utm_medium=rss&utm_campaign=ai%25ea%25b0%2580-%25ec%259d%25bc%25ed%2595%2598%25ea%25b3%25a0-%25ec%259d%25b8%25ea%25b0%2584%25ec%259d%25b4-%25ed%258c%2590%25eb%258b%25a8%25ed%2595%2598%25eb%258a%2594-%25ec%258b%259c%25eb%258c%2580%25eb%25a7%2588%25ec%259d%25b4%25ed%2581%25ac%25eb%25a1%259c%25ec%2586%258c%25ed%2594%2584%25ed%258a%25b8",
-      "thumbnailUrl": null,
-      "author": "김한수 기자",
-      "category": "AI + Korea",
-      "publishedAt": "2026-12-14T00:05:04.000Z",
-      "readingMinutes": 4,
-      "score": 100,
-      "whyItMatters": "한국어 기반으로 AI 산업과 정책 흐름을 빠르게 정리해준다.",
-      "excerpt": "마이크로소프트는 14일 이 같은 변화에 주목한 ‘2027년을 향한 7가지 질문(7 Big Questions for 2027)’을 국내에 소개했다. 자사 주요 리더 7인이 참여한 이번 전망에는 AI 에이전트의 보안 문제부터 업무 환경, 소프트웨어 개발, 과학 연구, 의료, 사이버범죄 대응에 이르는 분야별 과제가 담겼다.",
-      "tags": [
-        "tech42",
-        "인사이트42",
-        "2027년",
-        "7가지 질문"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLyVlYiU4OCU4OCVlYyU5NSU5ZSVlYyU5ZCU5OC0lZWQlOTIlOGQlZWElYjIlYmQlZWIlOGYlODQtJWVjJWI5JWI0JWVjJWI5JWI0JWVjJTk4JWE0JWVkJTg2JWExJWVjJTljJWJjJWViJWExJTljLSVlYSViMyViNSVlYyU5YyVhMCVlYyViOSViNCVlYyViOSViNCVlYyU5OCVhNCVjMiViNyVlYSViNSVhYyVlYSViOCU4MC1haS8/dXRtX3NvdXJjZT1yc3MmdXRtX21lZGl1bT1yc3MmdXRtX2NhbXBhaWduPSUyNWViJTI1ODglMjU4OCUyNWVjJTI1OTUlMjU5ZSUyNWVjJTI1OWQlMjU5OC0lMjVlZCUyNTkyJTI1OGQlMjVlYSUyNWIyJTI1YmQlMjVlYiUyNThmJTI1ODQtJTI1ZWMlMjViOSUyNWI0JTI1ZWMlMjViOSUyNWI0JTI1ZWMlMjU5OCUyNWE0JTI1ZWQlMjU4NiUyNWExJTI1ZWMlMjU5YyUyNWJjJTI1ZWIlMjVhMSUyNTljLSUyNWVhJTI1YjMlMjViNSUyNWVjJTI1OWMlMjVhMCUyNWVjJTI1YjklMjViNCUyNWVjJTI1YjklMjViNCUyNWVjJTI1OTglMjVhNCUyNWMyJTI1YjclMjVlYSUyNWI1JTI1YWMlMjVlYSUyNWI4JTI1ODAtYWk",
-      "title": "눈앞의 풍경도 카카오톡으로 공유…카카오·구글, AI 글래스 협력 첫 성과",
-      "source": "Tech42",
-      "sourceUrl": "https://www.tech42.co.kr/feed/",
-      "articleUrl": "https://www.tech42.co.kr/%eb%88%88%ec%95%9e%ec%9d%98-%ed%92%8d%ea%b2%bd%eb%8f%84-%ec%b9%b4%ec%b9%b4%ec%98%a4%ed%86%a1%ec%9c%bc%eb%a1%9c-%ea%b3%b5%ec%9c%a0%ec%b9%b4%ec%b9%b4%ec%98%a4%c2%b7%ea%b5%ac%ea%b8%80-ai/?utm_source=rss&utm_medium=rss&utm_campaign=%25eb%2588%2588%25ec%2595%259e%25ec%259d%2598-%25ed%2592%258d%25ea%25b2%25bd%25eb%258f%2584-%25ec%25b9%25b4%25ec%25b9%25b4%25ec%2598%25a4%25ed%2586%25a1%25ec%259c%25bc%25eb%25a1%259c-%25ea%25b3%25b5%25ec%259c%25a0%25ec%25b9%25b4%25ec%25b9%25b4%25ec%2598%25a4%25c2%25b7%25ea%25b5%25ac%25ea%25b8%2580-ai",
-      "thumbnailUrl": null,
-      "author": "조상돈 기자",
-      "category": "AI + Korea",
-      "publishedAt": "2026-12-14T00:02:48.000Z",
-      "readingMinutes": 4,
-      "score": 100,
-      "whyItMatters": "한국어 기반으로 AI 산업과 정책 흐름을 빠르게 정리해준다.",
-      "excerpt": "카카오톡의 이용 환경이 인공지능(AI) 웨어러블 기기로 확장된다. 안경을 착용한 상태에서 메시지를 확인하고 답장을 보내는 것은 물론 영상통화 상대방에게 자신이 바라보는 풍경을 실시간으로 전달할 수 있게 됐다.",
-      "tags": [
-        "tech42",
-        "테크놀로지",
-        "ai 글래스 협력",
-        "구글"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLyVlYyViMSU5N2dwdCVlYSViMCU4MC0lZWMlODglOTglZWIlOGElYTUlZWMlOWQlODQtMiVlYiViNiU4NDQ0JWVjJWI0JTg4JWVjJTk3JTkwLSVlZCU5MiU4MCVlYyU5NyU4OCVlYiU4YiVhNC0lZWIlYWMlYmMlZWMlOTclODglZWIlOGQlOTQlZWIlOGIlODgtJWVkJThmJWFkJWVkJTgzJTg0LSVlYyVhMCU5YyVlYyVhMSViMC8/dXRtX3NvdXJjZT1yc3MmdXRtX21lZGl1bT1yc3MmdXRtX2NhbXBhaWduPSUyNWVjJTI1YjElMjU5N2dwdCUyNWVhJTI1YjAlMjU4MC0lMjVlYyUyNTg4JTI1OTglMjVlYiUyNThhJTI1YTUlMjVlYyUyNTlkJTI1ODQtMiUyNWViJTI1YjYlMjU4NDQ0JTI1ZWMlMjViNCUyNTg4JTI1ZWMlMjU5NyUyNTkwLSUyNWVkJTI1OTIlMjU4MCUyNWVjJTI1OTclMjU4OCUyNWViJTI1OGIlMjVhNC0lMjVlYiUyNWFjJTI1YmMlMjVlYyUyNTk3JTI1ODglMjVlYiUyNThkJTI1OTQlMjVlYiUyNThiJTI1ODgtJTI1ZWQlMjU4ZiUyNWFkJTI1ZWQlMjU4MyUyNTg0LSUyNWVjJTI1YTAlMjU5YyUyNWVjJTI1YTElMjViMA",
-      "title": "챗GPT가 수능을 2분44초에 풀었다… 물었더니 폭탄 제조법도 알려줬다",
-      "source": "Tech42",
-      "sourceUrl": "https://www.tech42.co.kr/feed/",
-      "articleUrl": "https://www.tech42.co.kr/%ec%b1%97gpt%ea%b0%80-%ec%88%98%eb%8a%a5%ec%9d%84-2%eb%b6%8444%ec%b4%88%ec%97%90-%ed%92%80%ec%97%88%eb%8b%a4-%eb%ac%bc%ec%97%88%eb%8d%94%eb%8b%88-%ed%8f%ad%ed%83%84-%ec%a0%9c%ec%a1%b0/?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%25b1%2597gpt%25ea%25b0%2580-%25ec%2588%2598%25eb%258a%25a5%25ec%259d%2584-2%25eb%25b6%258444%25ec%25b4%2588%25ec%2597%2590-%25ed%2592%2580%25ec%2597%2588%25eb%258b%25a4-%25eb%25ac%25bc%25ec%2597%2588%25eb%258d%2594%25eb%258b%2588-%25ed%258f%25ad%25ed%2583%2584-%25ec%25a0%259c%25ec%25a1%25b0",
-      "thumbnailUrl": null,
-      "author": "김광우 기자",
-      "category": "AI + Korea",
-      "publishedAt": "2026-12-09T23:52:17.000Z",
-      "readingMinutes": 4,
-      "score": 100,
-      "whyItMatters": "한국어 기반으로 AI 산업과 정책 흐름을 빠르게 정리해준다.",
-      "excerpt": "지난달 15일 오전, 서울경찰청에 한 통의 자수서가 들어왔다. 자수자는 올해 제63회 세무사 시험에서 160문제 가운데 한 문제만 틀리고 수석에 오른 34세 합격자였다. 경찰에 털어놓은 수법은 단순했다.",
-      "tags": [
-        "tech42",
-        "인사이트42",
-        "ai 규제",
-        "ai 어시스턴트"
       ],
       "isNew": true
     }
