@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-31T03:13:46.688Z",
+  "fetchedAt": "2027-01-01T03:22:16.660Z",
   "todayPickIds": [
-    "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLzIwMjctb3V0bG9vay13aWxsLXdlLXN0aWxsLW5lZWQtYmFua2luZy1hcHBzLWluLXRoZS1hZ2Utb2YtYWktYXNzaXN0YW50cy8/dXRtX3NvdXJjZT1yc3MmdXRtX21lZGl1bT1yc3MmdXRtX2NhbXBhaWduPTIwMjctb3V0bG9vay13aWxsLXdlLXN0aWxsLW5lZWQtYmFua2luZy1hcHBzLWluLXRoZS1hZ2Utb2YtYWktYXNzaXN0YW50cw",
-    "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMi8zMC8xMTUxODExL2pvYi10aXRsZXMtbmljaG9sYXMtY2FyZC1uZXVyYWwtaW1wbGFudC10cmFpbmVyLw",
+    "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyL3N0YXJ0dXAtYW50ZW5uYS1wZWJibG91cy1yYWlzZXMtMy0yLWJpbGxpb24td29uLWVsaWNlLWdyb3VwLWJ1aWxkcy1lZGdlLWFpLWRhdGEtY2VudGVyLz91dG1fc291cmNlPXJzcyZ1dG1fbWVkaXVtPXJzcyZ1dG1fY2FtcGFpZ249c3RhcnR1cC1hbnRlbm5hLXBlYmJsb3VzLXJhaXNlcy0zLTItYmlsbGlvbi13b24tZWxpY2UtZ3JvdXAtYnVpbGRzLWVkZ2UtYWktZGF0YS1jZW50ZXI",
     "aHR0cHM6Ly93d3cub25ldXNlZnVsdGhpbmcub3JnL3AvcmVhbC1haS1hZ2VudHMtYW5kLXJlYWwtd29yaw",
     "aHR0cHM6Ly93d3cub25ldXNlZnVsdGhpbmcub3JnL3AvbWFuYWdlbWVudC1hcy1haS1zdXBlcnBvd2Vy",
-    "aHR0cHM6Ly93d3cub25ldXNlZnVsdGhpbmcub3JnL3AvbWFzcy1pbnRlbGxpZ2VuY2U"
+    "aHR0cHM6Ly93d3cub25ldXNlZnVsdGhpbmcub3JnL3AvbWFzcy1pbnRlbGxpZ2VuY2U",
+    "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8wOC8xMC8xMTQxNTExL3RoZXNlLXN0YXJ0dXBzLWFyZS1jaGFzaW5nLXRoZS1uZXh0LWJpZy10aGluZy1pbi1sbG1zLw"
   ],
   "sourceCount": 9,
   "articleCount": 300,
@@ -3254,49 +3254,6 @@
       "isNew": false
     },
     {
-      "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLzIwMjctb3V0bG9vay13aWxsLXdlLXN0aWxsLW5lZWQtYmFua2luZy1hcHBzLWluLXRoZS1hZ2Utb2YtYWktYXNzaXN0YW50cy8/dXRtX3NvdXJjZT1yc3MmdXRtX21lZGl1bT1yc3MmdXRtX2NhbXBhaWduPTIwMjctb3V0bG9vay13aWxsLXdlLXN0aWxsLW5lZWQtYmFua2luZy1hcHBzLWluLXRoZS1hZ2Utb2YtYWktYXNzaXN0YW50cw",
-      "title": "[2027, 다음을 묻다①] AI 비서가 내 돈 관리하는 시대, 자산시장의 격변 시작됐나?",
-      "source": "Tech42",
-      "sourceUrl": "https://www.tech42.co.kr/feed/",
-      "articleUrl": "https://www.tech42.co.kr/2027-outlook-will-we-still-need-banking-apps-in-the-age-of-ai-assistants/?utm_source=rss&utm_medium=rss&utm_campaign=2027-outlook-will-we-still-need-banking-apps-in-the-age-of-ai-assistants",
-      "thumbnailUrl": null,
-      "author": "황정호 기자",
-      "category": "AI + Korea",
-      "publishedAt": "2026-12-30T23:47:25.000Z",
-      "readingMinutes": 4,
-      "score": 103,
-      "whyItMatters": "한국어 기반으로 AI 산업과 정책 흐름을 빠르게 정리해준다.",
-      "excerpt": "새해를 하루 앞둔 31일, 내년도 자산시장의 변화를 가늠해 볼 만한 몇 가지 일정이 눈에 띈다. 금융당국은 내년 1월부터 AI 에이전트가 이용자를 대신해 금융 거래를 수행하는 서비스의 단계적 실증을 추진한다. 2월에는 블록체인 기술을 활용한 토큰증권 제도가 시행되고 한국은행의 예금토큰 후속 실거래도 예정돼 있다.",
-      "tags": [
-        "tech42",
-        "인사이트42",
-        "테크놀로지",
-        "2027 다음을 묻다"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMi8zMC8xMTUxODExL2pvYi10aXRsZXMtbmljaG9sYXMtY2FyZC1uZXVyYWwtaW1wbGFudC10cmFpbmVyLw",
-      "title": "Job titles of the future: Neural implant trainer",
-      "source": "MIT Technology Review",
-      "sourceUrl": "https://www.technologyreview.com/feed/",
-      "articleUrl": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
-      "thumbnailUrl": null,
-      "author": "Christina Szalinski",
-      "category": "AI + Society",
-      "publishedAt": "2026-12-30T10:00:00.000Z",
-      "readingMinutes": 4,
-      "score": 103,
-      "whyItMatters": "시의성과 사회적 함의를 함께 읽게 해주는 좋은 균형점이다.",
-      "excerpt": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had impl",
-      "tags": [
-        "mit-technology-review",
-        "biotechnology and health",
-        "app"
-      ],
-      "isNew": true
-    },
-    {
       "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyL2h0dHBzLXd3dy10ZWNoNDItY28ta3Itc3RhcnR1cC1hbnRlbm5hLWRlZmVuc2UtYWktbmV3dHlwZS1pbmR1c3RyaWVzLXByZS1zZXJpZXMtYS8/dXRtX3NvdXJjZT1yc3MmdXRtX21lZGl1bT1yc3MmdXRtX2NhbXBhaWduPWh0dHBzLXd3dy10ZWNoNDItY28ta3Itc3RhcnR1cC1hbnRlbm5hLWRlZmVuc2UtYWktbmV3dHlwZS1pbmR1c3RyaWVzLXByZS1zZXJpZXMtYQ",
       "title": "[스타트업 안테나] 방산 AI 뉴타입인더스트리즈, 프리A 투자 유치…애드쉴드, 연환산 광고 복구액 1억달러 돌파",
       "source": "Tech42",
@@ -4809,28 +4766,6 @@
       "isNew": true
     },
     {
-      "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMi8yNC8xMTUxNjU1L2Jvb2stcmV2aWV3LWFpLWdpdmluZy1leHRyZW1lLWZ1dHVyZS1zaG9jay8",
-      "title": "AI is giving people an extreme case of future shock",
-      "source": "MIT Technology Review",
-      "sourceUrl": "https://www.technologyreview.com/feed/",
-      "articleUrl": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-      "thumbnailUrl": null,
-      "author": "Lee Vinsel",
-      "category": "AI + Society",
-      "publishedAt": "2026-12-24T10:00:00.000Z",
-      "readingMinutes": 4,
-      "score": 101,
-      "whyItMatters": "시의성과 사회적 함의를 함께 읽게 해주는 좋은 균형점이다.",
-      "excerpt": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away,",
-      "tags": [
-        "mit-technology-review",
-        "artificial intelligence",
-        "app",
-        "artificial intelligence"
-      ],
-      "isNew": false
-    },
-    {
       "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyLyVlYyViMSU5N2dwdCVjMiViNyVlZCU4MSViNCVlYiVhMSU5YyVlYiU5MyU5YyVlYiU4ZiU4NC0lZWQlOWElOGMlZWMlOWQlOTglZWIlYTElOWQtJWVjJTlkJWJkJWViJThhJTk0JWViJThiJWE0JWVjJTlkJWJjJWViJWEwJTg4JWViJWI4JTkwJWViJTllJWE5JWVjJThhJWE0LSVlYiVhNyVhNSVlYyU5YSVhOS8/dXRtX3NvdXJjZT1yc3MmdXRtX21lZGl1bT1yc3MmdXRtX2NhbXBhaWduPSUyNWVjJTI1YjElMjU5N2dwdCUyNWMyJTI1YjclMjVlZCUyNTgxJTI1YjQlMjVlYiUyNWExJTI1OWMlMjVlYiUyNTkzJTI1OWMlMjVlYiUyNThmJTI1ODQtJTI1ZWQlMjU5YSUyNThjJTI1ZWMlMjU5ZCUyNTk4JTI1ZWIlMjVhMSUyNTlkLSUyNWVjJTI1OWQlMjViZCUyNWViJTI1OGElMjU5NCUyNWViJTI1OGIlMjVhNCUyNWVjJTI1OWQlMjViYyUyNWViJTI1YTAlMjU4OCUyNWViJTI1YjglMjU5MCUyNWViJTI1OWUlMjVhOSUyNWVjJTI1OGElMjVhNC0lMjVlYiUyNWE3JTI1YTUlMjVlYyUyNTlhJTI1YTk",
       "title": "챗GPT·클로드도 회의록 읽는다…일레븐랩스, 맥용 ‘일레븐AI’ 공개",
       "source": "Tech42",
@@ -5719,72 +5654,6 @@
       "isNew": false
     },
     {
-      "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyL2h0dHBzLXd3dy10ZWNoNDItY28ta3Itc3RhcnR1cC1hbnRlbm5hLXNudS1ob2xkaW5ncy1pbnZlc3RzLTExLTMtYmlsbGlvbi13b24taW4tMzMtc3RhcnR1cHMtaW4tMjAyNi8/dXRtX3NvdXJjZT1yc3MmdXRtX21lZGl1bT1yc3MmdXRtX2NhbXBhaWduPWh0dHBzLXd3dy10ZWNoNDItY28ta3Itc3RhcnR1cC1hbnRlbm5hLXNudS1ob2xkaW5ncy1pbnZlc3RzLTExLTMtYmlsbGlvbi13b24taW4tMzMtc3RhcnR1cHMtaW4tMjAyNg",
-      "title": "[스타트업 안테나] 서울대기술지주, 올해 33개사에 113억원 투자…남다, 싱가포르에 인증 솔루션 수출·스틸컷, SBS에 AI 탐지 솔루션 공급",
-      "source": "Tech42",
-      "sourceUrl": "https://www.tech42.co.kr/feed/",
-      "articleUrl": "https://www.tech42.co.kr/https-www-tech42-co-kr-startup-antenna-snu-holdings-invests-11-3-billion-won-in-33-startups-in-2026/?utm_source=rss&utm_medium=rss&utm_campaign=https-www-tech42-co-kr-startup-antenna-snu-holdings-invests-11-3-billion-won-in-33-startups-in-2026",
-      "thumbnailUrl": null,
-      "author": "황정호 기자",
-      "category": "AI + Korea",
-      "publishedAt": "2026-12-31T00:58:13.000Z",
-      "readingMinutes": 4,
-      "score": 100,
-      "whyItMatters": "한국어 기반으로 AI 산업과 정책 흐름을 빠르게 정리해준다.",
-      "excerpt": "31일 서울대학교기술지주가 올해 스타트업 33곳에 투자한 약 113억원 가운데 38%를 기존 투자 기업 10곳에 다시 투입했다. 초기 투자부터 인연을 맺은 인공지능(AI) 반도체 기업 리벨리온에는 올해만 두 차례 후속투자를 단행했다.",
-      "tags": [
-        "tech42",
-        "스타트업",
-        "sf34",
-        "공카"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyL2h0dHBzLXd3dy10ZWNoNDItY28ta3Itb3JhY2xlLWJyb2FkY29tLWxvYW4tb3BlbmFpLWNoaXBzLz91dG1fc291cmNlPXJzcyZ1dG1fbWVkaXVtPXJzcyZ1dG1fY2FtcGFpZ249aHR0cHMtd3d3LXRlY2g0Mi1jby1rci1vcmFjbGUtYnJvYWRjb20tbG9hbi1vcGVuYWktY2hpcHM",
-      "title": "오라클, 157억 달러(약 20조9,595억 원) 대출로 오픈AI 맞춤칩 산다",
-      "source": "Tech42",
-      "sourceUrl": "https://www.tech42.co.kr/feed/",
-      "articleUrl": "https://www.tech42.co.kr/https-www-tech42-co-kr-oracle-broadcom-loan-openai-chips/?utm_source=rss&utm_medium=rss&utm_campaign=https-www-tech42-co-kr-oracle-broadcom-loan-openai-chips",
-      "thumbnailUrl": null,
-      "author": "버트",
-      "category": "AI + Korea",
-      "publishedAt": "2026-12-31T00:12:28.000Z",
-      "readingMinutes": 4,
-      "score": 100,
-      "whyItMatters": "한국어 기반으로 AI 산업과 정책 흐름을 빠르게 정리해준다.",
-      "excerpt": "브로드컴이 오라클에 인공지능 칩 구매 자금으로 최대 157억 달러(약 20조9,595억 원)를 대출하기로 합의했다고 디 인포메이션이 보도했다.",
-      "tags": [
-        "tech42",
-        "테크요약",
-        "오라클",
-        "오픈ai"
-      ],
-      "isNew": true
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cudGVjaG5vbG9neXJldmlldy5jb20vMjAyNi8xMi8zMC8xMTU0NTQwL3JvdW5kdGFibGVzLXVudmVpbGluZy10aGUtMTAtYnJlYWt0aHJvdWdoLXRlY2hub2xvZ2llcy1vZi0yMDI3Lw",
-      "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
-      "source": "MIT Technology Review",
-      "sourceUrl": "https://www.technologyreview.com/feed/",
-      "articleUrl": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
-      "thumbnailUrl": null,
-      "author": "MIT Technology Review",
-      "category": "AI + Society",
-      "publishedAt": "2026-12-30T10:00:00.000Z",
-      "readingMinutes": 4,
-      "score": 100,
-      "whyItMatters": "시의성과 사회적 함의를 함께 읽게 해주는 좋은 균형점이다.",
-      "excerpt": "Tuesday, January 12, 2027 Each year, MIT Technology Review publishes an annual list of the top ten breakthrough technologies that will have the greatest impact on how we live and work in the future. Join editor in chief Mat Honan, executive",
-      "tags": [
-        "mit-technology-review",
-        "biotechnology and health",
-        "roundtables",
-        "subscriber-only stories"
-      ],
-      "isNew": true
-    },
-    {
       "id": "aHR0cHM6Ly93d3cudGVjaDQyLmNvLmtyL3N0YXJ0dXAtYW50ZW5uYS1wZWJibG91cy1yYWlzZXMtMy0yLWJpbGxpb24td29uLWVsaWNlLWdyb3VwLWJ1aWxkcy1lZGdlLWFpLWRhdGEtY2VudGVyLz91dG1fc291cmNlPXJzcyZ1dG1fbWVkaXVtPXJzcyZ1dG1fY2FtcGFpZ249c3RhcnR1cC1hbnRlbm5hLXBlYmJsb3VzLXJhaXNlcy0zLTItYmlsbGlvbi13b24tZWxpY2UtZ3JvdXAtYnVpbGRzLWVkZ2UtYWktZGF0YS1jZW50ZXI",
       "title": "[스타트업 안테나] 페블러스, 32억원 투자 유치…엘리스그룹, 부산 산업단지에 엣지 AI 데이터센터 구축",
       "source": "Tech42",
@@ -6349,6 +6218,120 @@
         "퍼플렉시티"
       ],
       "isNew": true
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cub25ldXNlZnVsdGhpbmcub3JnL3AvZmFibGUtNTItYW5kLWphZ2dlZC1hZ2k",
+      "title": "Fable 5.2 and Jagged AGI",
+      "source": "One Useful Thing",
+      "sourceUrl": "https://www.oneusefulthing.org/feed",
+      "articleUrl": "https://www.oneusefulthing.org/p/fable-52-and-jagged-agi",
+      "thumbnailUrl": null,
+      "author": "Ethan Mollick",
+      "category": "AI + Work",
+      "publishedAt": "2026-11-09T19:04:26.000Z",
+      "readingMinutes": 4,
+      "score": 100,
+      "whyItMatters": "AI를 실제 업무 판단으로 연결해주는 현실 감각이 있다.",
+      "excerpt": "General, often expert, and sometimes jagged",
+      "tags": [
+        "one-useful-thing"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cub25ldXNlZnVsdGhpbmcub3JnL3AvMzAtbW9udGhzLW9uLXRoZS1leHBvbmVudGlhbC1pbi1jaGFydHM",
+      "title": "30 Months on the Exponential (in Charts)",
+      "source": "One Useful Thing",
+      "sourceUrl": "https://www.oneusefulthing.org/feed",
+      "articleUrl": "https://www.oneusefulthing.org/p/30-months-on-the-exponential-in-charts",
+      "thumbnailUrl": null,
+      "author": "Ethan Mollick",
+      "category": "AI + Work",
+      "publishedAt": "2026-10-20T15:57:59.000Z",
+      "readingMinutes": 4,
+      "score": 100,
+      "whyItMatters": "AI를 실제 업무 판단으로 연결해주는 현실 감각이 있다.",
+      "excerpt": "My new book is out today... what happened since the last one",
+      "tags": [
+        "one-useful-thing"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cub25ldXNlZnVsdGhpbmcub3JnL3AvdGhlLWRvdC1hbmQtdGhlLXN3YXJt",
+      "title": "The Dot and the Swarm",
+      "source": "One Useful Thing",
+      "sourceUrl": "https://www.oneusefulthing.org/feed",
+      "articleUrl": "https://www.oneusefulthing.org/p/the-dot-and-the-swarm",
+      "thumbnailUrl": null,
+      "author": "Ethan Mollick",
+      "category": "AI + Work",
+      "publishedAt": "2026-10-01T10:54:12.000Z",
+      "readingMinutes": 4,
+      "score": 100,
+      "whyItMatters": "AI를 실제 업무 판단으로 연결해주는 현실 감각이 있다.",
+      "excerpt": "Benefitting from the Bitter Lesson",
+      "tags": [
+        "one-useful-thing"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cub25ldXNlZnVsdGhpbmcub3JnL3AvdGhlLW92ZXJoYW5n",
+      "title": "The Overhang",
+      "source": "One Useful Thing",
+      "sourceUrl": "https://www.oneusefulthing.org/feed",
+      "articleUrl": "https://www.oneusefulthing.org/p/the-overhang",
+      "thumbnailUrl": null,
+      "author": "Ethan Mollick",
+      "category": "AI + Work",
+      "publishedAt": "2026-09-18T17:54:32.000Z",
+      "readingMinutes": 4,
+      "score": 100,
+      "whyItMatters": "AI를 실제 업무 판단으로 연결해주는 현실 감각이 있다.",
+      "excerpt": "Using your deep knowledge, wide knowledge, taste, and agency",
+      "tags": [
+        "one-useful-thing"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cub25ldXNlZnVsdGhpbmcub3JnL3AvY2hvb3NpbmctdG8tc3RheS1odW1hbg",
+      "title": "Choosing to Stay Human",
+      "source": "One Useful Thing",
+      "sourceUrl": "https://www.oneusefulthing.org/feed",
+      "articleUrl": "https://www.oneusefulthing.org/p/choosing-to-stay-human",
+      "thumbnailUrl": null,
+      "author": "Ethan Mollick",
+      "category": "AI + Work",
+      "publishedAt": "2026-05-26T19:56:01.000Z",
+      "readingMinutes": 4,
+      "score": 100,
+      "whyItMatters": "AI를 실제 업무 판단으로 연결해주는 현실 감각이 있다.",
+      "excerpt": "If you go to your favorite social media site, you will find it full of posts that start to look suspiciously similar to each other:",
+      "tags": [
+        "one-useful-thing"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cub25ldXNlZnVsdGhpbmcub3JnL3AvdGhlLXNoYXBlLW9mLXRoZS10aGluZw",
+      "title": "The Shape of the Thing",
+      "source": "One Useful Thing",
+      "sourceUrl": "https://www.oneusefulthing.org/feed",
+      "articleUrl": "https://www.oneusefulthing.org/p/the-shape-of-the-thing",
+      "thumbnailUrl": null,
+      "author": "Ethan Mollick",
+      "category": "AI + Work",
+      "publishedAt": "2026-03-12T14:10:07.000Z",
+      "readingMinutes": 4,
+      "score": 100,
+      "whyItMatters": "AI를 실제 업무 판단으로 연결해주는 현실 감각이 있다.",
+      "excerpt": "Where we are right now, and what likely happens next",
+      "tags": [
+        "one-useful-thing"
+      ],
+      "isNew": false
     }
   ]
 }
